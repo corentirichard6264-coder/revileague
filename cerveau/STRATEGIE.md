@@ -52,6 +52,13 @@
 - Impressions par jour : 669, 588, 700, 614 puis 339 aujourd'hui (journée en cours). 0 commentaire depuis le 21/11, malgré les CTA (CERVEAU, TERMINALE, PRO, 1-2-3, matière du concours général).
 - Aucun nouveau commentaire à traiter (7 fils du 26-27/11 + Bac relus). Les stories quotidiennes n'ont pas généré de commentaire.
 
+## Analyse du 28/11/2026 à 20h (7 derniers jours, Instagram)
+- Compte : 28 abonnés (stable depuis le 26/11, 9 il y a une semaine), 8 856 impressions, 7 407 comptes touchés, 363 interactions, 73 enregistrements, 0 clic, 44 posts (stories comprises).
+- Bac 2027 dates toujours seul en tête (3 959 impressions, 108 likes, 83 partages, 55 enregistrements, 5 commentaires). Ensuite Concours général du collège 544, Parcoursup 441, Vacances de Noël 302, Concours général lycée 259 (publié le 27/11).
+- Impressions par jour : 669, 588, 700, 614, 512 puis 487 aujourd'hui (journée en cours) : érosion lente, 0 commentaire et quasi plus de partages depuis le 24/11.
+- Aucun nouveau commentaire à traiter (fils du 27-28/11 + Bac relus, dont Olympiades de maths « Écris OLYMPIADES », quiz 8 questions « CERVEAU » et carrousels : 0 commentaire).
+- Les CTA par mot-clé n'engagent toujours pas ; les actus officielles « garde-la » restent le seul format enregistré.
+
 ## Commentaires fréquents
 - 3 commentaires d'élèves au total, tous sous « Bac 2027 » : une élève en Première (« Moi prémiére »), un élève qui passe les anticipées, un emoji ❤️.
   Les gens répondent à la question « Tu passes quoi en 2027 ? » : les questions ouvertes sur la classe fonctionnent mieux que les CTA de score.
