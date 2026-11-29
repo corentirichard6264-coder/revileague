@@ -5,16 +5,16 @@
     "18126195929318247"
   ],
   "story_en_attente": {
-    "date": "2026-11-28",
-    "badge": "4e • Histoire",
-    "question": "En quelle année\ncommence la\nRévolution française ?",
+    "date": "2026-11-29",
+    "badge": "6e • Anglais",
+    "question": "Comment dit-on\n« chat » en anglais ?",
     "options": [
-      "1789",
-      "1815",
-      "1914"
+      "Dog",
+      "Cat",
+      "Bird"
     ],
-    "reponse": "1789",
-    "explication": "La Révolution française commence\nen 1789 (prise de la Bastille\nle 14 juillet 1789)."
+    "reponse": "Cat",
+    "explication": "« Chat » se dit « cat » en anglais.\n(dog = chien, bird = oiseau)"
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -23,6 +23,7 @@
     "nombre de pattes d'une araignée (8)",
     "capitale de l'Italie (Rome)",
     "9 x 7 (63)",
-    "début de la Révolution française (1789)"
+    "début de la Révolution française (1789)",
+    "« chat » en anglais (cat)"
   ]
 }

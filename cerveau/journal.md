@@ -45,3 +45,4 @@
 - 28/11/2026 20h (Paris) : 0 nouveau commentaire (fils du 27-28/11 + Bac relus), 0 nouvelle proposition, 0 publiée (aucun brouillon ✅/✏️ en attente), 0 signalement. Pas de story (pas 11h). Analyse quotidienne faite (STRATEGIE.md).
 - 28/11/2026 23h (Paris) : 0 nouveau commentaire, 0 proposition, 0 publiée, 0 signalement, 0 story (hors 11h).
 - 29/11/2026 8h (Paris) : 0 nouveau commentaire (fils du 24-28/11 + Bac relus), 0 nouvelle proposition, 0 publiée (aucun brouillon ✅/✏️ en attente), 0 signalement. Pas de story (pas 11h), pas d'analyse (pas 20h).
+- 29/11/2026 11h (Paris) : 0 nouveau commentaire (fils du 24-29/11 + Bac relus), 0 nouvelle proposition, 0 publiée (aucun brouillon ✅/✏️ en attente), 0 signalement. 2 stories : réponse « Révolution française 1789 » + question du jour « chat en anglais » (cat, anglais 6e). Pas d'analyse (pas 20h). PIL cassé dans l'env, réinstallé. Mode BROUILLON inchangé.
