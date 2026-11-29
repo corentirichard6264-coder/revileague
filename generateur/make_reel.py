@@ -133,14 +133,14 @@ def layer(fn, a):
     if a < 1: L.putalpha(L.getchannel("A").point(lambda v: int(v * max(0, a))))
     return L
 
-def header(im, badge):
+def header(im, badge, color=CYAN, ink=NAVY):
     def h(dr):
         dr.rounded_rectangle([60, 70, 520, 160], 45, fill=(255, 255, 255, 18))
         dr.text((95, 88), "Révi", font=F("Bold", 50), fill=WHITE)
         dr.text((95 + F("Bold", 50).getlength("Révi"), 88), "League", font=F("Bold", 50), fill=GOLD)
         f = F("Bold", 38); bw = f.getlength(badge) + 60
-        dr.rounded_rectangle([W - 60 - bw, 82, W - 60, 148], 33, fill=CYAN + (255,))
-        dr.text((W - 60 - bw + 30, 90), badge, font=f, fill=NAVY)
+        dr.rounded_rectangle([W - 60 - bw, 82, W - 60, 148], 33, fill=color + (255,))
+        dr.text((W - 60 - bw + 30, 90), badge, font=f, fill=ink)
     im.alpha_composite(layer(h, 1))
 
 def xp_block(im, t, t0, t_end, xp, y=1665):
@@ -648,9 +648,20 @@ def paper_bg():
 
 def info(spec):
     rows = spec["rows"]; n = len(rows)
-    v_hook = tts(say(spec["hook"]))
+    # compte à rebours « J-207 avant le brevet » (rendez-vous quotidien, 29/11/2026) : calculé le jour du rendu, heure de Paris
+    cdr = spec.get("compte_a_rebours")
+    if cdr:
+        import datetime
+        try:
+            import zoneinfo; tz = zoneinfo.ZoneInfo("Europe/Paris")
+        except Exception:  # Windows sans base de fuseaux : heure d'hiver de Paris
+            tz = datetime.timezone(datetime.timedelta(hours=1))
+        jours = (datetime.date.fromisoformat(cdr["date"]) - datetime.datetime.now(tz).date()).days
+        cdr_txt = f"J-{jours} AVANT LE {cdr['examen'].upper()}"
+        cdr_voix = f"J moins {jours} avant le {cdr['examen']} ! "
+    v_hook = tts((cdr_voix if cdr else "") + say(spec["hook"]))
     v_r = [tts(r.get("dit") or say(f"{r['label']} : {r['value']}.")) for r in rows]
-    v_c = tts(spec.get("dit_conseil") or "Mon conseil : " + say(spec["conseil"]))
+    v_c = tts((spec.get("dit_conseil") or "Mon conseil : " + say(spec["conseil"])) + (" " + spec["partage"] if spec.get("partage") else ""))
     v_q = tts(say(spec.get("question", "Tu le savais ?")) + " Dis-le en commentaire !")
     v_cta = tts("Révise comme dans un jeu. Rejoins la Ligue, lien en bio !")
     print("Voix off :", "oui" if v_hook else "non (FISH_API_KEY absente)")
@@ -704,7 +715,7 @@ def info(spec):
             return im.convert("RGB")
         im = paper_bg().copy().convert("RGBA"); out = 1 - prog(t, T_END_INFO - 0.4, 0.4)
         im.alpha_composite(layer(lambda dr: dr.rounded_rectangle([60, 70, 520, 160], 45, fill=NAVY2 + (255,)), 1))  # logo lisible sur fond clair
-        header(im, spec["badge"])
+        header(im, cdr_txt, RED, WHITE) if cdr else header(im, spec["badge"])
         def banner(dr):  # accroche, 1re ligne en or
             dr.rounded_rectangle([60, 210 + 10, W - 60, 580 + 10], 40, fill=(10, 14, 26, 255))
             dr.rounded_rectangle([60, 210, W - 60, 580], 40, fill=NAVY2 + (255,))
@@ -741,23 +752,36 @@ def info(spec):
             if out < 1: P.putalpha(P.getchannel("A").point(lambda v: int(v * out)))
             im.alpha_composite(P, (428, TY + HH + k * RH))
         cur = max([j for j in range(n) if R[j] <= t and pics[j] is not None] or [-1])
+        t_pic = R[cur] if cur >= 0 else 0.2
+        if cur < 0 and has_pics:  # accroche : une image dès la 1re seconde (celle de la 1re ligne illustrée)
+            cur = next(j for j in range(n) if pics[j] is not None)
         if has_pics and cur >= 0 and t < T_C + 0.4:  # photo de la ligne en cours (ou de la dernière ligne illustrée)
-            a = prog(t, R[cur], 0.35) * (1 - prog(t, T_C, 0.4)) * out
+            a = prog(t, t_pic, 0.35) * (1 - prog(t, T_C, 0.4)) * out
             Pc = POL[cur].copy()
             if a < 1: Pc.putalpha(Pc.getchannel("A").point(lambda v: int(v * a)))
-            dy = int(40 * (1 - back(t, R[cur], 0.45)))
+            dy = int(40 * (1 - back(t, t_pic, 0.45)))
             im.alpha_composite(Pc, ((W - Pc.width) // 2, TB + 16 + dy))
         if t >= T_C:
             def tip(dr):
-                y0 = TB + 50
+                y0 = TB + 50; up = 44 if spec.get("partage") else 0  # place pour l'étiquette de partage
                 bb = dr.multiline_textbbox((0, 0), spec["conseil"], font=CF, spacing=10, align="center")
-                h = bb[3] - bb[1] + 150
+                h = bb[3] - bb[1] + 150 + up
                 dr.rounded_rectangle([70, y0 + 10, W - 70, y0 + h + 10], 30, fill=(200, 150, 30, 255))
                 dr.rounded_rectangle([70, y0, W - 70, y0 + h], 30, fill=GOLD + (255,))
-                ctext(dr, y0 + 22, spec.get("conseil_titre", "LE CONSEIL"), F("Bold", 40), NAVY + (255,))
-                ctext(dr, y0 + 90 - bb[1], spec["conseil"], CF, NAVY + (255,), 10)
+                ctext(dr, y0 + 22 + up, spec.get("conseil_titre", "LE CONSEIL"), F("Bold", 40), NAVY + (255,))
+                ctext(dr, y0 + 90 + up - bb[1], spec["conseil"], CF, NAVY + (255,), 10)
             im.alpha_composite(layer(tip, back(t, T_C, 0.45) * out))
-        if spec.get("source") and not (has_pics and cur >= 0 and t < T_C):
+            if spec.get("partage"):  # appel au partage, collé en biais sur la carte dorée
+                sf = fit(spec["partage"].upper(), "Bold", 40, W - 260); sw = int(sf.getlength(spec["partage"].upper()) + 70)
+                S = Image.new("RGBA", (sw + 20, 100), (0, 0, 0, 0)); sd = ImageDraw.Draw(S)
+                sd.rounded_rectangle([10, 10, sw + 10, 90], 40, fill=RED + (255,))
+                sd.text((sw / 2 + 10, 50), spec["partage"].upper(), font=sf, fill=WHITE + (255,), anchor="mm")
+                S = S.rotate(3, expand=True, resample=Image.BICUBIC)
+                a = back(t, T_C + 0.6, 0.4) * out
+                if a < 1: S.putalpha(S.getchannel("A").point(lambda v: int(v * max(0, min(1, a)))))
+                im.alpha_composite(S, ((W - S.width) // 2, TB + 50 - S.height // 2 + 14))
+        crowded = spec.get("partage") and t >= T_C and TB + 50 + 300 > 1800
+        if spec.get("source") and not (has_pics and cur >= 0 and t < T_C) and not crowded:
             im.alpha_composite(layer(lambda dr: ctext(dr, 1835, "Source : " + spec["source"], F("Medium", 32), (110, 116, 140, 255)), out))
         return im.convert("RGB")
 

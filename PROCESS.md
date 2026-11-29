@@ -103,6 +103,23 @@ le générateur). Règles pour les deux Info actu :
 - **appel à commenter = une vraie question** à laquelle on répond en un mot (« Tu es en zone A, B ou C ? », « Tu vises
   quelle formation ? »), plutôt qu'un mot à recopier (CHAMPION, CERVEAU…), qui ne donne presque aucun commentaire.
 
+**Faire regarder et partager plus (29/11/2026, validé par l'utilisateur : points 1 à 3)** — s'applique à toutes les vidéos :
+1. **Appel au partage** — chaque Info actu et chaque « Ce jour-là » a un champ `partage` : une phrase courte qui désigne
+   **la personne à qui envoyer la vidéo** (« Envoie-la à ton pote de 3e », « Envoie-la à ton pote qui passe le bac »,
+   « Envoie-la à ton pote gamer »). Elle s'affiche en étiquette rouge sur la carte dorée et la voix la dit. La légende la
+   reprend aussi (« 📤 Envoie-la à… » ou « Tag un pote qui… »). Quiz et défis : ajoute en légende « Tag un pote qui
+   ferait moins que toi 😏 » (varie la formule).
+2. **Accroche dès la 1re seconde** — la 1re ligne de `hook` doit frapper tout de suite : un chiffre, une échéance ou
+   « Si t'es en 3e / en Terminale… » (8 mots maximum), jamais une phrase d'introduction. Dès qu'une ligne a une photo,
+   cette photo est affichée dès la 1re seconde (le générateur le fait) : mets la photo la plus forte sur une des
+   premières lignes.
+3. **Compte à rebours quotidien** — chaque **Info actu** (routine de 9h15) porte `compte_a_rebours` : le badge en haut
+   à droite devient « J-207 AVANT LE BREVET » (rouge) et la voix commence par « J moins 207 avant le brevet ! ». Le
+   générateur calcule le nombre de jours le jour du rendu. Valeurs : sujet collège / 3e →
+   `{"examen": "brevet", "date": "2027-06-24"}` (1er jour des écrits du brevet 2027) ; sujet lycée →
+   `{"examen": "bac", "date": "2027-06-14"}` (philosophie, 1re épreuve écrite du bac 2027). Légende : commence par
+   « J-207 avant le brevet ⏳ » (ou le bac). C'est le rendez-vous du matin.
+
 **Format « Ce jour-là » (`type: "info"`, routine de 13h15, demandé par l'utilisateur le 29/11/2026, remplace l'Info actu n°2)**
 - **Le sujet** : un événement qui s'est passé **à la date du jour** (même jour et même mois, n'importe quelle année), choisi
   pour intéresser des collégiens et lycéens et, si possible, en lien avec le programme (histoire, sciences, littérature,
