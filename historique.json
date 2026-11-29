@@ -9542,7 +9542,7 @@
     "fichier": "reels/2026-11-28-defi.mp4",
     "heure_publication": "20",
     "publie_a": "2026-11-28T20:21:00+01:00",
-    "statut": "scheduled",
+    "statut": "delivered",
     "cover_banque": "trophy",
     "duree_s": 65.2,
     "voix_off": true,
@@ -9557,7 +9557,28 @@
     "niveau": "3e",
     "matiere": "SVT",
     "sujet": "rôle des globules blancs : défendre l'organisme (immunité)",
-    "banque": "bacteria"
+    "banque": "bacteria",
+    "reseaux": {
+      "instagram": {
+        "statut": "delivered",
+        "lien": "https://www.instagram.com/reel/DgS-huDgeno/",
+        "id": "18146048398720506"
+      },
+      "tiktok": {
+        "statut": "delivered",
+        "id": "v_pub_url~v2-1.7713304525268224022"
+      },
+      "youtube": {
+        "statut": "delivered",
+        "lien": "https://www.youtube.com/watch?v=c8CqHOegGmI"
+      }
+    },
+    "controle": {
+      "date": "2026-11-29T06:20+01:00",
+      "instagram": "delivered",
+      "tiktok": "delivered (commentaires ouverts)",
+      "youtube": "delivered (public)"
+    }
   },
   {
     "date": "2026-11-28T17:15+01:00",
@@ -9568,7 +9589,7 @@
     "fichier": "reels/2026-11-28-defi.mp4",
     "heure_publication": "20",
     "publie_a": "2026-11-28T20:21:00+01:00",
-    "statut": "scheduled",
+    "statut": "delivered",
     "cover_banque": "trophy",
     "duree_s": 65.2,
     "voix_off": true,
@@ -9583,7 +9604,28 @@
     "niveau": "2de",
     "matiere": "physique-chimie",
     "sujet": "unité de la quantité de matière : la mole (mol)",
-    "banque": "chemistry-lab"
+    "banque": "chemistry-lab",
+    "reseaux": {
+      "instagram": {
+        "statut": "delivered",
+        "lien": "https://www.instagram.com/reel/DgS-huDgeno/",
+        "id": "18146048398720506"
+      },
+      "tiktok": {
+        "statut": "delivered",
+        "id": "v_pub_url~v2-1.7713304525268224022"
+      },
+      "youtube": {
+        "statut": "delivered",
+        "lien": "https://www.youtube.com/watch?v=c8CqHOegGmI"
+      }
+    },
+    "controle": {
+      "date": "2026-11-29T06:20+01:00",
+      "instagram": "delivered",
+      "tiktok": "delivered (commentaires ouverts)",
+      "youtube": "delivered (public)"
+    }
   },
   {
     "date": "2026-11-28T17:15+01:00",
@@ -9594,7 +9636,7 @@
     "fichier": "reels/2026-11-28-defi.mp4",
     "heure_publication": "20",
     "publie_a": "2026-11-28T20:21:00+01:00",
-    "statut": "scheduled",
+    "statut": "delivered",
     "cover_banque": "trophy",
     "duree_s": 65.2,
     "voix_off": true,
@@ -9609,7 +9651,28 @@
     "niveau": "1re",
     "matiere": "histoire",
     "sujet": "suffrage universel masculin en France : mars 1848 (IIe République)",
-    "banque": "ballot-box"
+    "banque": "ballot-box",
+    "reseaux": {
+      "instagram": {
+        "statut": "delivered",
+        "lien": "https://www.instagram.com/reel/DgS-huDgeno/",
+        "id": "18146048398720506"
+      },
+      "tiktok": {
+        "statut": "delivered",
+        "id": "v_pub_url~v2-1.7713304525268224022"
+      },
+      "youtube": {
+        "statut": "delivered",
+        "lien": "https://www.youtube.com/watch?v=c8CqHOegGmI"
+      }
+    },
+    "controle": {
+      "date": "2026-11-29T06:20+01:00",
+      "instagram": "delivered",
+      "tiktok": "delivered (commentaires ouverts)",
+      "youtube": "delivered (public)"
+    }
   },
   {
     "date": "2026-11-28T17:15+01:00",
@@ -9620,7 +9683,7 @@
     "fichier": "reels/2026-11-28-defi.mp4",
     "heure_publication": "20",
     "publie_a": "2026-11-28T20:21:00+01:00",
-    "statut": "scheduled",
+    "statut": "delivered",
     "cover_banque": "trophy",
     "duree_s": 65.2,
     "voix_off": true,
@@ -9635,6 +9698,27 @@
     "niveau": "Terminale",
     "matiere": "maths",
     "sujet": "combinaisons : nombre de façons de choisir 2 élèves parmi 5 = 10",
-    "banque": "playing-cards"
+    "banque": "playing-cards",
+    "reseaux": {
+      "instagram": {
+        "statut": "delivered",
+        "lien": "https://www.instagram.com/reel/DgS-huDgeno/",
+        "id": "18146048398720506"
+      },
+      "tiktok": {
+        "statut": "delivered",
+        "id": "v_pub_url~v2-1.7713304525268224022"
+      },
+      "youtube": {
+        "statut": "delivered",
+        "lien": "https://www.youtube.com/watch?v=c8CqHOegGmI"
+      }
+    },
+    "controle": {
+      "date": "2026-11-29T06:20+01:00",
+      "instagram": "delivered",
+      "tiktok": "delivered (commentaires ouverts)",
+      "youtube": "delivered (public)"
+    }
   }
 ]
