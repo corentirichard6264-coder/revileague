@@ -403,6 +403,19 @@ def q_image(q, size=None, radius=30):
     if q.get("image") or q.get("image_query") or q.get("banque"): print("Image : aucune image chargée pour", repr(q.get("question", "la couverture")))
     return None
 
+# Mascotte : le renard RéviLeague (choisi le 29/11/2026), poses détourées dans generateur/renard/
+_RENARD = {}
+def renard(im, pose, a, top, bottom, right=W - 14):
+    """Pose le renard en bas à droite, entre top et bottom (420 px max), avec une petite montée à l'apparition."""
+    if a <= 0: return
+    h = int(min(420, bottom - top))
+    if (pose, h) not in _RENARD:
+        src = Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "renard", pose + ".png")).convert("RGBA")
+        _RENARD[(pose, h)] = src.resize((round(src.width * h / src.height), h), Image.LANCZOS)
+    r = _RENARD[(pose, h)]
+    if a < 1: r = r.copy(); r.putalpha(r.getchannel("A").point(lambda v: int(v * a)))
+    im.alpha_composite(r, (right - r.width, int(bottom - h + 30 * (1 - a))))
+
 def serie(spec):
     qs = spec["questions"]; cd = spec.get("countdown", 5); n = len(qs)
     # voix off : accroche, « Deuxième question… », chaque question, chaque correction (+ appels à liker /
@@ -480,6 +493,7 @@ def serie(spec):
                 dr.rounded_rectangle([90, 1800, 90 + (W - 180) * frac, 1836], 18, fill=(GOLD if rem > 1.5 else RED) + (255,))
                 dr.text((W / 2, 1755), str(math.ceil(rem)), font=F("Bold", 64), fill=P_SHADOW + (255,), anchor="mm")
             im.alpha_composite(layer(bar, prog(u, T_CNT[k], 0.2) * (1 - prog(u, T_REV, 0.3))))
+        renard(im, "choque" if k == n - 1 and n > 1 else "victoire", prog(u, T_REV + 0.4, 0.35) * out, 1530, H - 20)
         if u >= T_REV + 0.7:  # correction sous la bonne réponse
             ey = oy + bh + gap + 10
             def ex(dr):
@@ -766,7 +780,10 @@ def info(spec):
             Pc = POL[cur].copy()
             if a < 1: Pc.putalpha(Pc.getchannel("A").point(lambda v: int(v * a)))
             dy = int(40 * (1 - back(t, t_pic, 0.45)))
-            im.alpha_composite(Pc, ((W - Pc.width) // 2, TB + 16 + dy))
+            im.alpha_composite(Pc, (24, TB + 16 + dy))  # calée à gauche : le renard se tient à droite
+        partage = spec.get("partage") and T_P - 0.1 <= t < T_P_END + 0.4
+        renard(im, "telephone" if partage else "annonce", prog(t, 0.6, 0.4) * (1 - prog(t, T_C - 0.3, 0.3)) * out,
+               max(TB + 20, H - 400) if has_pics else TB + 20, H - 20 if has_pics else 1800)
         if t >= T_C:
             def tip(dr):
                 y0 = TB + 50; up = 0

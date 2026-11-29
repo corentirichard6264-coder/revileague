@@ -192,6 +192,11 @@ x14 la portée habituelle avec 57 partages et 40 enregistrements sur Instagram).
 bandeau bleu nuit, 1re ligne de l'accroche en or, cartes blanches bordées de bleu nuit. Le générateur le fait seul. La
 fin des vidéos (score, XP, « Rejoins la Ligue », « Lien en bio ») ne change pas.
 
+**Mascotte : le renard (29/11/2026, choisi par l'utilisateur)** : le générateur l'ajoute seul, rien à faire dans le
+spec. Quiz / défi : il lève les bras à chaque correction (choqué à la dernière question). Info actu / Ce jour-là : il
+annonce sous le tableau, téléphone à la main pendant l'appel au partage ; la photo de la ligne est calée à gauche.
+Poses dans `generateur/renard/`. Pas de renard sur la fin (inchangée) ni sur la couverture.
+
 **Couverture / miniature (22/11/2026, style choisi par l'utilisateur)** : photo plein écran **en rapport avec le
 sujet**, assombrie, logo + badge en haut, encadré bleu nuit avec le type (QUIZ DU JOUR / INFO BREVET / BAC / DÉFI DE
 LA LIGUE) et **seulement le sujet de la vidéo**, tampon rouge. Pas de « 8 questions • +400 XP ». Dans chaque spec vidéo :
