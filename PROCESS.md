@@ -106,7 +106,7 @@ le générateur). Règles pour les deux Info actu :
 **Faire regarder et partager plus (29/11/2026, validé par l'utilisateur : points 1 à 3)** — s'applique à toutes les vidéos :
 1. **Appel au partage** — chaque Info actu et chaque « Ce jour-là » a un champ `partage` : une phrase courte qui désigne
    **la personne à qui envoyer la vidéo** (« Envoie-la à ton pote de 3e », « Envoie-la à ton pote qui passe le bac »,
-   « Envoie-la à ton pote gamer »). Elle s'affiche en étiquette rouge sur la carte dorée et la voix la dit. La légende la
+   « Envoie-la à ton pote gamer »). Elle s'affiche en grosse étiquette rouge **au milieu de la vidéo** (entre deux lignes du tableau, avec un « ding ») et la voix la dit à ce moment-là : même ceux qui ne regardent pas jusqu'au bout la voient. La légende la
    reprend aussi (« 📤 Envoie-la à… » ou « Tag un pote qui… »). Quiz et défis : ajoute en légende « Tag un pote qui
    ferait moins que toi 😏 » (varie la formule).
 2. **Accroche dès la 1re seconde** — la 1re ligne de `hook` doit frapper tout de suite : un chiffre, une échéance ou

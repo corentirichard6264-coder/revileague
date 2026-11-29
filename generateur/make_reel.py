@@ -661,14 +661,20 @@ def info(spec):
         cdr_voix = f"J moins {jours} avant le {cdr['examen']} ! "
     v_hook = tts((cdr_voix if cdr else "") + say(spec["hook"]))
     v_r = [tts(r.get("dit") or say(f"{r['label']} : {r['value']}.")) for r in rows]
-    v_c = tts((spec.get("dit_conseil") or "Mon conseil : " + say(spec["conseil"])) + (" " + spec["partage"] if spec.get("partage") else ""))
+    v_c = tts(spec.get("dit_conseil") or "Mon conseil : " + say(spec["conseil"]))
+    # appel au partage au MILIEU de la vidéo (demande de l'utilisateur, 29/11) : même ceux qui ne vont pas au bout le voient
+    v_p = tts(spec["partage"]) if spec.get("partage") else None
     v_q = tts(say(spec.get("question", "Tu le savais ?")) + " Dis-le en commentaire !")
     v_cta = tts("Révise comme dans un jeu. Rejoins la Ligue, lien en bio !")
     print("Voix off :", "oui" if v_hook else "non (FISH_API_KEY absente)")
 
     T0 = max(2.6, 0.3 + dur(v_hook) + 0.3)            # 1re ligne dévoilée après l'accroche
     RS = [max(2.8, 0.3 + dur(v) + 0.5) for v in v_r]
+    MID = max(1, n // 2)  # l'appel au partage passe entre la ligne MID-1 et la ligne MID
+    T_P_rel = (0.3 + dur(v_r[MID - 1]) + 0.2) if v_r[MID - 1] else RS[MID - 1]
+    if spec.get("partage"): RS[MID - 1] = T_P_rel + max(2.6, dur(v_p) + 0.8)
     R = [T0 + sum(RS[:k]) for k in range(n)]
+    T_P = R[MID - 1] + T_P_rel; T_P_END = T_P + max(2.4, dur(v_p) + 0.6)
     T_C = T0 + sum(RS); T_END_INFO = T_C + max(4.0, 0.3 + dur(v_c) + 1.2)
     T_Q = T_END_INFO; T_XP = T_Q + max(2.4, 0.2 + dur(v_q) + 0.3); T_CTA = T_XP + 2.0
     T_END = T_CTA + max(2.6, 0.3 + dur(v_cta) + 0.3)
@@ -763,7 +769,7 @@ def info(spec):
             im.alpha_composite(Pc, ((W - Pc.width) // 2, TB + 16 + dy))
         if t >= T_C:
             def tip(dr):
-                y0 = TB + 50; up = 44 if spec.get("partage") else 0  # place pour l'étiquette de partage
+                y0 = TB + 50; up = 0
                 bb = dr.multiline_textbbox((0, 0), spec["conseil"], font=CF, spacing=10, align="center")
                 h = bb[3] - bb[1] + 150 + up
                 dr.rounded_rectangle([70, y0 + 10, W - 70, y0 + h + 10], 30, fill=(200, 150, 30, 255))
@@ -771,23 +777,26 @@ def info(spec):
                 ctext(dr, y0 + 22 + up, spec.get("conseil_titre", "LE CONSEIL"), F("Bold", 40), NAVY + (255,))
                 ctext(dr, y0 + 90 + up - bb[1], spec["conseil"], CF, NAVY + (255,), 10)
             im.alpha_composite(layer(tip, back(t, T_C, 0.45) * out))
-            if spec.get("partage"):  # appel au partage, collé en biais sur la carte dorée
-                sf = fit(spec["partage"].upper(), "Bold", 40, W - 260); sw = int(sf.getlength(spec["partage"].upper()) + 70)
-                S = Image.new("RGBA", (sw + 20, 100), (0, 0, 0, 0)); sd = ImageDraw.Draw(S)
-                sd.rounded_rectangle([10, 10, sw + 10, 90], 40, fill=RED + (255,))
-                sd.text((sw / 2 + 10, 50), spec["partage"].upper(), font=sf, fill=WHITE + (255,), anchor="mm")
-                S = S.rotate(3, expand=True, resample=Image.BICUBIC)
-                a = back(t, T_C + 0.6, 0.4) * out
-                if a < 1: S.putalpha(S.getchannel("A").point(lambda v: int(v * max(0, min(1, a)))))
-                im.alpha_composite(S, ((W - S.width) // 2, TB + 50 - S.height // 2 + 14))
-        crowded = spec.get("partage") and t >= T_C and TB + 50 + 300 > 1800
-        if spec.get("source") and not (has_pics and cur >= 0 and t < T_C) and not crowded:
+        if spec.get("partage") and T_P - 0.1 <= t < T_P_END + 0.4:  # étiquette de partage en plein milieu de la vidéo
+            txt = spec["partage"].upper(); sf = fit(txt, "Bold", 50, W - 240); sw = int(sf.getlength(txt) + 90)
+            S = Image.new("RGBA", (sw + 30, 140), (0, 0, 0, 0)); sd = ImageDraw.Draw(S)
+            sd.rounded_rectangle([15, 22, sw + 15, 132], 50, fill=(120, 20, 35, 160))
+            sd.rounded_rectangle([10, 10, sw + 10, 120], 50, fill=RED + (255,), outline=WHITE + (255,), width=6)
+            sd.text((sw / 2 + 10, 65), txt, font=sf, fill=WHITE + (255,), anchor="mm")
+            S = S.rotate(-4, expand=True, resample=Image.BICUBIC)
+            sc = 0.6 + 0.4 * back(t, T_P - 0.1, 0.4)
+            S = S.resize((max(1, int(S.width * sc)), max(1, int(S.height * sc))), Image.BICUBIC)
+            a = prog(t, T_P - 0.1, 0.2) * (1 - prog(t, T_P_END, 0.4)) * out
+            if a < 1: S.putalpha(S.getchannel("A").point(lambda v: int(v * max(0, min(1, a)))))
+            im.alpha_composite(S, ((W - S.width) // 2, int(TY + HH + MID * RH - S.height / 2)))
+        if spec.get("source") and not (has_pics and cur >= 0 and t < T_C):
             im.alpha_composite(layer(lambda dr: ctext(dr, 1835, "Source : " + spec["source"], F("Medium", 32), (110, 116, 140, 255)), out))
         return im.convert("RGB")
 
     sounds = [(R[k], 0.25, 1100, 0.3, 14) for k in range(n)] + [(T_C, 0.5, 880, 0.3, 6), (T_C + 0.08, 0.5, 1320, 0.25, 6)]
     sounds += [(T_Q, 0.5, 880, 0.3, 5)] + xp_sounds(T_XP)
-    voices = [(0.3, v_hook), (T_C + 0.3, v_c), (T_Q + 0.2, v_q), (T_CTA + 0.3, v_cta)] + [(R[k], v_r[k]) for k in range(n)]
+    voices = [(0.3, v_hook), (T_C + 0.3, v_c), (T_Q + 0.2, v_q), (T_CTA + 0.3, v_cta), (T_P, v_p)] + [(R[k], v_r[k]) for k in range(n)]
+    if spec.get("partage"): sounds.append((T_P - 0.1, 0.3, 1320, 0.3, 10))  # petit « ding » à l'apparition
     return frame, sounds, T_END, [(s, c) for s, c in voices if c]
 
 # ---------------------------------------------------------------- MUSIQUE DE FOND (synthétisée, libre de droits)
