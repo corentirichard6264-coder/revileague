@@ -9743,7 +9743,9 @@
     "niveau": "6e",
     "matiere": "géographie",
     "sujet": "pays des pyramides de Gizeh (Égypte)",
-    "banque": "egypt-pyramids"
+    "banque": "egypt-pyramids",
+    "posty_post_id": "p0mx1e8rc5g86tvzyyf",
+    "posty_media_id": "med0mx1e89yryrvdfochu"
   },
   {
     "date": "2026-11-29T06:00+01:00",
@@ -9767,7 +9769,9 @@
     "niveau": "6e",
     "matiere": "anglais",
     "sujet": "contraire de hot (cold ; warm = tiède)",
-    "banque": "tea-time"
+    "banque": "tea-time",
+    "posty_post_id": "p0mx1e8rc5g86tvzyyf",
+    "posty_media_id": "med0mx1e89yryrvdfochu"
   },
   {
     "date": "2026-11-29T06:00+01:00",
@@ -9791,7 +9795,9 @@
     "niveau": "6e",
     "matiere": "maths",
     "sujet": "millimètres dans 1 mètre (1 000)",
-    "banque": "measuring-tape"
+    "banque": "measuring-tape",
+    "posty_post_id": "p0mx1e8rc5g86tvzyyf",
+    "posty_media_id": "med0mx1e89yryrvdfochu"
   },
   {
     "date": "2026-11-29T06:00+01:00",
@@ -9815,7 +9821,9 @@
     "niveau": "5e",
     "matiere": "SVT",
     "sujet": "transformation chenille en papillon (métamorphose)",
-    "banque": "butterfly"
+    "banque": "butterfly",
+    "posty_post_id": "p0mx1e8rc5g86tvzyyf",
+    "posty_media_id": "med0mx1e89yryrvdfochu"
   },
   {
     "date": "2026-11-29T06:00+01:00",
@@ -9839,7 +9847,9 @@
     "niveau": "4e",
     "matiere": "histoire",
     "sujet": "exécution de Louis XVI (21 janvier 1793)",
-    "banque": "versailles"
+    "banque": "versailles",
+    "posty_post_id": "p0mx1e8rc5g86tvzyyf",
+    "posty_media_id": "med0mx1e89yryrvdfochu"
   },
   {
     "date": "2026-11-29T06:00+01:00",
@@ -9863,7 +9873,9 @@
     "niveau": "4e",
     "matiere": "physique-chimie",
     "sujet": "unité de l'énergie (le joule ; watt = puissance)",
-    "banque": "lightning"
+    "banque": "lightning",
+    "posty_post_id": "p0mx1e8rc5g86tvzyyf",
+    "posty_media_id": "med0mx1e89yryrvdfochu"
   },
   {
     "date": "2026-11-29T06:00+01:00",
@@ -9887,7 +9899,9 @@
     "niveau": "4e",
     "matiere": "français",
     "sujet": "auteur des Misérables (Victor Hugo, 1862)",
-    "banque": "letters-envelope"
+    "banque": "letters-envelope",
+    "posty_post_id": "p0mx1e8rc5g86tvzyyf",
+    "posty_media_id": "med0mx1e89yryrvdfochu"
   },
   {
     "date": "2026-11-29T06:00+01:00",
@@ -9911,6 +9925,8 @@
     "niveau": "3e",
     "matiere": "maths",
     "sujet": "solutions de x² = 49 (7 et -7)",
-    "banque": "blank-chalkboard"
+    "banque": "blank-chalkboard",
+    "posty_post_id": "p0mx1e8rc5g86tvzyyf",
+    "posty_media_id": "med0mx1e89yryrvdfochu"
   }
 ]
