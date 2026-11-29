@@ -10,36 +10,36 @@
   {
    "label": "où",
    "value": "Californie, USA",
-   "dit": "On est le 29 novembre 1972, en Californie, aux États-Unis."
+   "dit": "On est le 29 novembre 1972, en Californie, aux États-Unis. C'est ce jour-là que tout commence pour le jeu vidéo. Il y a cinquante-quatre ans pile."
   },
   {
    "label": "qui",
    "value": "la société Atari",
-   "dit": "Une toute jeune entreprise, Atari, lance une borne d'arcade d'un genre nouveau."
+   "dit": "Une toute jeune entreprise, Atari, lance une borne d'arcade d'un genre nouveau. Atari est encore inconnue du grand public à ce moment-là, mais ça va vite changer."
   },
   {
    "label": "le jeu",
    "value": "Pong",
-   "dit": "Son nom : Pong. Deux raquettes, une balle, un écran noir. C'est du ping-pong électronique."
+   "dit": "Son nom : Pong. Deux raquettes, une balle, un écran noir. C'est du ping-pong électronique. Pas de musique, pas de personnage : juste une balle qui rebondit d'une raquette à l'autre."
   },
   {
    "label": "une partie",
    "value": "25 cents",
-   "dit": "On glisse une pièce de vingt-cinq cents, et la partie commence. Ultra simple, mais impossible de s'arrêter."
+   "dit": "On glisse une pièce de vingt-cinq cents, et la partie commence. Ultra simple, mais impossible de s'arrêter. Le principe se comprend en une seconde : tu renvoies la balle, sinon ton adversaire marque un point."
   },
   {
    "label": "le succès",
    "value": "un carton immédiat",
-   "dit": "C'est le premier jeu vidéo à connaître un vrai succès commercial. Les bornes se multiplient dans les bars et les salles de jeux."
+   "dit": "C'est le premier jeu vidéo à connaître un vrai succès commercial. Les bornes se multiplient dans les bars et les salles de jeux. Pong devient un carton immédiat, et tout le monde veut sa borne."
   },
   {
    "label": "aujourd'hui",
    "value": "une industrie géante",
-   "dit": "Sans Pong, pas de consoles, pas de Fortnite ni de Mario : c'est le point de départ du jeu vidéo grand public."
+   "dit": "Sans Pong, pas de consoles, pas de Fortnite ni de Mario : c'est le point de départ du jeu vidéo grand public. Le petit jeu de raquettes de 1972 est devenu une industrie géante, suivie par des millions de joueurs."
   }
  ],
  "conseil": "Aujourd'hui, on fête\nles Saturnin !",
- "dit_conseil": "Et aujourd'hui, 29 novembre, on fête les Saturnin. Bonne fête à eux !",
+ "dit_conseil": "Et aujourd'hui, 29 novembre, on fête les Saturnin. Bonne fête à eux ! Et toi, tu connaissais Pong ? Dis-le-nous en commentaire !",
  "source": "Computer History Museum • History.com",
  "question": "Tu connaissais Pong ?",
  "cover_title": "CE JOUR-LÀ",
