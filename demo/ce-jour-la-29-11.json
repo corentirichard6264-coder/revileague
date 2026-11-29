@@ -1,0 +1,49 @@
+{
+ "type": "info",
+ "badge": "CE JOUR-LÀ • 29 NOV.",
+ "stamp": "CE JOUR-LÀ",
+ "hook": "29 novembre :\nle jour où le jeu vidéo\na conquis le monde",
+ "table_title": "1972",
+ "table_tag": "il y a 54 ans",
+ "xp": 100,
+ "rows": [
+  {
+   "label": "où",
+   "value": "Californie, USA",
+   "dit": "On est le 29 novembre 1972, en Californie, aux États-Unis."
+  },
+  {
+   "label": "qui",
+   "value": "la société Atari",
+   "dit": "Une toute jeune entreprise, Atari, lance une borne d'arcade d'un genre nouveau."
+  },
+  {
+   "label": "le jeu",
+   "value": "Pong",
+   "dit": "Son nom : Pong. Deux raquettes, une balle, un écran noir. C'est du ping-pong électronique."
+  },
+  {
+   "label": "une partie",
+   "value": "25 cents",
+   "dit": "On glisse une pièce de vingt-cinq cents, et la partie commence. Ultra simple, mais impossible de s'arrêter."
+  },
+  {
+   "label": "le succès",
+   "value": "un carton immédiat",
+   "dit": "C'est le premier jeu vidéo à connaître un vrai succès commercial. Les bornes se multiplient dans les bars et les salles de jeux."
+  },
+  {
+   "label": "aujourd'hui",
+   "value": "une industrie géante",
+   "dit": "Sans Pong, pas de consoles, pas de Fortnite ni de Mario : c'est le point de départ du jeu vidéo grand public."
+  }
+ ],
+ "conseil": "Aujourd'hui, on fête\nles Saturnin !",
+ "dit_conseil": "Et aujourd'hui, 29 novembre, on fête les Saturnin. Bonne fête à eux !",
+ "source": "Computer History Museum • History.com",
+ "question": "Tu connaissais Pong ?",
+ "cover_title": "CE JOUR-LÀ",
+ "cover_text": "29 novembre 1972 :\nla naissance de Pong",
+ "conseil_titre": "SAINT DU JOUR",
+ "cover_image": "https://live.staticflickr.com/1522/24378241055_13e3c07b99_b.jpg"
+}
