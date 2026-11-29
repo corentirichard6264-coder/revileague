@@ -14,13 +14,13 @@ corrections détaillées, XP, récompenses, rangs, classements entre joueurs. To
 |---|---|---|---|---|---|
 | 7h – 9h59 | 6h00 | Quiz du jour | `reels/AAAA-MM-JJ-quiz.mp4` | `serie` | **8 questions** (6e à 3e), matières variées, countdown 4 s, xp 400. Durée ≈ 1 min 45 |
 | 10h – 13h59 | 9h15 | **Info actu** (news éducation, dates, événements) | `reels/AAAA-MM-JJ-actu.mp4` | `info` | **Une actu ou une date à venir** utile aux élèves, en tableau de 5-6 lignes + conseil + source officielle (voir « Format Info actu »). xp 100. ≥ 61 s |
-| 14h – 17h59 | 13h15 | **Info actu n°2** (calendrier / dates à venir) | `reels/AAAA-MM-JJ-actu2.mp4` | `info` | **Une 2e info utile, d'un autre sujet que celle du matin** : de préférence un « calendrier complet » (toutes les dates d'un examen, de Parcoursup, des vacances, d'un concours…), même format et mêmes règles anti fake news. xp 100. ≥ 61 s. Instagram + TikTok (pas YouTube : 3 posts/jour max) |
+| 14h – 17h59 | 13h15 | **Ce jour-là** (éphéméride + saint du jour) | `reels/AAAA-MM-JJ-jour.mp4` | `info` | **Ce qui s'est passé à cette date dans l'histoire** (n'importe quelle année), raconté simplement, + **le saint du jour**. Même rendu que l'Info actu (voir « Format Ce jour-là »). xp 100. ≥ 61 s. Instagram + TikTok (pas YouTube) |
 | 18h – 22h59 | 17h15 | Défi de la Ligue | `reels/AAAA-MM-JJ-defi.mp4` | `serie` | **4 défis** plus durs (brevet, lycée, bac), badge de série « DÉFI • … », countdown 6 s, xp 400. Durée ≈ 1 min 10 |
 
 **Heure de publication variable (demande de l'utilisateur, 20/11/2026) : jamais la même heure d'un jour à l'autre,
 pour mesurer quel créneau donne le plus de vues.** Chaque routine tourne au début de sa fenêtre, prépare la vidéo,
 puis la **programme** dans Posty (pas de publication immédiate) à une heure choisie ainsi :
-1. Heures possibles = les heures pleines de la fenêtre (quiz 7–9, actu 10–13, actu2 14–17, défi 18–22).
+1. Heures possibles = les heures pleines de la fenêtre (quiz 7–9, actu 10–13, jour 14–17, défi 18–22).
 2. Dans `historique.json`, compte combien de fois chaque heure a déjà servi pour ce format (champ `heure_publication`).
    Garde les heures les moins utilisées, **exclus l'heure utilisée la veille** pour ce format, et tires-en une au hasard.
 3. Minutes au hasard (00–59). L'heure finale doit être au moins 30 min après maintenant (sinon prends l'heure suivante).
@@ -98,10 +98,32 @@ format sur les deux réseaux (Instagram 110 à 470 comptes touchés par post, re
 83 partages, 55 enregistrements ; TikTok 580 à 800 vues, 2 à 6 % d'engagement). Le carrousel « Le savais-tu ? » ne touchait
 que 6 à 16 comptes sur Instagram et 0,3 à 1,2 % d'engagement sur TikTok : il est arrêté (le type `carrousel` reste dans
 le générateur). Règles pour les deux Info actu :
-- **jamais le même sujet le même jour** : la routine de l'après-midi lit l'Info actu du matin dans `historique.json` ;
-- l'après-midi privilégie les **calendriers complets** (le format qui a fait le plus de partages) ;
+- la routine de 9h15 privilégie, un jour sur deux environ, les **calendriers complets** (le format qui a fait le plus de partages) ;
+- (l'Info actu n°2 de l'après-midi a été remplacée le 29/11 par le format « Ce jour-là ») ;
 - **appel à commenter = une vraie question** à laquelle on répond en un mot (« Tu es en zone A, B ou C ? », « Tu vises
   quelle formation ? »), plutôt qu'un mot à recopier (CHAMPION, CERVEAU…), qui ne donne presque aucun commentaire.
+
+**Format « Ce jour-là » (`type: "info"`, routine de 13h15, demandé par l'utilisateur le 29/11/2026, remplace l'Info actu n°2)**
+- **Le sujet** : un événement qui s'est passé **à la date du jour** (même jour et même mois, n'importe quelle année), choisi
+  pour intéresser des collégiens et lycéens et, si possible, en lien avec le programme (histoire, sciences, littérature,
+  inventions, explorations, sport, arts). On le **raconte** comme une petite histoire : le contexte, ce qui s'est passé, et
+  pourquoi ça compte encore aujourd'hui. Varie les époques et les domaines d'un jour à l'autre (historique.json, champ `sujet`).
+- **À éviter** : les événements violents ou choquants racontés en détail (attentats, massacres, catastrophes avec victimes),
+  la politique actuelle, les sujets religieux polémiques. Une guerre ou une bataille peut être évoquée sobrement si elle est au
+  programme, sans détail macabre.
+- **Le saint du jour** : toujours en fin de vidéo, dans la carte « conseil », au format « Aujourd'hui, on fête les <prénom(s)> ».
+  Source : le calendrier des saints de **nominis.cef.fr** (site de l'Église catholique en France), à recouper avec un 2e calendrier
+  reconnu. On cite le prénom fêté, sans prosélytisme.
+- **Exactitude** : la date (jour, mois, année) et chaque fait sont vérifiés sur **deux sources sérieuses** (encyclopédie,
+  musée, archives, site institutionnel, BnF/Gallica, Larousse…). Wikipédia peut servir de point de départ mais doit être
+  recoupée. Si la date varie selon les sources, ou en cas de doute, on choisit un autre événement.
+- **Spec** : `stamp` « CE JOUR-LÀ » ; `hook` du type « 29 novembre :\nle jour où… » (1re ligne en or = la date du jour) ;
+  `table_title` = l'année ; 5-6 `rows` (« où », « qui », « quoi », « pourquoi c'est important », « le savais-tu »…) avec un `dit`
+  narratif de 1-2 phrases chacun ; `conseil` = « Aujourd'hui, on fête les … » ; `source` = les 2 sources ; `cover_text` = la date +
+  l'événement ; `cover_image_query` = une image du domaine public en lien (portrait d'époque, monument, objet…).
+- **Légende** : la date et l'événement en 1re phrase + « (garde-la) » + une vraie question (« Tu connaissais cette histoire ?
+  Oui ou non ? ») + « Bonne fête aux <prénom> ! 🎉 » + « Révise comme dans un jeu sur RéviLeague 🏆 (lien en bio) » +
+  hashtags (#cejourla #histoire #onthisday #culturegenerale + matière + prénom fêté).
 
 **Format « Info actu » (`type: "info"`, routine de 9h15, publication 10h–14h, ajouté le 22/11/2026)** — même rendu que l'Info
 brevet / bac, mais centré sur **l'actualité et le calendrier** (demande de l'utilisateur : « des news, des dates, des
