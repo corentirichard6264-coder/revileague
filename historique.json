@@ -10323,7 +10323,9 @@
     "niveau": "3e",
     "matiere": "histoire",
     "sujet": "naissance de la Ve République : 1958 (Constitution, de Gaulle)",
-    "banque": "ballot-box"
+    "banque": "ballot-box",
+    "posty_post_id": "p0mx21uouxbz02cy5mx",
+    "posty_media_id": "med0mx21u8nbccpijo1v8"
   },
   {
     "date": "2026-11-29T17:15+01:00",
@@ -10347,7 +10349,9 @@
     "niveau": "1re",
     "matiere": "anglais",
     "sujet": "look forward to + -ing : I look forward to seeing you",
-    "banque": "letters-envelope"
+    "banque": "letters-envelope",
+    "posty_post_id": "p0mx21uouxbz02cy5mx",
+    "posty_media_id": "med0mx21u8nbccpijo1v8"
   },
   {
     "date": "2026-11-29T17:15+01:00",
@@ -10371,7 +10375,9 @@
     "niveau": "Terminale",
     "matiere": "philosophie",
     "sujet": "« L'homme est un animal politique » : Aristote (Les Politiques)",
-    "banque": "greek-temple"
+    "banque": "greek-temple",
+    "posty_post_id": "p0mx21uouxbz02cy5mx",
+    "posty_media_id": "med0mx21u8nbccpijo1v8"
   },
   {
     "date": "2026-11-29T17:15+01:00",
@@ -10395,6 +10401,8 @@
     "niveau": "1re",
     "matiere": "maths",
     "sujet": "somme géométrique 1 + 2 + 4 + … + 512 = 2 puissance 10 - 1 = 1 023",
-    "banque": "cubes-stacks"
+    "banque": "cubes-stacks",
+    "posty_post_id": "p0mx21uouxbz02cy5mx",
+    "posty_media_id": "med0mx21u8nbccpijo1v8"
   }
 ]
