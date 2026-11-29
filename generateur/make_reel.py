@@ -271,6 +271,7 @@ def say(txt):
                  if 1 <= int(m[2]) <= 12 else m[0], txt)
     txt = re.sub(r"\bkm/h\b", "kilomètres heure", txt).replace("n°", "numéro ")
     txt = re.sub(r"(\d)\s*/\s*(\d)", r"\1 sur \2", txt)  # score ou note : 8/8, 12/20 (jamais « huitièmes »)
+    txt = re.sub(r"(\d)\s*cents?\b", r"\1 centimes", txt)  # « 25 cents » était lu « 25 cent(s) », comme 100
     txt = re.sub(r"\b(\d{1,2})h(\d{2})\b", r"\1 heures \2", txt)
     txt = re.sub(r"\b(\d{1,2})h\b", r"\1 heures", txt)
     txt = re.sub(r"\b1(?:er|re|ère)\b", lambda m: "première" if m[0] != "1er" else "premier", txt)
@@ -294,6 +295,7 @@ def _test_say():
     assert say("La n°4 : x² + 3 = 12") == "La numéro 4 : x au carré plus 3 égale 12"
     assert say("Philo le 14/06/2027 à 8h") == "Philo le 14 juin 2027 à 8 heures"
     assert say("12 AB • 14 B • 16 TB") == "12 assez bien, 14 B, 16 très bien"
+    assert say("25 cents") == "25 centimes" and say("deux cents élèves") == "deux cents élèves"
     assert say("élève de 1re et de Tle, OFFICIEL") == "élève de première et de terminale, officiel"
 
 # Voix off fixe (25/11/2026) : sans voix de référence, Fish Audio prenait une voix différente à chaque phrase et
