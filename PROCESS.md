@@ -14,13 +14,13 @@ corrections détaillées, XP, récompenses, rangs, classements entre joueurs. To
 |---|---|---|---|---|---|
 | 7h – 9h59 | 6h00 | Quiz du jour | `reels/AAAA-MM-JJ-quiz.mp4` | `serie` | **8 questions** (6e à 3e), matières variées, countdown 4 s, xp 400. Durée ≈ 1 min 45 |
 | 10h – 13h59 | 9h15 | **Info actu** (news éducation, dates, événements) | `reels/AAAA-MM-JJ-actu.mp4` | `info` | **Une actu ou une date à venir** utile aux élèves, en tableau de 5-6 lignes + conseil + source officielle (voir « Format Info actu »). xp 100. ≥ 61 s |
-| 14h – 17h59 | 13h15 | **Le savais-tu ?** en **carrousel photo** (pas une vidéo) | `reels/AAAA-MM-JJ-savais-1.jpg` … `-5.jpg` | `carrousel` | 5 images : couverture « Le savais-tu ? », **3 infos** (règles / astuces / méthodes, matières et niveaux variés), « Abonne-toi ! » |
+| 14h – 17h59 | 13h15 | **Info actu n°2** (calendrier / dates à venir) | `reels/AAAA-MM-JJ-actu2.mp4` | `info` | **Une 2e info utile, d'un autre sujet que celle du matin** : de préférence un « calendrier complet » (toutes les dates d'un examen, de Parcoursup, des vacances, d'un concours…), même format et mêmes règles anti fake news. xp 100. ≥ 61 s. Instagram + TikTok (pas YouTube : 3 posts/jour max) |
 | 18h – 22h59 | 17h15 | Défi de la Ligue | `reels/AAAA-MM-JJ-defi.mp4` | `serie` | **4 défis** plus durs (brevet, lycée, bac), badge de série « DÉFI • … », countdown 6 s, xp 400. Durée ≈ 1 min 10 |
 
 **Heure de publication variable (demande de l'utilisateur, 20/11/2026) : jamais la même heure d'un jour à l'autre,
 pour mesurer quel créneau donne le plus de vues.** Chaque routine tourne au début de sa fenêtre, prépare la vidéo,
 puis la **programme** dans Posty (pas de publication immédiate) à une heure choisie ainsi :
-1. Heures possibles = les heures pleines de la fenêtre (quiz 7–9, actu 10–13, savais-tu 14–17, défi 18–22).
+1. Heures possibles = les heures pleines de la fenêtre (quiz 7–9, actu 10–13, actu2 14–17, défi 18–22).
 2. Dans `historique.json`, compte combien de fois chaque heure a déjà servi pour ce format (champ `heure_publication`).
    Garde les heures les moins utilisées, **exclus l'heure utilisée la veille** pour ce format, et tires-en une au hasard.
 3. Minutes au hasard (00–59). L'heure finale doit être au moins 30 min après maintenant (sinon prends l'heure suivante).
@@ -92,6 +92,16 @@ ne lâche rien dès maintenant","dit_conseil":"...","source":"education.gouv.fr 
 - Légende : 1 phrase choc + **« (garde-la) »** + « Révise comme dans un jeu sur RéviLeague 🏆 (lien en bio) » +
   hashtags dont **l'année de naissance du public** (#2012 pour les 3e de 2026-2027, #2010 pour les 1re, #2009 pour les
   Terminales) + #brevet2027 / #bac2027 + #3eme / #lycee.
+
+**Pourquoi 2 Info actu par jour (29/11/2026, rapport Instagram + TikTok du 15 au 29/11)** : l'Info actu est le meilleur
+format sur les deux réseaux (Instagram 110 à 470 comptes touchés par post, record « Bac 2027 : les dates » à 3 259 comptes,
+83 partages, 55 enregistrements ; TikTok 580 à 800 vues, 2 à 6 % d'engagement). Le carrousel « Le savais-tu ? » ne touchait
+que 6 à 16 comptes sur Instagram et 0,3 à 1,2 % d'engagement sur TikTok : il est arrêté (le type `carrousel` reste dans
+le générateur). Règles pour les deux Info actu :
+- **jamais le même sujet le même jour** : la routine de l'après-midi lit l'Info actu du matin dans `historique.json` ;
+- l'après-midi privilégie les **calendriers complets** (le format qui a fait le plus de partages) ;
+- **appel à commenter = une vraie question** à laquelle on répond en un mot (« Tu es en zone A, B ou C ? », « Tu vises
+  quelle formation ? »), plutôt qu'un mot à recopier (CHAMPION, CERVEAU…), qui ne donne presque aucun commentaire.
 
 **Format « Info actu » (`type: "info"`, routine de 9h15, publication 10h–14h, ajouté le 22/11/2026)** — même rendu que l'Info
 brevet / bac, mais centré sur **l'actualité et le calendrier** (demande de l'utilisateur : « des news, des dates, des
