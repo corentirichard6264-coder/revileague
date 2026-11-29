@@ -119,7 +119,7 @@ le générateur). Règles pour les deux Info actu :
   recoupée. Si la date varie selon les sources, ou en cas de doute, on choisit un autre événement.
 - **Spec** : `stamp` « CE JOUR-LÀ » ; `hook` du type « 29 novembre :\nle jour où… » (1re ligne en or = la date du jour) ;
   `table_title` = l'année ; 5-6 `rows` (« où », « qui », « quoi », « pourquoi c'est important », « le savais-tu »…) avec un `dit`
-  narratif de 1-2 phrases chacun ; `conseil` = « Aujourd'hui, on fête les … » ; `source` = les 2 sources ; `cover_text` = la date +
+  narratif de 1-2 phrases chacun ; `conseil` = « Aujourd'hui, on fête les … » ; `conseil_titre` = « SAINT DU JOUR » (titre de la carte dorée) ; `source` = les 2 sources ; `cover_text` = la date +
   l'événement ; `cover_image_query` = une image du domaine public en lien (portrait d'époque, monument, objet…).
 - **Légende** : la date et l'événement en 1re phrase + « (garde-la) » + une vraie question (« Tu connaissais cette histoire ?
   Oui ou non ? ») + « Bonne fête aux <prénom> ! 🎉 » + « Révise comme dans un jeu sur RéviLeague 🏆 (lien en bio) » +

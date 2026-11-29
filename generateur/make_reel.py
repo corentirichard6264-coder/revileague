@@ -731,7 +731,7 @@ def info(spec):
                 h = bb[3] - bb[1] + 150
                 dr.rounded_rectangle([70, y0 + 10, W - 70, y0 + h + 10], 30, fill=(200, 150, 30, 255))
                 dr.rounded_rectangle([70, y0, W - 70, y0 + h], 30, fill=GOLD + (255,))
-                ctext(dr, y0 + 22, "LE CONSEIL", F("Bold", 40), NAVY + (255,))
+                ctext(dr, y0 + 22, spec.get("conseil_titre", "LE CONSEIL"), F("Bold", 40), NAVY + (255,))
                 ctext(dr, y0 + 90 - bb[1], spec["conseil"], CF, NAVY + (255,), 10)
             im.alpha_composite(layer(tip, back(t, T_C, 0.45) * out))
         if spec.get("source"):
