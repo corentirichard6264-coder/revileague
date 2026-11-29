@@ -666,8 +666,22 @@ def info(spec):
     hookf = fit(spec["hook"], "Bold", 78, W - 200)
     LF = F("Medium", 40); VF = [fit(r["value"], "Bold", 56, W - 520) for r in rows]
     CF = fit(spec["conseil"], "Bold", 50, W - 260)
-    TY, HH, RH = 660, 90, 128  # haut du tableau, en-tête, hauteur d'une ligne
+    # photo par ligne (« image » = URL, ou « image_query » = recherche Openverse domaine public / CC0) : elle apparaît
+    # sous le tableau, façon photo posée, quand la voix parle de cette ligne (demande de l'utilisateur, 29/11/2026)
+    PW, PH = 760, 400
+    pics = [q_image({"image": r.get("image"), "image_query": r.get("image_query"), "question": r["label"]}, size=(PW, PH), radius=12)
+            if (r.get("image") or r.get("image_query")) else None for r in rows]
+    has_pics = any(pics)
+    TY, HH, RH = 660, 90, (112 if has_pics else 128)  # haut du tableau, en-tête, hauteur d'une ligne
     TB = TY + HH + n * RH
+    def polaroid(k):
+        """Photo de la ligne k avec un cadre blanc et une ombre, légèrement penchée."""
+        C = Image.new("RGBA", (PW + 60, PH + 60), (0, 0, 0, 0)); d = ImageDraw.Draw(C)
+        d.rounded_rectangle([14, 18, PW + 46, PH + 50], 18, fill=(10, 14, 26, 90))
+        d.rounded_rectangle([8, 8, PW + 40, PH + 40], 18, fill=(255, 255, 255, 255))
+        C.alpha_composite(pics[k], (24, 24))
+        return C.rotate(2.5 if k % 2 else -2.5, expand=True, resample=Image.BICUBIC)
+    POL = [polaroid(k) if pics[k] is not None else None for k in range(n)]
 
     def value_patch(k, blur):
         P = Image.new("RGBA", (W - 420, RH), (0, 0, 0, 0))
@@ -724,6 +738,13 @@ def info(spec):
                                                                        fill=GOLD + (60,)), out))
             if out < 1: P.putalpha(P.getchannel("A").point(lambda v: int(v * out)))
             im.alpha_composite(P, (428, TY + HH + k * RH))
+        cur = max([j for j in range(n) if R[j] <= t and pics[j] is not None] or [-1])
+        if has_pics and cur >= 0 and t < T_C + 0.4:  # photo de la ligne en cours (ou de la dernière ligne illustrée)
+            a = prog(t, R[cur], 0.35) * (1 - prog(t, T_C, 0.4)) * out
+            Pc = POL[cur].copy()
+            if a < 1: Pc.putalpha(Pc.getchannel("A").point(lambda v: int(v * a)))
+            dy = int(40 * (1 - back(t, R[cur], 0.45)))
+            im.alpha_composite(Pc, ((W - Pc.width) // 2, TB + 16 + dy))
         if t >= T_C:
             def tip(dr):
                 y0 = TB + 50
@@ -734,7 +755,7 @@ def info(spec):
                 ctext(dr, y0 + 22, spec.get("conseil_titre", "LE CONSEIL"), F("Bold", 40), NAVY + (255,))
                 ctext(dr, y0 + 90 - bb[1], spec["conseil"], CF, NAVY + (255,), 10)
             im.alpha_composite(layer(tip, back(t, T_C, 0.45) * out))
-        if spec.get("source"):
+        if spec.get("source") and not (has_pics and cur >= 0 and t < T_C):
             im.alpha_composite(layer(lambda dr: ctext(dr, 1835, "Source : " + spec["source"], F("Medium", 32), (110, 116, 140, 255)), out))
         return im.convert("RGB")
 

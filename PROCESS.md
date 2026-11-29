@@ -121,6 +121,12 @@ le générateur). Règles pour les deux Info actu :
   `table_title` = l'année ; 5-6 `rows` (« où », « qui », « quoi », « pourquoi c'est important », « le savais-tu »…) avec un `dit`
   narratif de 1-2 phrases chacun ; `conseil` = « Aujourd'hui, on fête les … » ; `conseil_titre` = « SAINT DU JOUR » (titre de la carte dorée) ; `source` = les 2 sources ; `cover_text` = la date +
   l'événement ; `cover_image_query` = une image du domaine public en lien (portrait d'époque, monument, objet…).
+- **Photos au fil de la vidéo (29/11/2026, demande de l'utilisateur)** : ajoute à **3 ou 4 lignes** du tableau un champ
+  `image_query` (2-3 mots en anglais) ou `image` (URL directe d'une image du domaine public / CC0, ex. Wikimedia Commons) :
+  la photo apparaît sous le tableau, comme une photo posée, quand la voix parle de cette ligne. Elle doit montrer ce qui
+  est dit (le lieu, l'objet, l'époque…). **Jamais** de capture d'un jeu, film ou logo protégé, ni de personne vivante
+  reconnaissable. Vérifie chaque photo sur une image extraite (ffmpeg à l'instant de la ligne) et change-la si elle est hors
+  sujet ; sans bonne photo, laisse la ligne sans image. Ça marche aussi pour l'Info actu.
 - **Légende** : la date et l'événement en 1re phrase + « (garde-la) » + une vraie question (« Tu connaissais cette histoire ?
   Oui ou non ? ») + « Bonne fête aux <prénom> ! 🎉 » + « Révise comme dans un jeu sur RéviLeague 🏆 (lien en bio) » +
   hashtags (#cejourla #histoire #onthisday #culturegenerale + matière + prénom fêté).

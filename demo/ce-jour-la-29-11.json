@@ -20,17 +20,20 @@
   {
    "label": "le jeu",
    "value": "Pong",
-   "dit": "Son nom : Pong. Deux raquettes, une balle, un écran noir. C'est du ping-pong électronique. Pas de musique, pas de personnage : juste une balle qui rebondit d'une raquette à l'autre."
+   "dit": "Son nom : Pong. Deux raquettes, une balle, un écran noir. C'est du ping-pong électronique. Pas de musique, pas de personnage : juste une balle qui rebondit d'une raquette à l'autre.",
+   "image": "https://live.staticflickr.com/7413/9482139077_75977bb985_b.jpg"
   },
   {
    "label": "une partie",
    "value": "25 cents",
-   "dit": "On glisse une pièce de vingt-cinq cents, et la partie commence. Ultra simple, mais impossible de s'arrêter. Le principe se comprend en une seconde : tu renvoies la balle, sinon ton adversaire marque un point."
+   "dit": "On glisse une pièce de vingt-cinq cents, et la partie commence. Ultra simple, mais impossible de s'arrêter. Le principe se comprend en une seconde : tu renvoies la balle, sinon ton adversaire marque un point.",
+   "image": "https://live.staticflickr.com/2249/32698272752_d98cc8b61d_b.jpg"
   },
   {
    "label": "le succès",
    "value": "un carton immédiat",
-   "dit": "C'est le premier jeu vidéo à connaître un vrai succès commercial. Les bornes se multiplient dans les bars et les salles de jeux. Pong devient un carton immédiat, et tout le monde veut sa borne."
+   "dit": "C'est le premier jeu vidéo à connaître un vrai succès commercial. Les bornes se multiplient dans les bars et les salles de jeux. Pong devient un carton immédiat, et tout le monde veut sa borne.",
+   "image": "https://live.staticflickr.com/1522/24378241055_13e3c07b99_b.jpg"
   },
   {
    "label": "aujourd'hui",
