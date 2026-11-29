@@ -59,6 +59,12 @@
 - Aucun nouveau commentaire à traiter (fils du 27-28/11 + Bac relus, dont Olympiades de maths « Écris OLYMPIADES », quiz 8 questions « CERVEAU » et carrousels : 0 commentaire).
 - Les CTA par mot-clé n'engagent toujours pas ; les actus officielles « garde-la » restent le seul format enregistré.
 
+## Analyse du 29/11/2026 à 20h (7 derniers jours, Instagram)
+- Compte : 29 abonnés (+1 depuis hier, 9 il y a une semaine), 0 clic. Bac 2027 dates toujours seul en tête (3 962 impressions, 108 likes, 83 partages, 55 enregistrements, 5 commentaires).
+- Impressions Instagram par jour : 669, 588, 700, 614, 512, 707 (28/11) puis 426 aujourd'hui (journée en cours) : plateau autour de 500-700, pas de nouvelle hausse.
+- Seul commentaire récent : @patriciaburnotte « 8 » sous le quiz 8 questions (réponse envoyée à 14h56). Les fils du 25-29/11 + Bac sont relus : rien d'autre. Mode AUTONOME actif depuis aujourd'hui, mais sans commentaire à traiter il n'y a rien à publier.
+- Les CTA par mot-clé (BOSS, CERVEAU, score /3, OLYMPIADES) n'engagent toujours pas ; une réponse simple type « 8 » est venue d'un quiz à score.
+
 ## Commentaires fréquents
 - 3 commentaires d'élèves au total, tous sous « Bac 2027 » : une élève en Première (« Moi prémiére »), un élève qui passe les anticipées, un emoji ❤️.
   Les gens répondent à la question « Tu passes quoi en 2027 ? » : les questions ouvertes sur la classe fonctionnent mieux que les CTA de score.
