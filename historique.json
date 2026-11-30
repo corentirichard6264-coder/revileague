@@ -11008,7 +11008,7 @@
   "voix_off": true,
   "heure_publication": "16",
   "publie_a": "2026-11-30T16:46:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "reseaux_programmes": [
    "instagram",
    "tiktok"
@@ -11018,7 +11018,23 @@
   "saint_du_jour": "André",
   "partage": "Envoie-la à ton pote fan d'espace",
   "posty_post_id": "p0mx38m4pi09jb7yq2g",
-  "posty_media_id": "med0mx38lmv8h72jm75j8"
+  "posty_media_id": "med0mx38lmv8h72jm75j8",
+  "reseaux": {
+   "instagram": {
+    "statut": "delivered",
+    "lien": "https://www.instagram.com/reel/DgXvgRiNjK5/",
+    "id": "18134909698853640"
+   },
+   "tiktok": {
+    "statut": "delivered",
+    "id": "v_pub_url~v2-1.7713991273467856918"
+   }
+  },
+  "controle": {
+   "date": "2026-11-30T17:20+01:00",
+   "instagram": "delivered",
+   "tiktok": "delivered (commentaires ouverts)"
+  }
  },
  {
   "date": "2026-11-30T13:15+01:00",
@@ -11044,7 +11060,7 @@
   "voix_off": true,
   "heure_publication": "16",
   "publie_a": "2026-11-30T16:46:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "reseaux_programmes": [
    "instagram",
    "tiktok"
@@ -11054,7 +11070,23 @@
   "saint_du_jour": "André",
   "partage": "Envoie-la à ton pote fan d'espace",
   "posty_post_id": "p0mx38m4pi09jb7yq2g",
-  "posty_media_id": "med0mx38lmv8h72jm75j8"
+  "posty_media_id": "med0mx38lmv8h72jm75j8",
+  "reseaux": {
+   "instagram": {
+    "statut": "delivered",
+    "lien": "https://www.instagram.com/reel/DgXvgRiNjK5/",
+    "id": "18134909698853640"
+   },
+   "tiktok": {
+    "statut": "delivered",
+    "id": "v_pub_url~v2-1.7713991273467856918"
+   }
+  },
+  "controle": {
+   "date": "2026-11-30T17:20+01:00",
+   "instagram": "delivered",
+   "tiktok": "delivered (commentaires ouverts)"
+  }
  },
  {
   "date": "2026-11-30T13:15+01:00",
@@ -11080,7 +11112,7 @@
   "voix_off": true,
   "heure_publication": "16",
   "publie_a": "2026-11-30T16:46:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "reseaux_programmes": [
    "instagram",
    "tiktok"
@@ -11090,7 +11122,23 @@
   "saint_du_jour": "André",
   "partage": "Envoie-la à ton pote fan d'espace",
   "posty_post_id": "p0mx38m4pi09jb7yq2g",
-  "posty_media_id": "med0mx38lmv8h72jm75j8"
+  "posty_media_id": "med0mx38lmv8h72jm75j8",
+  "reseaux": {
+   "instagram": {
+    "statut": "delivered",
+    "lien": "https://www.instagram.com/reel/DgXvgRiNjK5/",
+    "id": "18134909698853640"
+   },
+   "tiktok": {
+    "statut": "delivered",
+    "id": "v_pub_url~v2-1.7713991273467856918"
+   }
+  },
+  "controle": {
+   "date": "2026-11-30T17:20+01:00",
+   "instagram": "delivered",
+   "tiktok": "delivered (commentaires ouverts)"
+  }
  },
  {
   "date": "2026-11-30T13:15+01:00",
@@ -11116,7 +11164,7 @@
   "voix_off": true,
   "heure_publication": "16",
   "publie_a": "2026-11-30T16:46:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "reseaux_programmes": [
    "instagram",
    "tiktok"
@@ -11126,7 +11174,23 @@
   "saint_du_jour": "André",
   "partage": "Envoie-la à ton pote fan d'espace",
   "posty_post_id": "p0mx38m4pi09jb7yq2g",
-  "posty_media_id": "med0mx38lmv8h72jm75j8"
+  "posty_media_id": "med0mx38lmv8h72jm75j8",
+  "reseaux": {
+   "instagram": {
+    "statut": "delivered",
+    "lien": "https://www.instagram.com/reel/DgXvgRiNjK5/",
+    "id": "18134909698853640"
+   },
+   "tiktok": {
+    "statut": "delivered",
+    "id": "v_pub_url~v2-1.7713991273467856918"
+   }
+  },
+  "controle": {
+   "date": "2026-11-30T17:20+01:00",
+   "instagram": "delivered",
+   "tiktok": "delivered (commentaires ouverts)"
+  }
  },
  {
   "date": "2026-11-30T13:15+01:00",
@@ -11152,7 +11216,7 @@
   "voix_off": true,
   "heure_publication": "16",
   "publie_a": "2026-11-30T16:46:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "reseaux_programmes": [
    "instagram",
    "tiktok"
@@ -11162,7 +11226,23 @@
   "saint_du_jour": "André",
   "partage": "Envoie-la à ton pote fan d'espace",
   "posty_post_id": "p0mx38m4pi09jb7yq2g",
-  "posty_media_id": "med0mx38lmv8h72jm75j8"
+  "posty_media_id": "med0mx38lmv8h72jm75j8",
+  "reseaux": {
+   "instagram": {
+    "statut": "delivered",
+    "lien": "https://www.instagram.com/reel/DgXvgRiNjK5/",
+    "id": "18134909698853640"
+   },
+   "tiktok": {
+    "statut": "delivered",
+    "id": "v_pub_url~v2-1.7713991273467856918"
+   }
+  },
+  "controle": {
+   "date": "2026-11-30T17:20+01:00",
+   "instagram": "delivered",
+   "tiktok": "delivered (commentaires ouverts)"
+  }
  },
  {
   "date": "2026-11-30T13:15+01:00",
@@ -11188,7 +11268,7 @@
   "voix_off": true,
   "heure_publication": "16",
   "publie_a": "2026-11-30T16:46:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "reseaux_programmes": [
    "instagram",
    "tiktok"
@@ -11198,6 +11278,130 @@
   "saint_du_jour": "André",
   "partage": "Envoie-la à ton pote fan d'espace",
   "posty_post_id": "p0mx38m4pi09jb7yq2g",
-  "posty_media_id": "med0mx38lmv8h72jm75j8"
+  "posty_media_id": "med0mx38lmv8h72jm75j8",
+  "reseaux": {
+   "instagram": {
+    "statut": "delivered",
+    "lien": "https://www.instagram.com/reel/DgXvgRiNjK5/",
+    "id": "18134909698853640"
+   },
+   "tiktok": {
+    "statut": "delivered",
+    "id": "v_pub_url~v2-1.7713991273467856918"
+   }
+  },
+  "controle": {
+   "date": "2026-11-30T17:20+01:00",
+   "instagram": "delivered",
+   "tiktok": "delivered (commentaires ouverts)"
+  }
+ },
+ {
+  "date": "2026-11-30T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "serie",
+  "format": "Défi de la Ligue",
+  "hook": "Impossible de faire 4/4\nsans réviser",
+  "fichier": "reels/2026-11-30-defi.mp4",
+  "couverture": "reels/2026-11-30-defi-cover.jpg",
+  "heure_publication": "20",
+  "publie_a": "2026-11-30T20:15:00+01:00",
+  "statut": "scheduled",
+  "cover_banque": "study-desk",
+  "duree_s": 68.0,
+  "voix_off": true,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "posty_post_id": "p0mx3h5f1sf246x2z9l",
+  "posty_media_id": "med0mx3h4w4rcyyr8hc15",
+  "question_n": 1,
+  "niveau": "3e",
+  "matiere": "SVT",
+  "sujet": "lieu de fabrication des globules rouges : la moelle osseuse rouge",
+  "banque": "blood-cells"
+ },
+ {
+  "date": "2026-11-30T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "serie",
+  "format": "Défi de la Ligue",
+  "hook": "Impossible de faire 4/4\nsans réviser",
+  "fichier": "reels/2026-11-30-defi.mp4",
+  "couverture": "reels/2026-11-30-defi-cover.jpg",
+  "heure_publication": "20",
+  "publie_a": "2026-11-30T20:15:00+01:00",
+  "statut": "scheduled",
+  "cover_banque": "study-desk",
+  "duree_s": 68.0,
+  "voix_off": true,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "posty_post_id": "p0mx3h5f1sf246x2z9l",
+  "posty_media_id": "med0mx3h4w4rcyyr8hc15",
+  "question_n": 2,
+  "niveau": "1re",
+  "matiere": "français",
+  "sujet": "auteur de la nouvelle fantastique Le Horla (Maupassant, 1887)",
+  "banque": "open-book"
+ },
+ {
+  "date": "2026-11-30T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "serie",
+  "format": "Défi de la Ligue",
+  "hook": "Impossible de faire 4/4\nsans réviser",
+  "fichier": "reels/2026-11-30-defi.mp4",
+  "couverture": "reels/2026-11-30-defi-cover.jpg",
+  "heure_publication": "20",
+  "publie_a": "2026-11-30T20:15:00+01:00",
+  "statut": "scheduled",
+  "cover_banque": "study-desk",
+  "duree_s": 68.0,
+  "voix_off": true,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "posty_post_id": "p0mx3h5f1sf246x2z9l",
+  "posty_media_id": "med0mx3h4w4rcyyr8hc15",
+  "question_n": 3,
+  "niveau": "Terminale",
+  "matiere": "histoire",
+  "sujet": "fin de l'URSS : décembre 1991 (démission de Gorbatchev le 25)",
+  "banque": "moscow-kremlin"
+ },
+ {
+  "date": "2026-11-30T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "serie",
+  "format": "Défi de la Ligue",
+  "hook": "Impossible de faire 4/4\nsans réviser",
+  "fichier": "reels/2026-11-30-defi.mp4",
+  "couverture": "reels/2026-11-30-defi-cover.jpg",
+  "heure_publication": "20",
+  "publie_a": "2026-11-30T20:15:00+01:00",
+  "statut": "scheduled",
+  "cover_banque": "study-desk",
+  "duree_s": 68.0,
+  "voix_off": true,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "posty_post_id": "p0mx3h5f1sf246x2z9l",
+  "posty_media_id": "med0mx3h4w4rcyyr8hc15",
+  "question_n": 4,
+  "niveau": "Terminale",
+  "matiere": "maths",
+  "sujet": "intégrale de 0 à 1 de x² dx = 1/3 (primitive x³/3)",
+  "banque": "geometry-tools"
  }
 ]
