@@ -65,6 +65,13 @@
 - Seul commentaire récent : @patriciaburnotte « 8 » sous le quiz 8 questions (réponse envoyée à 14h56). Les fils du 25-29/11 + Bac sont relus : rien d'autre. Mode AUTONOME actif depuis aujourd'hui, mais sans commentaire à traiter il n'y a rien à publier.
 - Les CTA par mot-clé (BOSS, CERVEAU, score /3, OLYMPIADES) n'engagent toujours pas ; une réponse simple type « 8 » est venue d'un quiz à score.
 
+## Analyse du 30/11/2026 à 20h (7 derniers jours, Instagram)
+- Compte : 29 abonnés (stable, 20 il y a une semaine), 4 664 impressions sur 23-30/11 (7 357 la semaine d'avant, qui contenait le pic Bac), 4 034 comptes touchés, 107 interactions, 19 enregistrements, 0 clic, 47 posts (stories comprises).
+- Impressions par jour : 669, 588, 700, 614, 512, 707, 570 puis 304 aujourd'hui (journée en cours) : plateau 500-700, pas de nouveau pic. Seuls 2 commentaires en 7 jours (29/11, « 8 »).
+- Meilleurs posts de la semaine : Concours général du collège 545 impressions (11 likes, 7 enregistrements), Olympiades de maths 419, Vacances de Noël 302, Concours général lycée 261. Le quiz 8 questions du 24/11 ne fait que 182.
+- Aucun nouveau commentaire à traiter (fils du 29-30/11 + Bac relus). Les nouveaux formats (« ce jour-là », Goncourt des lycéens avec « Oui ou non ? ») n'ont pas encore de commentaire.
+- Les actus officielles qui touchent une classe restent le seul format enregistré ; les CTA oui/non sont à suivre.
+
 ## Commentaires fréquents
 - 3 commentaires d'élèves au total, tous sous « Bac 2027 » : une élève en Première (« Moi prémiére »), un élève qui passe les anticipées, un emoji ❤️.
   Les gens répondent à la question « Tu passes quoi en 2027 ? » : les questions ouvertes sur la classe fonctionnent mieux que les CTA de score.
