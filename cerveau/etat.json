@@ -6,16 +6,16 @@
     "17959282623323296"
   ],
   "story_en_attente": {
-    "date": "2026-11-29",
-    "badge": "6e • Anglais",
-    "question": "Comment dit-on\n« chat » en anglais ?",
+    "date": "2026-11-30",
+    "badge": "5e • SVT",
+    "question": "Quel gaz les plantes\nabsorbent-elles pour\nla photosynthèse ?",
     "options": [
-      "Dog",
-      "Cat",
-      "Bird"
+      "Oxygène",
+      "CO2",
+      "Azote"
     ],
-    "reponse": "Cat",
-    "explication": "« Chat » se dit « cat » en anglais.\n(dog = chien, bird = oiseau)"
+    "reponse": "CO2",
+    "explication": "Les plantes absorbent le CO2\n(dioxyde de carbone) et rejettent\nde l'oxygène grâce à la lumière."
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -25,6 +25,7 @@
     "capitale de l'Italie (Rome)",
     "9 x 7 (63)",
     "début de la Révolution française (1789)",
-    "« chat » en anglais (cat)"
+    "« chat » en anglais (cat)",
+    "gaz absorbé par les plantes (CO2)"
   ]
 }
