@@ -10498,7 +10498,7 @@
     "fichier": "reels/2026-11-30-quiz.mp4",
     "heure_publication": "8",
     "publie_a": "2026-11-30T08:21:00+01:00",
-    "statut": "scheduled",
+    "statut": "delivered",
     "cover_banque": "lockers",
     "duree_s": 111.9,
     "voix_off": true,
@@ -10513,7 +10513,13 @@
     "niveau": "6e",
     "matiere": "géographie",
     "sujet": "plus grand océan du monde (Pacifique)",
-    "banque": "ocean-waves"
+    "banque": "ocean-waves",
+    "controle": {
+      "verifie_a": "2026-11-30T09:23+01:00",
+      "instagram": "delivered https://www.instagram.com/reel/DgW1vtXBuFk/",
+      "tiktok": "delivered",
+      "youtube": "delivered public https://www.youtube.com/watch?v=893UGiN-oSw"
+    }
   },
   {
     "date": "2026-11-30T06:00+01:00",
@@ -10524,7 +10530,7 @@
     "fichier": "reels/2026-11-30-quiz.mp4",
     "heure_publication": "8",
     "publie_a": "2026-11-30T08:21:00+01:00",
-    "statut": "scheduled",
+    "statut": "delivered",
     "cover_banque": "lockers",
     "duree_s": 111.9,
     "voix_off": true,
@@ -10539,7 +10545,13 @@
     "niveau": "6e",
     "matiere": "anglais",
     "sujet": "« yellow » en français (jaune)",
-    "banque": "school-bus"
+    "banque": "school-bus",
+    "controle": {
+      "verifie_a": "2026-11-30T09:23+01:00",
+      "instagram": "delivered https://www.instagram.com/reel/DgW1vtXBuFk/",
+      "tiktok": "delivered",
+      "youtube": "delivered public https://www.youtube.com/watch?v=893UGiN-oSw"
+    }
   },
   {
     "date": "2026-11-30T06:00+01:00",
@@ -10550,7 +10562,7 @@
     "fichier": "reels/2026-11-30-quiz.mp4",
     "heure_publication": "8",
     "publie_a": "2026-11-30T08:21:00+01:00",
-    "statut": "scheduled",
+    "statut": "delivered",
     "cover_banque": "lockers",
     "duree_s": 111.9,
     "voix_off": true,
@@ -10565,7 +10577,13 @@
     "niveau": "6e",
     "matiere": "maths",
     "sujet": "moitié de 150 (75)",
-    "banque": "pizza-fractions"
+    "banque": "pizza-fractions",
+    "controle": {
+      "verifie_a": "2026-11-30T09:23+01:00",
+      "instagram": "delivered https://www.instagram.com/reel/DgW1vtXBuFk/",
+      "tiktok": "delivered",
+      "youtube": "delivered public https://www.youtube.com/watch?v=893UGiN-oSw"
+    }
   },
   {
     "date": "2026-11-30T06:00+01:00",
@@ -10576,7 +10594,7 @@
     "fichier": "reels/2026-11-30-quiz.mp4",
     "heure_publication": "8",
     "publie_a": "2026-11-30T08:21:00+01:00",
-    "statut": "scheduled",
+    "statut": "delivered",
     "cover_banque": "lockers",
     "duree_s": 111.9,
     "voix_off": true,
@@ -10590,7 +10608,13 @@
     "question_n": 4,
     "niveau": "5e",
     "matiere": "SVT",
-    "sujet": "animal qui ne mange que des plantes : herbivore"
+    "sujet": "animal qui ne mange que des plantes : herbivore",
+    "controle": {
+      "verifie_a": "2026-11-30T09:23+01:00",
+      "instagram": "delivered https://www.instagram.com/reel/DgW1vtXBuFk/",
+      "tiktok": "delivered",
+      "youtube": "delivered public https://www.youtube.com/watch?v=893UGiN-oSw"
+    }
   },
   {
     "date": "2026-11-30T06:00+01:00",
@@ -10601,7 +10625,7 @@
     "fichier": "reels/2026-11-30-quiz.mp4",
     "heure_publication": "8",
     "publie_a": "2026-11-30T08:21:00+01:00",
-    "statut": "scheduled",
+    "statut": "delivered",
     "cover_banque": "lockers",
     "duree_s": 111.9,
     "voix_off": true,
@@ -10616,7 +10640,13 @@
     "niveau": "5e",
     "matiere": "histoire",
     "sujet": "ville où Jeanne d'Arc a été brûlée (Rouen, 30 mai 1431)",
-    "banque": "medieval-castle"
+    "banque": "medieval-castle",
+    "controle": {
+      "verifie_a": "2026-11-30T09:23+01:00",
+      "instagram": "delivered https://www.instagram.com/reel/DgW1vtXBuFk/",
+      "tiktok": "delivered",
+      "youtube": "delivered public https://www.youtube.com/watch?v=893UGiN-oSw"
+    }
   },
   {
     "date": "2026-11-30T06:00+01:00",
@@ -10627,7 +10657,7 @@
     "fichier": "reels/2026-11-30-quiz.mp4",
     "heure_publication": "8",
     "publie_a": "2026-11-30T08:21:00+01:00",
-    "statut": "scheduled",
+    "statut": "delivered",
     "cover_banque": "lockers",
     "duree_s": 111.9,
     "voix_off": true,
@@ -10642,7 +10672,13 @@
     "niveau": "4e",
     "matiere": "physique-chimie",
     "sujet": "formule du dioxyde de carbone (CO2)",
-    "banque": "atom"
+    "banque": "atom",
+    "controle": {
+      "verifie_a": "2026-11-30T09:23+01:00",
+      "instagram": "delivered https://www.instagram.com/reel/DgW1vtXBuFk/",
+      "tiktok": "delivered",
+      "youtube": "delivered public https://www.youtube.com/watch?v=893UGiN-oSw"
+    }
   },
   {
     "date": "2026-11-30T06:00+01:00",
@@ -10653,7 +10689,7 @@
     "fichier": "reels/2026-11-30-quiz.mp4",
     "heure_publication": "8",
     "publie_a": "2026-11-30T08:21:00+01:00",
-    "statut": "scheduled",
+    "statut": "delivered",
     "cover_banque": "lockers",
     "duree_s": 111.9,
     "voix_off": true,
@@ -10668,7 +10704,13 @@
     "niveau": "4e",
     "matiere": "français",
     "sujet": "passé composé de mourir : je suis mort (auxiliaire être)",
-    "banque": "quill-ink"
+    "banque": "quill-ink",
+    "controle": {
+      "verifie_a": "2026-11-30T09:23+01:00",
+      "instagram": "delivered https://www.instagram.com/reel/DgW1vtXBuFk/",
+      "tiktok": "delivered",
+      "youtube": "delivered public https://www.youtube.com/watch?v=893UGiN-oSw"
+    }
   },
   {
     "date": "2026-11-30T06:00+01:00",
@@ -10679,7 +10721,7 @@
     "fichier": "reels/2026-11-30-quiz.mp4",
     "heure_publication": "8",
     "publie_a": "2026-11-30T08:21:00+01:00",
-    "statut": "scheduled",
+    "statut": "delivered",
     "cover_banque": "lockers",
     "duree_s": 111.9,
     "voix_off": true,
@@ -10694,7 +10736,13 @@
     "niveau": "3e",
     "matiere": "maths",
     "sujet": "racine carrée de 0,81 (0,9)",
-    "banque": "calculator"
+    "banque": "calculator",
+    "controle": {
+      "verifie_a": "2026-11-30T09:23+01:00",
+      "instagram": "delivered https://www.instagram.com/reel/DgW1vtXBuFk/",
+      "tiktok": "delivered",
+      "youtube": "delivered public https://www.youtube.com/watch?v=893UGiN-oSw"
+    }
   },
   {
     "date": "2026-11-30T09:15+01:00",
@@ -10719,7 +10767,7 @@
     "voix_off": true,
     "heure_publication": "10",
     "publie_a": "2026-11-30T10:10:00+01:00",
-    "statut": "a_programmer",
+    "statut": "scheduled",
     "reseaux_programmes": [
       "instagram",
       "tiktok",
@@ -10727,7 +10775,9 @@
     ],
     "question_n": 1,
     "sujet": "Prix Goncourt des lycéens 2026 (Lilia Hassaine, « Je », 26 nov. à Rennes) : lauréate = Lilia Hassaine",
-    "partage": "Envoie-la à ton pote qui dévore les livres"
+    "partage": "Envoie-la à ton pote qui dévore les livres",
+    "posty_post_id": "p0mx303d400wo1cmbfq",
+    "posty_media_id": "med0mx302pyx2jg90s7ad"
   },
   {
     "date": "2026-11-30T09:15+01:00",
@@ -10752,7 +10802,7 @@
     "voix_off": true,
     "heure_publication": "10",
     "publie_a": "2026-11-30T10:10:00+01:00",
-    "statut": "a_programmer",
+    "statut": "scheduled",
     "reseaux_programmes": [
       "instagram",
       "tiktok",
@@ -10760,7 +10810,9 @@
     ],
     "question_n": 2,
     "sujet": "Prix Goncourt des lycéens 2026 (Lilia Hassaine, « Je », 26 nov. à Rennes) : le roman = « Je » (Gallimard)",
-    "partage": "Envoie-la à ton pote qui dévore les livres"
+    "partage": "Envoie-la à ton pote qui dévore les livres",
+    "posty_post_id": "p0mx303d400wo1cmbfq",
+    "posty_media_id": "med0mx302pyx2jg90s7ad"
   },
   {
     "date": "2026-11-30T09:15+01:00",
@@ -10785,7 +10837,7 @@
     "voix_off": true,
     "heure_publication": "10",
     "publie_a": "2026-11-30T10:10:00+01:00",
-    "statut": "a_programmer",
+    "statut": "scheduled",
     "reseaux_programmes": [
       "instagram",
       "tiktok",
@@ -10793,7 +10845,9 @@
     ],
     "question_n": 3,
     "sujet": "Prix Goncourt des lycéens 2026 (Lilia Hassaine, « Je », 26 nov. à Rennes) : l'histoire = d'après Jane Eyre",
-    "partage": "Envoie-la à ton pote qui dévore les livres"
+    "partage": "Envoie-la à ton pote qui dévore les livres",
+    "posty_post_id": "p0mx303d400wo1cmbfq",
+    "posty_media_id": "med0mx302pyx2jg90s7ad"
   },
   {
     "date": "2026-11-30T09:15+01:00",
@@ -10818,7 +10872,7 @@
     "voix_off": true,
     "heure_publication": "10",
     "publie_a": "2026-11-30T10:10:00+01:00",
-    "statut": "a_programmer",
+    "statut": "scheduled",
     "reseaux_programmes": [
       "instagram",
       "tiktok",
@@ -10826,7 +10880,9 @@
     ],
     "question_n": 4,
     "sujet": "Prix Goncourt des lycéens 2026 (Lilia Hassaine, « Je », 26 nov. à Rennes) : qui vote = près de 2 000 élèves",
-    "partage": "Envoie-la à ton pote qui dévore les livres"
+    "partage": "Envoie-la à ton pote qui dévore les livres",
+    "posty_post_id": "p0mx303d400wo1cmbfq",
+    "posty_media_id": "med0mx302pyx2jg90s7ad"
   },
   {
     "date": "2026-11-30T09:15+01:00",
@@ -10851,7 +10907,7 @@
     "voix_off": true,
     "heure_publication": "10",
     "publie_a": "2026-11-30T10:10:00+01:00",
-    "statut": "a_programmer",
+    "statut": "scheduled",
     "reseaux_programmes": [
       "instagram",
       "tiktok",
@@ -10859,7 +10915,9 @@
     ],
     "question_n": 5,
     "sujet": "Prix Goncourt des lycéens 2026 (Lilia Hassaine, « Je », 26 nov. à Rennes) : la finale = 12 délégués à Rennes",
-    "partage": "Envoie-la à ton pote qui dévore les livres"
+    "partage": "Envoie-la à ton pote qui dévore les livres",
+    "posty_post_id": "p0mx303d400wo1cmbfq",
+    "posty_media_id": "med0mx302pyx2jg90s7ad"
   },
   {
     "date": "2026-11-30T09:15+01:00",
@@ -10884,7 +10942,7 @@
     "voix_off": true,
     "heure_publication": "10",
     "publie_a": "2026-11-30T10:10:00+01:00",
-    "statut": "a_programmer",
+    "statut": "scheduled",
     "reseaux_programmes": [
       "instagram",
       "tiktok",
@@ -10892,6 +10950,8 @@
     ],
     "question_n": 6,
     "sujet": "Prix Goncourt des lycéens 2026 (Lilia Hassaine, « Je », 26 nov. à Rennes) : qui participe = de la 2de au BTS",
-    "partage": "Envoie-la à ton pote qui dévore les livres"
+    "partage": "Envoie-la à ton pote qui dévore les livres",
+    "posty_post_id": "p0mx303d400wo1cmbfq",
+    "posty_media_id": "med0mx302pyx2jg90s7ad"
   }
 ]
