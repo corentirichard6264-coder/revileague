@@ -10695,5 +10695,203 @@
     "matiere": "maths",
     "sujet": "racine carrée de 0,81 (0,9)",
     "banque": "calculator"
+  },
+  {
+    "date": "2026-11-30T09:15+01:00",
+    "creneau": "10h-13h59",
+    "type": "info",
+    "format": "Info actu",
+    "niveau": "2de à BTS",
+    "matiere": "français / lecture",
+    "hook": "Goncourt des lycéens :\n12 élèves ont choisi\nle roman de l'année",
+    "stamp": "NEWS",
+    "source": "education.gouv.fr (page « Le Prix Goncourt des lycéens », 23/11/2026) ; presse : ActuaLitté, L'Express Éducation, Ouest-France (26/11/2026)",
+    "sources": [
+      "https://www.education.gouv.fr/le-prix-goncourt-des-lyceens-465855",
+      "https://actualitte.com/article/135491/prix-litteraires/lilia-hassaine-remporte-le-prix-goncourt-des-lyceens-2026",
+      "https://lexpress-education.com/actualites/goncourt-des-lyceens-2026-lilia-hassaine-je/",
+      "https://www.ouest-france.fr/culture/livres/goncourt-des-lyceens-2026-lilia-hassaine-remporte-le-prix-pour-son-roman-je-2d6c3aa4-e978-11f1-9b33-2f81462d3339"
+    ],
+    "fichier": "reels/2026-11-30-actu.mp4",
+    "couverture": "reels/2026-11-30-actu-cover.jpg",
+    "cover_banque": "library",
+    "duree_s": 63.3,
+    "voix_off": true,
+    "heure_publication": "10",
+    "publie_a": "2026-11-30T10:10:00+01:00",
+    "statut": "a_programmer",
+    "reseaux_programmes": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "question_n": 1,
+    "sujet": "Prix Goncourt des lycéens 2026 (Lilia Hassaine, « Je », 26 nov. à Rennes) : lauréate = Lilia Hassaine",
+    "partage": "Envoie-la à ton pote qui dévore les livres"
+  },
+  {
+    "date": "2026-11-30T09:15+01:00",
+    "creneau": "10h-13h59",
+    "type": "info",
+    "format": "Info actu",
+    "niveau": "2de à BTS",
+    "matiere": "français / lecture",
+    "hook": "Goncourt des lycéens :\n12 élèves ont choisi\nle roman de l'année",
+    "stamp": "NEWS",
+    "source": "education.gouv.fr (page « Le Prix Goncourt des lycéens », 23/11/2026) ; presse : ActuaLitté, L'Express Éducation, Ouest-France (26/11/2026)",
+    "sources": [
+      "https://www.education.gouv.fr/le-prix-goncourt-des-lyceens-465855",
+      "https://actualitte.com/article/135491/prix-litteraires/lilia-hassaine-remporte-le-prix-goncourt-des-lyceens-2026",
+      "https://lexpress-education.com/actualites/goncourt-des-lyceens-2026-lilia-hassaine-je/",
+      "https://www.ouest-france.fr/culture/livres/goncourt-des-lyceens-2026-lilia-hassaine-remporte-le-prix-pour-son-roman-je-2d6c3aa4-e978-11f1-9b33-2f81462d3339"
+    ],
+    "fichier": "reels/2026-11-30-actu.mp4",
+    "couverture": "reels/2026-11-30-actu-cover.jpg",
+    "cover_banque": "library",
+    "duree_s": 63.3,
+    "voix_off": true,
+    "heure_publication": "10",
+    "publie_a": "2026-11-30T10:10:00+01:00",
+    "statut": "a_programmer",
+    "reseaux_programmes": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "question_n": 2,
+    "sujet": "Prix Goncourt des lycéens 2026 (Lilia Hassaine, « Je », 26 nov. à Rennes) : le roman = « Je » (Gallimard)",
+    "partage": "Envoie-la à ton pote qui dévore les livres"
+  },
+  {
+    "date": "2026-11-30T09:15+01:00",
+    "creneau": "10h-13h59",
+    "type": "info",
+    "format": "Info actu",
+    "niveau": "2de à BTS",
+    "matiere": "français / lecture",
+    "hook": "Goncourt des lycéens :\n12 élèves ont choisi\nle roman de l'année",
+    "stamp": "NEWS",
+    "source": "education.gouv.fr (page « Le Prix Goncourt des lycéens », 23/11/2026) ; presse : ActuaLitté, L'Express Éducation, Ouest-France (26/11/2026)",
+    "sources": [
+      "https://www.education.gouv.fr/le-prix-goncourt-des-lyceens-465855",
+      "https://actualitte.com/article/135491/prix-litteraires/lilia-hassaine-remporte-le-prix-goncourt-des-lyceens-2026",
+      "https://lexpress-education.com/actualites/goncourt-des-lyceens-2026-lilia-hassaine-je/",
+      "https://www.ouest-france.fr/culture/livres/goncourt-des-lyceens-2026-lilia-hassaine-remporte-le-prix-pour-son-roman-je-2d6c3aa4-e978-11f1-9b33-2f81462d3339"
+    ],
+    "fichier": "reels/2026-11-30-actu.mp4",
+    "couverture": "reels/2026-11-30-actu-cover.jpg",
+    "cover_banque": "library",
+    "duree_s": 63.3,
+    "voix_off": true,
+    "heure_publication": "10",
+    "publie_a": "2026-11-30T10:10:00+01:00",
+    "statut": "a_programmer",
+    "reseaux_programmes": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "question_n": 3,
+    "sujet": "Prix Goncourt des lycéens 2026 (Lilia Hassaine, « Je », 26 nov. à Rennes) : l'histoire = d'après Jane Eyre",
+    "partage": "Envoie-la à ton pote qui dévore les livres"
+  },
+  {
+    "date": "2026-11-30T09:15+01:00",
+    "creneau": "10h-13h59",
+    "type": "info",
+    "format": "Info actu",
+    "niveau": "2de à BTS",
+    "matiere": "français / lecture",
+    "hook": "Goncourt des lycéens :\n12 élèves ont choisi\nle roman de l'année",
+    "stamp": "NEWS",
+    "source": "education.gouv.fr (page « Le Prix Goncourt des lycéens », 23/11/2026) ; presse : ActuaLitté, L'Express Éducation, Ouest-France (26/11/2026)",
+    "sources": [
+      "https://www.education.gouv.fr/le-prix-goncourt-des-lyceens-465855",
+      "https://actualitte.com/article/135491/prix-litteraires/lilia-hassaine-remporte-le-prix-goncourt-des-lyceens-2026",
+      "https://lexpress-education.com/actualites/goncourt-des-lyceens-2026-lilia-hassaine-je/",
+      "https://www.ouest-france.fr/culture/livres/goncourt-des-lyceens-2026-lilia-hassaine-remporte-le-prix-pour-son-roman-je-2d6c3aa4-e978-11f1-9b33-2f81462d3339"
+    ],
+    "fichier": "reels/2026-11-30-actu.mp4",
+    "couverture": "reels/2026-11-30-actu-cover.jpg",
+    "cover_banque": "library",
+    "duree_s": 63.3,
+    "voix_off": true,
+    "heure_publication": "10",
+    "publie_a": "2026-11-30T10:10:00+01:00",
+    "statut": "a_programmer",
+    "reseaux_programmes": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "question_n": 4,
+    "sujet": "Prix Goncourt des lycéens 2026 (Lilia Hassaine, « Je », 26 nov. à Rennes) : qui vote = près de 2 000 élèves",
+    "partage": "Envoie-la à ton pote qui dévore les livres"
+  },
+  {
+    "date": "2026-11-30T09:15+01:00",
+    "creneau": "10h-13h59",
+    "type": "info",
+    "format": "Info actu",
+    "niveau": "2de à BTS",
+    "matiere": "français / lecture",
+    "hook": "Goncourt des lycéens :\n12 élèves ont choisi\nle roman de l'année",
+    "stamp": "NEWS",
+    "source": "education.gouv.fr (page « Le Prix Goncourt des lycéens », 23/11/2026) ; presse : ActuaLitté, L'Express Éducation, Ouest-France (26/11/2026)",
+    "sources": [
+      "https://www.education.gouv.fr/le-prix-goncourt-des-lyceens-465855",
+      "https://actualitte.com/article/135491/prix-litteraires/lilia-hassaine-remporte-le-prix-goncourt-des-lyceens-2026",
+      "https://lexpress-education.com/actualites/goncourt-des-lyceens-2026-lilia-hassaine-je/",
+      "https://www.ouest-france.fr/culture/livres/goncourt-des-lyceens-2026-lilia-hassaine-remporte-le-prix-pour-son-roman-je-2d6c3aa4-e978-11f1-9b33-2f81462d3339"
+    ],
+    "fichier": "reels/2026-11-30-actu.mp4",
+    "couverture": "reels/2026-11-30-actu-cover.jpg",
+    "cover_banque": "library",
+    "duree_s": 63.3,
+    "voix_off": true,
+    "heure_publication": "10",
+    "publie_a": "2026-11-30T10:10:00+01:00",
+    "statut": "a_programmer",
+    "reseaux_programmes": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "question_n": 5,
+    "sujet": "Prix Goncourt des lycéens 2026 (Lilia Hassaine, « Je », 26 nov. à Rennes) : la finale = 12 délégués à Rennes",
+    "partage": "Envoie-la à ton pote qui dévore les livres"
+  },
+  {
+    "date": "2026-11-30T09:15+01:00",
+    "creneau": "10h-13h59",
+    "type": "info",
+    "format": "Info actu",
+    "niveau": "2de à BTS",
+    "matiere": "français / lecture",
+    "hook": "Goncourt des lycéens :\n12 élèves ont choisi\nle roman de l'année",
+    "stamp": "NEWS",
+    "source": "education.gouv.fr (page « Le Prix Goncourt des lycéens », 23/11/2026) ; presse : ActuaLitté, L'Express Éducation, Ouest-France (26/11/2026)",
+    "sources": [
+      "https://www.education.gouv.fr/le-prix-goncourt-des-lyceens-465855",
+      "https://actualitte.com/article/135491/prix-litteraires/lilia-hassaine-remporte-le-prix-goncourt-des-lyceens-2026",
+      "https://lexpress-education.com/actualites/goncourt-des-lyceens-2026-lilia-hassaine-je/",
+      "https://www.ouest-france.fr/culture/livres/goncourt-des-lyceens-2026-lilia-hassaine-remporte-le-prix-pour-son-roman-je-2d6c3aa4-e978-11f1-9b33-2f81462d3339"
+    ],
+    "fichier": "reels/2026-11-30-actu.mp4",
+    "couverture": "reels/2026-11-30-actu-cover.jpg",
+    "cover_banque": "library",
+    "duree_s": 63.3,
+    "voix_off": true,
+    "heure_publication": "10",
+    "publie_a": "2026-11-30T10:10:00+01:00",
+    "statut": "a_programmer",
+    "reseaux_programmes": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "question_n": 6,
+    "sujet": "Prix Goncourt des lycéens 2026 (Lilia Hassaine, « Je », 26 nov. à Rennes) : qui participe = de la 2de au BTS",
+    "partage": "Envoie-la à ton pote qui dévore les livres"
   }
 ]
