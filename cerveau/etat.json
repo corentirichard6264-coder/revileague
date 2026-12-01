@@ -6,16 +6,16 @@
     "17959282623323296"
   ],
   "story_en_attente": {
-    "date": "2026-11-30",
-    "badge": "5e • SVT",
-    "question": "Quel gaz les plantes\nabsorbent-elles pour\nla photosynthèse ?",
+    "date": "2026-12-01",
+    "badge": "6e • Maths",
+    "question": "Combien de degrés\nmesure un angle droit ?",
     "options": [
-      "Oxygène",
-      "CO2",
-      "Azote"
+      "45",
+      "90",
+      "180"
     ],
-    "reponse": "CO2",
-    "explication": "Les plantes absorbent le CO2\n(dioxyde de carbone) et rejettent\nde l'oxygène grâce à la lumière."
+    "reponse": "90",
+    "explication": "Un angle droit mesure 90 degrés.\n(45 = demi-angle droit, 180 = angle plat)"
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -26,6 +26,7 @@
     "9 x 7 (63)",
     "début de la Révolution française (1789)",
     "« chat » en anglais (cat)",
-    "gaz absorbé par les plantes (CO2)"
+    "gaz absorbé par les plantes (CO2)",
+    "degrés d'un angle droit (90)"
   ]
 }
