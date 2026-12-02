@@ -79,6 +79,13 @@
 - Aucun nouveau commentaire à traiter (fils du 30/11-01/12 + Bac + quiz 8 questions relus). Les CTA oui/non (Rosa Parks, Smic, Goncourt) n'ont pas encore de réponse.
 - Les actus qui touchent une classe restent le seul format enregistré ; les quiz à CTA mot-clé font 170-210 impressions.
 
+## Analyse du 02/12/2026 à 20h (7 derniers jours, Instagram)
+- Compte : 30 abonnés (+4 en une semaine), 4 593 impressions sur 25/11-02/12 (7 574 la semaine d'avant, qui contenait le pic Bac), 3 964 comptes touchés, 100 engagements, 16 enregistrements, 0 clic, 47 posts (stories comprises).
+- Impressions par jour : 700, 614, 512, 707, 570, 460, 603 puis 427 aujourd'hui (journée en cours) : plateau 450-700, 2 commentaires seulement en 7 jours (29/11).
+- Meilleurs posts : Concours général du collège 545 impressions (11 likes, 7 enregistrements), Olympiades de maths 420, Concours général lycée 261, quiz 8 questions du 01/12 211.
+- Aucun nouveau commentaire à traiter (13 fils du 29/11-02/12 relus : Fermi, J-194, quiz 8, Rosa Parks, Smic, etc.). Les CTA oui/non n'ont toujours pas de réponse.
+- Les actus qui touchent une classe restent le seul format enregistré ; les quiz à CTA mot-clé font 170-210 impressions.
+
 ## Commentaires fréquents
 - 3 commentaires d'élèves au total, tous sous « Bac 2027 » : une élève en Première (« Moi prémiére »), un élève qui passe les anticipées, un emoji ❤️.
   Les gens répondent à la question « Tu passes quoi en 2027 ? » : les questions ouvertes sur la classe fonctionnent mieux que les CTA de score.
