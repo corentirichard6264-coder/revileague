@@ -6,16 +6,16 @@
     "17959282623323296"
   ],
   "story_en_attente": {
-    "date": "2026-12-01",
-    "badge": "6e • Maths",
-    "question": "Combien de degrés\nmesure un angle droit ?",
+    "date": "2026-12-02",
+    "badge": "6e • Géographie",
+    "question": "Quelle est la capitale\nde l'Espagne ?",
     "options": [
-      "45",
-      "90",
-      "180"
+      "Barcelone",
+      "Madrid",
+      "Séville"
     ],
-    "reponse": "90",
-    "explication": "Un angle droit mesure 90 degrés.\n(45 = demi-angle droit, 180 = angle plat)"
+    "reponse": "Madrid",
+    "explication": "Madrid est la capitale de l'Espagne.\n(Barcelone et Séville sont de grandes villes, mais pas la capitale)"
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -27,6 +27,7 @@
     "début de la Révolution française (1789)",
     "« chat » en anglais (cat)",
     "gaz absorbé par les plantes (CO2)",
-    "degrés d'un angle droit (90)"
+    "degrés d'un angle droit (90)",
+    "capitale de l'Espagne (Madrid)"
   ]
 }
