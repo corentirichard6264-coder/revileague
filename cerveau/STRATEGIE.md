@@ -86,6 +86,12 @@
 - Aucun nouveau commentaire à traiter (13 fils du 29/11-02/12 relus : Fermi, J-194, quiz 8, Rosa Parks, Smic, etc.). Les CTA oui/non n'ont toujours pas de réponse.
 - Les actus qui touchent une classe restent le seul format enregistré ; les quiz à CTA mot-clé font 170-210 impressions.
 
+## Analyse du 03/12/2026 à 20h (7 derniers jours, Instagram)
+- Compte : 30 abonnés (stable depuis le 01/12), 0 clic. Impressions Instagram par jour : 614, 512, 707, 570, 460, 603, 603 puis 309 aujourd'hui (journée en cours) : plateau 450-700.
+- Bac 2027 dates reste seul en tête (3 965 impressions, 108 likes, 83 partages, 55 enregistrements, 5 commentaires). Tout le reste fait 200 à 550 impressions.
+- Aucun nouveau commentaire à traiter (10 fils du 01-03/12 relus : SMS 1992, Castor, quiz 8 questions, Fermi, J-194, Rosa Parks, Smic, etc.). Les CTA oui/non et mot-clé n'ont toujours aucune réponse.
+- Les actus qui touchent une classe restent le seul format enregistré.
+
 ## Commentaires fréquents
 - 3 commentaires d'élèves au total, tous sous « Bac 2027 » : une élève en Première (« Moi prémiére »), un élève qui passe les anticipées, un emoji ❤️.
   Les gens répondent à la question « Tu passes quoi en 2027 ? » : les questions ouvertes sur la classe fonctionnent mieux que les CTA de score.
