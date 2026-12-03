@@ -232,6 +232,37 @@ dans TikTok/Instagram). La voix off (Fish Audio) lit l'intro, chaque question ou
 Alterner les matières (maths, français, histoire-géo, SVT, physique-chimie, anglais, philo en Terminale) et les niveaux,
 y compris à l'intérieur d'une série. Ne jamais répéter une question déjà présente dans `historique.json`.
 
+## Conformité avant publication (ajouté le 03/12/2026, validé par l'utilisateur)
+
+Le public est surtout mineur (11-18 ans) : une erreur peut faire suspendre le compte. **Chaque vidéo passe ce
+contrôle à l'étape 3 bis.** Résultat possible pour chaque point :
+**BLOQUANT** = on ne programme pas cette vidéo, on corrige et on recontrôle ; si c'est impossible, on ne publie pas
+et on le dit dans la notification. **À SIGNALER** = on publie, mais on le dit dans la notification.
+
+1. **Aucune image IA réaliste d'un lieu, d'une personne ou d'un événement réels** (AI Act art. 50, en vigueur depuis
+   le 2 août 2026 ; TikTok et YouTube imposent alors une étiquette « contenu IA », que Posty ne sait pas cocher à ce
+   jour). Les images de `banque/` sont des illustrations : ok pour un objet ou une idée, **pas** pour montrer un vrai
+   monument, un vrai document ou une vraie personne → utiliser `image_query` (photo du domaine public). Sinon : BLOQUANT.
+2. **Aucune personne vivante reconnaissable, aucune marque, aucun logo, aucune capture de jeu, film ou série**
+   (images, couverture, texte affiché). Sinon : BLOQUANT.
+3. **Droits** : images uniquement domaine public / CC0 (Openverse, Wikimedia) ou banque maison ; une image CC BY
+   impose le crédit de l'auteur dans la légende (sinon BLOQUANT) ; musique = la boucle du générateur uniquement,
+   jamais un son tendance incrusté dans le fichier.
+4. **Exactitude** : chaque chiffre et chaque date affichés ont leur source notée dans `historique.json` (règle
+   « Vraie info ou fake news ? »). Source manquante ou doute : BLOQUANT.
+5. **Protection des mineurs dans la légende et la vidéo** : aucun lien (seulement « lien en bio »), aucun prix ni
+   « gratuit », aucun code promo, aucun jeu-concours, aucune invitation en message privé. L'appel à commenter ne
+   demande **jamais** d'info personnelle (âge exact, ville, école, nom, photo, autre réseau) : « Tu es en quelle
+   classe ? » ou « zone A, B ou C ? » sont permis, « Tu es dans quel collège ? » ne l'est pas. Sinon : BLOQUANT.
+6. **Sujets sensibles** : pas de détail violent ou choquant, pas de politique actuelle, pas d'avis religieux,
+   médical ou juridique. Un sujet de harcèlement ou de mal-être cite les numéros officiels (**3018** harcèlement
+   et violences numériques, **3114** prévention du suicide, **119** enfance en danger). Sinon : BLOQUANT.
+7. **Publicité** : aucun partenariat ni produit offert sans accord de l'utilisateur ; s'il y en a un, mention
+   « Publicité » obligatoire. Toute nouveauté de ce type : À SIGNALER.
+
+La notification finale contient une ligne « Conformité : OK » ou la liste des points BLOQUANT / À SIGNALER.
+Règles complètes : skill local `conformite-contenu` de l'utilisateur (pour toute question, demander à l'utilisateur).
+
 ## Étapes d'une publication
 
 1. Lire `historique.json` pour éviter les doublons.
@@ -246,6 +277,8 @@ y compris à l'intérieur d'une série. Ne jamais répéter une question déjà 
 3. `python3 generateur/make_reel.py spec.json reels/AAAA-MM-JJ-<quiz|info|actu|defi>.mp4`, puis extraire des images
    avec ffmpeg (la 1re image = couverture automatique, puis une par question / info) et les regarder.
    Le script affiche « Voix off : oui/non » : si c'est « non » ou si Fish Audio échoue, le signaler dans le message final.
+3 bis. **Contrôle de conformité** sur les images extraites, la spec et la légende (section « Conformité avant
+   publication » ci-dessus). Un point BLOQUANT : corriger et refaire l'étape 3, ou ne pas publier.
 4. Choisir l'heure de publication (règle « Heure de publication variable » ci-dessus).
 5. Commit + push sur `main` (vidéo + ajout à `historique.json`, une entrée par question / info, avec `heure_publication`
    et `publie_a`).
