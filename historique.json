@@ -13544,7 +13544,7 @@
   "couverture": "reels/2026-12-03-quiz-cover.jpg",
   "heure_publication": "7",
   "publie_a": "2026-12-03T07:47:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "alarm-clock",
   "duree_s": 107.1,
   "voix_off": true,
@@ -13560,7 +13560,13 @@
   "matiere": "anglais",
   "sujet": "« pomme » en anglais (apple ; pear = poire, peach = pêche)",
   "image_query": "red apple fruit",
-  "source": "vocabulaire anglais de base (Larousse bilingue)"
+  "source": "vocabulaire anglais de base (Larousse bilingue)",
+  "controle": {
+   "verifie_a": "2026-12-03T09:30+01:00",
+   "instagram": "delivered https://www.instagram.com/reel/DgegMFHT3A6/",
+   "tiktok": "delivered",
+   "youtube": "delivered (public) https://www.youtube.com/watch?v=AoZDYS9jkl8"
+  }
  },
  {
   "date": "2026-12-03T06:00+01:00",
@@ -13572,7 +13578,7 @@
   "couverture": "reels/2026-12-03-quiz-cover.jpg",
   "heure_publication": "7",
   "publie_a": "2026-12-03T07:47:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "alarm-clock",
   "duree_s": 107.1,
   "voix_off": true,
@@ -13589,7 +13595,13 @@
   "sujet": "nombre de côtés d'un pentagone (5)",
   "image_query": "pentagon shape",
   "source": "définition (Larousse : polygone à 5 côtés)",
-  "banque": "shapes"
+  "banque": "shapes",
+  "controle": {
+   "verifie_a": "2026-12-03T09:30+01:00",
+   "instagram": "delivered https://www.instagram.com/reel/DgegMFHT3A6/",
+   "tiktok": "delivered",
+   "youtube": "delivered (public) https://www.youtube.com/watch?v=AoZDYS9jkl8"
+  }
  },
  {
   "date": "2026-12-03T06:00+01:00",
@@ -13601,7 +13613,7 @@
   "couverture": "reels/2026-12-03-quiz-cover.jpg",
   "heure_publication": "7",
   "publie_a": "2026-12-03T07:47:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "alarm-clock",
   "duree_s": 107.1,
   "voix_off": true,
@@ -13618,7 +13630,13 @@
   "sujet": "plus grand désert chaud du monde (Sahara, environ 9 millions de km²)",
   "image_query": "sand dunes",
   "source": "Larousse, encyclopédie Britannica (Sahara ≈ 9 millions de km²)",
-  "banque": "desert"
+  "banque": "desert",
+  "controle": {
+   "verifie_a": "2026-12-03T09:30+01:00",
+   "instagram": "delivered https://www.instagram.com/reel/DgegMFHT3A6/",
+   "tiktok": "delivered",
+   "youtube": "delivered (public) https://www.youtube.com/watch?v=AoZDYS9jkl8"
+  }
  },
  {
   "date": "2026-12-03T06:00+01:00",
@@ -13630,7 +13648,7 @@
   "couverture": "reels/2026-12-03-quiz-cover.jpg",
   "heure_publication": "7",
   "publie_a": "2026-12-03T07:47:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "alarm-clock",
   "duree_s": 107.1,
   "voix_off": true,
@@ -13647,7 +13665,13 @@
   "sujet": "auteur du « Corbeau et le Renard » (La Fontaine, Fables, 1668)",
   "image_query": "crow fox fable",
   "source": "BnF (Fables, livre I, 1668)",
-  "banque": "fox-crow"
+  "banque": "fox-crow",
+  "controle": {
+   "verifie_a": "2026-12-03T09:30+01:00",
+   "instagram": "delivered https://www.instagram.com/reel/DgegMFHT3A6/",
+   "tiktok": "delivered",
+   "youtube": "delivered (public) https://www.youtube.com/watch?v=AoZDYS9jkl8"
+  }
  },
  {
   "date": "2026-12-03T06:00+01:00",
@@ -13659,7 +13683,7 @@
   "couverture": "reels/2026-12-03-quiz-cover.jpg",
   "heure_publication": "7",
   "publie_a": "2026-12-03T07:47:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "alarm-clock",
   "duree_s": 107.1,
   "voix_off": true,
@@ -13675,7 +13699,13 @@
   "matiere": "histoire",
   "sujet": "ville fondée par Romulus selon la légende (Rome, 753 av. J.-C.)",
   "image_query": "capitoline wolf",
-  "source": "Larousse (fondation légendaire de Rome, 753 av. J.-C.)"
+  "source": "Larousse (fondation légendaire de Rome, 753 av. J.-C.)",
+  "controle": {
+   "verifie_a": "2026-12-03T09:30+01:00",
+   "instagram": "delivered https://www.instagram.com/reel/DgegMFHT3A6/",
+   "tiktok": "delivered",
+   "youtube": "delivered (public) https://www.youtube.com/watch?v=AoZDYS9jkl8"
+  }
  },
  {
   "date": "2026-12-03T06:00+01:00",
@@ -13687,7 +13717,7 @@
   "couverture": "reels/2026-12-03-quiz-cover.jpg",
   "heure_publication": "7",
   "publie_a": "2026-12-03T07:47:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "alarm-clock",
   "duree_s": 107.1,
   "voix_off": true,
@@ -13704,7 +13734,13 @@
   "sujet": "lieu du passage des nutriments dans le sang : l'intestin grêle (absorption intestinale)",
   "image_query": "human digestive system",
   "source": "programme SVT cycle 4 (eduscol), absorption intestinale",
-  "banque": "digestive-system"
+  "banque": "digestive-system",
+  "controle": {
+   "verifie_a": "2026-12-03T09:30+01:00",
+   "instagram": "delivered https://www.instagram.com/reel/DgegMFHT3A6/",
+   "tiktok": "delivered",
+   "youtube": "delivered (public) https://www.youtube.com/watch?v=AoZDYS9jkl8"
+  }
  },
  {
   "date": "2026-12-03T06:00+01:00",
@@ -13716,7 +13752,7 @@
   "couverture": "reels/2026-12-03-quiz-cover.jpg",
   "heure_publication": "7",
   "publie_a": "2026-12-03T07:47:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "alarm-clock",
   "duree_s": 107.1,
   "voix_off": true,
@@ -13732,7 +13768,13 @@
   "matiere": "physique-chimie",
   "sujet": "symbole chimique du potassium (K, kalium ; P = phosphore, Po = polonium)",
   "image_query": "periodic table",
-  "source": "tableau périodique IUPAC"
+  "source": "tableau périodique IUPAC",
+  "controle": {
+   "verifie_a": "2026-12-03T09:30+01:00",
+   "instagram": "delivered https://www.instagram.com/reel/DgegMFHT3A6/",
+   "tiktok": "delivered",
+   "youtube": "delivered (public) https://www.youtube.com/watch?v=AoZDYS9jkl8"
+  }
  },
  {
   "date": "2026-12-03T06:00+01:00",
@@ -13744,7 +13786,7 @@
   "couverture": "reels/2026-12-03-quiz-cover.jpg",
   "heure_publication": "7",
   "publie_a": "2026-12-03T07:47:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "alarm-clock",
   "duree_s": 107.1,
   "voix_off": true,
@@ -13761,6 +13803,222 @@
   "sujet": "x² - 2x pour x = -3 : 9 + 6 = 15 (piège 3)",
   "image_query": "math equation blackboard",
   "source": "calcul vérifié",
-  "banque": "graph-paper"
+  "banque": "graph-paper",
+  "controle": {
+   "verifie_a": "2026-12-03T09:30+01:00",
+   "instagram": "delivered https://www.instagram.com/reel/DgegMFHT3A6/",
+   "tiktok": "delivered",
+   "youtube": "delivered (public) https://www.youtube.com/watch?v=AoZDYS9jkl8"
+  }
+ },
+ {
+  "date": "2026-12-03T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "collège + lycée",
+  "matiere": "informatique / concours",
+  "hook": "Concours Castor :\nplus que 16 jours\npour le tenter",
+  "stamp": "DATES",
+  "source": "castor-informatique.fr (site officiel du concours, lu le 03/12/2026) ; pedagogie.ac-toulouse.fr (académie de Toulouse, lu le 03/12/2026) ; education.gouv.fr/castor-informatique-467645 (vu en résultat de recherche, page bloquée en lecture directe)",
+  "sources": [
+   "https://castor-informatique.fr/",
+   "https://pedagogie.ac-toulouse.fr/informatique/node/242",
+   "https://www.education.gouv.fr/castor-informatique-467645"
+  ],
+  "fichier": "reels/2026-12-03-actu.mp4",
+  "couverture": "reels/2026-12-03-actu-cover.jpg",
+  "cover_banque": "study-desk",
+  "duree_s": 62.4,
+  "voix_off": true,
+  "heure_publication": "10",
+  "publie_a": "2026-12-03T10:38:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote qui code",
+  "compte_a_rebours": "J-203 avant le brevet",
+  "idee": "aucune (IDEES.md : I01/I02 hors fenêtre aujourd'hui)",
+  "conformite": "OK",
+  "question_n": 1,
+  "sujet": "Concours Castor informatique 2026 (8 nov.-19 déc. 2026, CM1 → lycée, 45 min) : quand = 8 nov. au 19 déc."
+ },
+ {
+  "date": "2026-12-03T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "collège + lycée",
+  "matiere": "informatique / concours",
+  "hook": "Concours Castor :\nplus que 16 jours\npour le tenter",
+  "stamp": "DATES",
+  "source": "castor-informatique.fr (site officiel du concours, lu le 03/12/2026) ; pedagogie.ac-toulouse.fr (académie de Toulouse, lu le 03/12/2026) ; education.gouv.fr/castor-informatique-467645 (vu en résultat de recherche, page bloquée en lecture directe)",
+  "sources": [
+   "https://castor-informatique.fr/",
+   "https://pedagogie.ac-toulouse.fr/informatique/node/242",
+   "https://www.education.gouv.fr/castor-informatique-467645"
+  ],
+  "fichier": "reels/2026-12-03-actu.mp4",
+  "couverture": "reels/2026-12-03-actu-cover.jpg",
+  "cover_banque": "study-desk",
+  "duree_s": 62.4,
+  "voix_off": true,
+  "heure_publication": "10",
+  "publie_a": "2026-12-03T10:38:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote qui code",
+  "compte_a_rebours": "J-203 avant le brevet",
+  "idee": "aucune (IDEES.md : I01/I02 hors fenêtre aujourd'hui)",
+  "conformite": "OK",
+  "question_n": 2,
+  "sujet": "Concours Castor informatique 2026 (8 nov.-19 déc. 2026, CM1 → lycée, 45 min) : pour qui = du CM1 au lycée"
+ },
+ {
+  "date": "2026-12-03T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "collège + lycée",
+  "matiere": "informatique / concours",
+  "hook": "Concours Castor :\nplus que 16 jours\npour le tenter",
+  "stamp": "DATES",
+  "source": "castor-informatique.fr (site officiel du concours, lu le 03/12/2026) ; pedagogie.ac-toulouse.fr (académie de Toulouse, lu le 03/12/2026) ; education.gouv.fr/castor-informatique-467645 (vu en résultat de recherche, page bloquée en lecture directe)",
+  "sources": [
+   "https://castor-informatique.fr/",
+   "https://pedagogie.ac-toulouse.fr/informatique/node/242",
+   "https://www.education.gouv.fr/castor-informatique-467645"
+  ],
+  "fichier": "reels/2026-12-03-actu.mp4",
+  "couverture": "reels/2026-12-03-actu-cover.jpg",
+  "cover_banque": "study-desk",
+  "duree_s": 62.4,
+  "voix_off": true,
+  "heure_publication": "10",
+  "publie_a": "2026-12-03T10:38:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote qui code",
+  "compte_a_rebours": "J-203 avant le brevet",
+  "idee": "aucune (IDEES.md : I01/I02 hors fenêtre aujourd'hui)",
+  "conformite": "OK",
+  "question_n": 3,
+  "sujet": "Concours Castor informatique 2026 (8 nov.-19 déc. 2026, CM1 → lycée, 45 min) : durée = 45 minutes"
+ },
+ {
+  "date": "2026-12-03T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "collège + lycée",
+  "matiere": "informatique / concours",
+  "hook": "Concours Castor :\nplus que 16 jours\npour le tenter",
+  "stamp": "DATES",
+  "source": "castor-informatique.fr (site officiel du concours, lu le 03/12/2026) ; pedagogie.ac-toulouse.fr (académie de Toulouse, lu le 03/12/2026) ; education.gouv.fr/castor-informatique-467645 (vu en résultat de recherche, page bloquée en lecture directe)",
+  "sources": [
+   "https://castor-informatique.fr/",
+   "https://pedagogie.ac-toulouse.fr/informatique/node/242",
+   "https://www.education.gouv.fr/castor-informatique-467645"
+  ],
+  "fichier": "reels/2026-12-03-actu.mp4",
+  "couverture": "reels/2026-12-03-actu-cover.jpg",
+  "cover_banque": "study-desk",
+  "duree_s": 62.4,
+  "voix_off": true,
+  "heure_publication": "10",
+  "publie_a": "2026-12-03T10:38:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote qui code",
+  "compte_a_rebours": "J-203 avant le brevet",
+  "idee": "aucune (IDEES.md : I01/I02 hors fenêtre aujourd'hui)",
+  "conformite": "OK",
+  "question_n": 4,
+  "sujet": "Concours Castor informatique 2026 (8 nov.-19 déc. 2026, CM1 → lycée, 45 min) : le format = environ 10 défis"
+ },
+ {
+  "date": "2026-12-03T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "collège + lycée",
+  "matiere": "informatique / concours",
+  "hook": "Concours Castor :\nplus que 16 jours\npour le tenter",
+  "stamp": "DATES",
+  "source": "castor-informatique.fr (site officiel du concours, lu le 03/12/2026) ; pedagogie.ac-toulouse.fr (académie de Toulouse, lu le 03/12/2026) ; education.gouv.fr/castor-informatique-467645 (vu en résultat de recherche, page bloquée en lecture directe)",
+  "sources": [
+   "https://castor-informatique.fr/",
+   "https://pedagogie.ac-toulouse.fr/informatique/node/242",
+   "https://www.education.gouv.fr/castor-informatique-467645"
+  ],
+  "fichier": "reels/2026-12-03-actu.mp4",
+  "couverture": "reels/2026-12-03-actu-cover.jpg",
+  "cover_banque": "study-desk",
+  "duree_s": 62.4,
+  "voix_off": true,
+  "heure_publication": "10",
+  "publie_a": "2026-12-03T10:38:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote qui code",
+  "compte_a_rebours": "J-203 avant le brevet",
+  "idee": "aucune (IDEES.md : I01/I02 hors fenêtre aujourd'hui)",
+  "conformite": "OK",
+  "question_n": 5,
+  "sujet": "Concours Castor informatique 2026 (8 nov.-19 déc. 2026, CM1 → lycée, 45 min) : inscription = par ton prof"
+ },
+ {
+  "date": "2026-12-03T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "collège + lycée",
+  "matiere": "informatique / concours",
+  "hook": "Concours Castor :\nplus que 16 jours\npour le tenter",
+  "stamp": "DATES",
+  "source": "castor-informatique.fr (site officiel du concours, lu le 03/12/2026) ; pedagogie.ac-toulouse.fr (académie de Toulouse, lu le 03/12/2026) ; education.gouv.fr/castor-informatique-467645 (vu en résultat de recherche, page bloquée en lecture directe)",
+  "sources": [
+   "https://castor-informatique.fr/",
+   "https://pedagogie.ac-toulouse.fr/informatique/node/242",
+   "https://www.education.gouv.fr/castor-informatique-467645"
+  ],
+  "fichier": "reels/2026-12-03-actu.mp4",
+  "couverture": "reels/2026-12-03-actu-cover.jpg",
+  "cover_banque": "study-desk",
+  "duree_s": 62.4,
+  "voix_off": true,
+  "heure_publication": "10",
+  "publie_a": "2026-12-03T10:38:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote qui code",
+  "compte_a_rebours": "J-203 avant le brevet",
+  "idee": "aucune (IDEES.md : I01/I02 hors fenêtre aujourd'hui)",
+  "conformite": "OK",
+  "question_n": 6,
+  "sujet": "Concours Castor informatique 2026 (8 nov.-19 déc. 2026, CM1 → lycée, 45 min) : et après = Algoréa en janvier"
  }
 ]
