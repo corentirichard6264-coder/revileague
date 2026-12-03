@@ -14355,7 +14355,7 @@
   "couverture": "reels/2026-12-03-defi-cover.jpg",
   "heure_publication": "21",
   "publie_a": "2026-12-03T21:45:00+01:00",
-  "statut": "programmé",
+  "statut": "scheduled",
   "cover_banque": "graduation",
   "duree_s": 66.5,
   "voix_off": true,
@@ -14371,7 +14371,9 @@
   "banque": "ballot-box",
   "image_query": "ballot box vote",
   "source": "https://www.europarl.europa.eu/about-parliament/fr/organisation-and-rules/organisation (sièges : Strasbourg, Bruxelles, Luxembourg)",
-  "conformite": "OK"
+  "conformite": "OK",
+  "posty_post_id": "p0mx7rk72aw340amogg",
+  "posty_media_id": "med0mx7rjomm0pmifqcn5"
  },
  {
   "date": "2026-12-03T17:15+01:00",
@@ -14383,7 +14385,7 @@
   "couverture": "reels/2026-12-03-defi-cover.jpg",
   "heure_publication": "21",
   "publie_a": "2026-12-03T21:45:00+01:00",
-  "statut": "programmé",
+  "statut": "scheduled",
   "cover_banque": "graduation",
   "duree_s": 66.5,
   "voix_off": true,
@@ -14399,7 +14401,9 @@
   "banque": "chemistry-lab",
   "image_query": "ph indicator test",
   "source": "programme de physique-chimie cycle 4 (eduscol)",
-  "conformite": "OK"
+  "conformite": "OK",
+  "posty_post_id": "p0mx7rk72aw340amogg",
+  "posty_media_id": "med0mx7rjomm0pmifqcn5"
  },
  {
   "date": "2026-12-03T17:15+01:00",
@@ -14411,7 +14415,7 @@
   "couverture": "reels/2026-12-03-defi-cover.jpg",
   "heure_publication": "21",
   "publie_a": "2026-12-03T21:45:00+01:00",
-  "statut": "programmé",
+  "statut": "scheduled",
   "cover_banque": "graduation",
   "duree_s": 66.5,
   "voix_off": true,
@@ -14427,7 +14431,9 @@
   "banque": "letters-envelope",
   "image_query": "old letters quill",
   "source": "BnF / Larousse : Les Liaisons dangereuses, 1782",
-  "conformite": "OK"
+  "conformite": "OK",
+  "posty_post_id": "p0mx7rk72aw340amogg",
+  "posty_media_id": "med0mx7rjomm0pmifqcn5"
  },
  {
   "date": "2026-12-03T17:15+01:00",
@@ -14439,7 +14445,7 @@
   "couverture": "reels/2026-12-03-defi-cover.jpg",
   "heure_publication": "21",
   "publie_a": "2026-12-03T21:45:00+01:00",
-  "statut": "programmé",
+  "statut": "scheduled",
   "cover_banque": "graduation",
   "duree_s": 66.5,
   "voix_off": true,
@@ -14455,6 +14461,8 @@
   "banque": "graph-paper",
   "image_query": "graph paper math",
   "source": "programme de mathématiques de 1re spécialité (eduscol)",
-  "conformite": "OK"
+  "conformite": "OK",
+  "posty_post_id": "p0mx7rk72aw340amogg",
+  "posty_media_id": "med0mx7rjomm0pmifqcn5"
  }
 ]
