@@ -152,7 +152,18 @@ le générateur). Règles pour les deux Info actu :
 brevet / bac, mais centré sur **l'actualité et le calendrier** (demande de l'utilisateur : « des news, des dates, des
 événements qui peuvent servir et intéresser les élèves », car la vidéo « Bac 2027 : toutes les dates » a fait
 x14 la portée habituelle avec 57 partages et 40 enregistrements sur Instagram).
-- **Chaque jour, cherche** (WebSearch / WebFetch) ce qui est nouveau ou proche, dans cet ordre :
+- **D'abord, la liste d'idées `cerveau/IDEES.md` (ajouté le 03/12/2026, validé par l'utilisateur).** Prends l'idée qui
+  remplit TOUTES ces conditions ; s'il y en a plusieurs, la mieux notée, puis celle dont la fenêtre se ferme le plus tôt :
+  1. statut 🆕 ou 📌, format « Info actu », **score ≥ 9** ;
+  2. **aujourd'hui est dans sa fenêtre** (colonne « Fenêtre ») ;
+  3. sujet non traité dans les 14 derniers jours (historique.json, champ `sujet`) et différent de l'Info actu d'hier ;
+  4. **sa source officielle est relue aujourd'hui et confirme l'info** (la liste peut dater de plusieurs jours : la règle
+     « Vraie info ou fake news ? » s'applique en entier). Sinon, l'idée est sautée et notée « source à revoir » dans IDEES.md.
+  Une telle idée passe avant la règle « calendriers complets un jour sur deux ». Une fois la vidéo programmée, passe son statut
+  à « ✅ produite (reels/AAAA-MM-JJ-actu.mp4) » dans IDEES.md et ajoute ce fichier au commit de l'étape 5. Si aucune idée ne
+  remplit les 4 conditions, ou si une actu de moins de 48 h est clairement plus importante (à dire dans la notification),
+  continue avec la recherche ci-dessous.
+- **Sinon, cherche** (WebSearch / WebFetch) ce qui est nouveau ou proche, dans cet ordre :
   1. **Actus des 7 derniers jours** : annonces du ministère, réformes publiées, nouveaux textes au BO, changements
      d'examens, résultats de concours ou classements officiels (education.gouv.fr/actualites, service-public.fr/actualites,
      eduscol, onisep.fr, parcoursup.fr, etudiant.gouv.fr).
