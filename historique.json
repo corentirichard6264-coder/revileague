@@ -14096,7 +14096,7 @@
   "voix_off": true,
   "heure_publication": "15",
   "publie_a": "2026-12-03T15:04:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "reseaux_programmes": [
    "instagram",
    "tiktok"
@@ -14108,7 +14108,12 @@
   "posty_media_id": "med0mx7j7nn8g98xbjrh7",
   "question_n": 1,
   "sujet": "3 déc. 1992, premier SMS « Merry Christmas » (Neil Papworth, Royaume-Uni) : où = Royaume-Uni",
-  "dit": "On est le 3 décembre 1992, au Royaume-Uni, dans le comté de Berkshire. Ce jour-là, un message de quelques lettres va changer ta façon de parler à tes potes."
+  "dit": "On est le 3 décembre 1992, au Royaume-Uni, dans le comté de Berkshire. Ce jour-là, un message de quelques lettres va changer ta façon de parler à tes potes.",
+  "controle": {
+   "date": "2026-12-03T17:20+01:00",
+   "instagram": "delivered (https://www.instagram.com/reel/DgfSKUOhwFx/)",
+   "tiktok": "delivered (commentaires ouverts)"
+  }
  },
  {
   "date": "2026-12-03T13:15+01:00",
@@ -14137,7 +14142,7 @@
   "voix_off": true,
   "heure_publication": "15",
   "publie_a": "2026-12-03T15:04:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "reseaux_programmes": [
    "instagram",
    "tiktok"
@@ -14149,7 +14154,12 @@
   "posty_media_id": "med0mx7j7nn8g98xbjrh7",
   "question_n": 2,
   "sujet": "3 déc. 1992, premier SMS « Merry Christmas » (Neil Papworth, Royaume-Uni) : qui = un ingénieur, 22 ans",
-  "dit": "Neil Papworth est un jeune ingénieur de 22 ans. Il travaille sur un système tout nouveau : envoyer des petits messages écrits vers un téléphone portable."
+  "dit": "Neil Papworth est un jeune ingénieur de 22 ans. Il travaille sur un système tout nouveau : envoyer des petits messages écrits vers un téléphone portable.",
+  "controle": {
+   "date": "2026-12-03T17:20+01:00",
+   "instagram": "delivered (https://www.instagram.com/reel/DgfSKUOhwFx/)",
+   "tiktok": "delivered (commentaires ouverts)"
+  }
  },
  {
   "date": "2026-12-03T13:15+01:00",
@@ -14178,7 +14188,7 @@
   "voix_off": true,
   "heure_publication": "15",
   "publie_a": "2026-12-03T15:04:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "reseaux_programmes": [
    "instagram",
    "tiktok"
@@ -14190,7 +14200,12 @@
   "posty_media_id": "med0mx7j7nn8g98xbjrh7",
   "question_n": 3,
   "sujet": "3 déc. 1992, premier SMS « Merry Christmas » (Neil Papworth, Royaume-Uni) : le message = Merry Christmas",
-  "dit": "Il envoie deux mots : « Merry Christmas », c'est-à-dire « Joyeux Noël » en anglais. Le destinataire, son collègue Richard Jarvis, est à une fête de Noël avec son portable."
+  "dit": "Il envoie deux mots : « Merry Christmas », c'est-à-dire « Joyeux Noël » en anglais. Le destinataire, son collègue Richard Jarvis, est à une fête de Noël avec son portable.",
+  "controle": {
+   "date": "2026-12-03T17:20+01:00",
+   "instagram": "delivered (https://www.instagram.com/reel/DgfSKUOhwFx/)",
+   "tiktok": "delivered (commentaires ouverts)"
+  }
  },
  {
   "date": "2026-12-03T13:15+01:00",
@@ -14219,7 +14234,7 @@
   "voix_off": true,
   "heure_publication": "15",
   "publie_a": "2026-12-03T15:04:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "reseaux_programmes": [
    "instagram",
    "tiktok"
@@ -14231,7 +14246,12 @@
   "posty_media_id": "med0mx7j7nn8g98xbjrh7",
   "question_n": 4,
   "sujet": "3 déc. 1992, premier SMS « Merry Christmas » (Neil Papworth, Royaume-Uni) : envoyé avec = un ordinateur",
-  "dit": "Petit détail : le message n'est pas tapé sur un téléphone, mais sur un ordinateur ! À l'époque, les portables n'ont pas de clavier pour écrire des messages."
+  "dit": "Petit détail : le message n'est pas tapé sur un téléphone, mais sur un ordinateur ! À l'époque, les portables n'ont pas de clavier pour écrire des messages.",
+  "controle": {
+   "date": "2026-12-03T17:20+01:00",
+   "instagram": "delivered (https://www.instagram.com/reel/DgfSKUOhwFx/)",
+   "tiktok": "delivered (commentaires ouverts)"
+  }
  },
  {
   "date": "2026-12-03T13:15+01:00",
@@ -14260,7 +14280,7 @@
   "voix_off": true,
   "heure_publication": "15",
   "publie_a": "2026-12-03T15:04:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "reseaux_programmes": [
    "instagram",
    "tiktok"
@@ -14272,7 +14292,12 @@
   "posty_media_id": "med0mx7j7nn8g98xbjrh7",
   "question_n": 5,
   "sujet": "3 déc. 1992, premier SMS « Merry Christmas » (Neil Papworth, Royaume-Uni) : la réponse = aucune !",
-  "dit": "Et la réponse ? Il n'y en a pas ! Les portables de l'époque peuvent recevoir un message, mais pas encore en envoyer. Le tout premier SMS est donc resté sans réponse."
+  "dit": "Et la réponse ? Il n'y en a pas ! Les portables de l'époque peuvent recevoir un message, mais pas encore en envoyer. Le tout premier SMS est donc resté sans réponse.",
+  "controle": {
+   "date": "2026-12-03T17:20+01:00",
+   "instagram": "delivered (https://www.instagram.com/reel/DgfSKUOhwFx/)",
+   "tiktok": "delivered (commentaires ouverts)"
+  }
  },
  {
   "date": "2026-12-03T13:15+01:00",
@@ -14301,7 +14326,7 @@
   "voix_off": true,
   "heure_publication": "15",
   "publie_a": "2026-12-03T15:04:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "reseaux_programmes": [
    "instagram",
    "tiktok"
@@ -14313,6 +14338,123 @@
   "posty_media_id": "med0mx7j7nn8g98xbjrh7",
   "question_n": 6,
   "sujet": "3 déc. 1992, premier SMS « Merry Christmas » (Neil Papworth, Royaume-Uni) : la limite = 160 caractères",
-  "dit": "Au début, un SMS ne pouvait contenir que du texte, 160 caractères au maximum. Aujourd'hui, on s'envoie des milliards de messages chaque jour, et tout a commencé par ce simple Joyeux Noël."
+  "dit": "Au début, un SMS ne pouvait contenir que du texte, 160 caractères au maximum. Aujourd'hui, on s'envoie des milliards de messages chaque jour, et tout a commencé par ce simple Joyeux Noël.",
+  "controle": {
+   "date": "2026-12-03T17:20+01:00",
+   "instagram": "delivered (https://www.instagram.com/reel/DgfSKUOhwFx/)",
+   "tiktok": "delivered (commentaires ouverts)"
+  }
+ },
+ {
+  "date": "2026-12-03T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "serie",
+  "format": "Défi de la Ligue",
+  "hook": "Tu tiens jusqu'au\ndéfi n°4 ?",
+  "fichier": "reels/2026-12-03-defi.mp4",
+  "couverture": "reels/2026-12-03-defi-cover.jpg",
+  "heure_publication": "21",
+  "publie_a": "2026-12-03T21:45:00+01:00",
+  "statut": "programmé",
+  "cover_banque": "graduation",
+  "duree_s": 66.5,
+  "voix_off": true,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "question_n": 1,
+  "niveau": "3e",
+  "matiere": "géographie",
+  "sujet": "siège officiel du Parlement européen : Strasbourg (sessions plénières, traités UE)",
+  "banque": "ballot-box",
+  "image_query": "ballot box vote",
+  "source": "https://www.europarl.europa.eu/about-parliament/fr/organisation-and-rules/organisation (sièges : Strasbourg, Bruxelles, Luxembourg)",
+  "conformite": "OK"
+ },
+ {
+  "date": "2026-12-03T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "serie",
+  "format": "Défi de la Ligue",
+  "hook": "Tu tiens jusqu'au\ndéfi n°4 ?",
+  "fichier": "reels/2026-12-03-defi.mp4",
+  "couverture": "reels/2026-12-03-defi-cover.jpg",
+  "heure_publication": "21",
+  "publie_a": "2026-12-03T21:45:00+01:00",
+  "statut": "programmé",
+  "cover_banque": "graduation",
+  "duree_s": 66.5,
+  "voix_off": true,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "question_n": 2,
+  "niveau": "3e",
+  "matiere": "physique-chimie",
+  "sujet": "pH d'une solution neutre à 25 °C : 7 (< 7 acide, > 7 basique)",
+  "banque": "chemistry-lab",
+  "image_query": "ph indicator test",
+  "source": "programme de physique-chimie cycle 4 (eduscol)",
+  "conformite": "OK"
+ },
+ {
+  "date": "2026-12-03T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "serie",
+  "format": "Défi de la Ligue",
+  "hook": "Tu tiens jusqu'au\ndéfi n°4 ?",
+  "fichier": "reels/2026-12-03-defi.mp4",
+  "couverture": "reels/2026-12-03-defi-cover.jpg",
+  "heure_publication": "21",
+  "publie_a": "2026-12-03T21:45:00+01:00",
+  "statut": "programmé",
+  "cover_banque": "graduation",
+  "duree_s": 66.5,
+  "voix_off": true,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "question_n": 3,
+  "niveau": "1re",
+  "matiere": "français",
+  "sujet": "auteur des Liaisons dangereuses : Choderlos de Laclos (1782, roman épistolaire)",
+  "banque": "letters-envelope",
+  "image_query": "old letters quill",
+  "source": "BnF / Larousse : Les Liaisons dangereuses, 1782",
+  "conformite": "OK"
+ },
+ {
+  "date": "2026-12-03T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "serie",
+  "format": "Défi de la Ligue",
+  "hook": "Tu tiens jusqu'au\ndéfi n°4 ?",
+  "fichier": "reels/2026-12-03-defi.mp4",
+  "couverture": "reels/2026-12-03-defi-cover.jpg",
+  "heure_publication": "21",
+  "publie_a": "2026-12-03T21:45:00+01:00",
+  "statut": "programmé",
+  "cover_banque": "graduation",
+  "duree_s": 66.5,
+  "voix_off": true,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "question_n": 4,
+  "niveau": "1re",
+  "matiere": "maths",
+  "sujet": "dérivée de racine de x sur ]0 ; +inf[ : 1/(2 racine de x)",
+  "banque": "graph-paper",
+  "image_query": "graph paper math",
+  "source": "programme de mathématiques de 1re spécialité (eduscol)",
+  "conformite": "OK"
  }
 ]
