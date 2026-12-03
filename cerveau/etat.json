@@ -6,16 +6,16 @@
     "17959282623323296"
   ],
   "story_en_attente": {
-    "date": "2026-12-02",
-    "badge": "6e • Géographie",
-    "question": "Quelle est la capitale\nde l'Espagne ?",
+    "date": "2026-12-03",
+    "badge": "6e • Maths",
+    "question": "Combien de côtés\na un pentagone ?",
     "options": [
-      "Barcelone",
-      "Madrid",
-      "Séville"
+      "4",
+      "5",
+      "6"
     ],
-    "reponse": "Madrid",
-    "explication": "Madrid est la capitale de l'Espagne.\n(Barcelone et Séville sont de grandes villes, mais pas la capitale)"
+    "reponse": "5",
+    "explication": "Un pentagone a 5 côtés.\n(Penta = cinq en grec)"
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -28,6 +28,7 @@
     "« chat » en anglais (cat)",
     "gaz absorbé par les plantes (CO2)",
     "degrés d'un angle droit (90)",
-    "capitale de l'Espagne (Madrid)"
+    "capitale de l'Espagne (Madrid)",
+    "côtés d'un pentagone (5)"
   ]
 }
