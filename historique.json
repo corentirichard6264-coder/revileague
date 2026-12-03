@@ -13350,7 +13350,7 @@
   "couverture": "reels/2026-12-02-defi-cover.jpg",
   "heure_publication": "22",
   "publie_a": "2026-12-02T22:52:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "library",
   "duree_s": 67.6,
   "voix_off": true,
@@ -13365,7 +13365,28 @@
   "niveau": "3e",
   "matiere": "géographie",
   "sujet": "pays le plus peuplé du monde : l'Inde (devant la Chine depuis 2023, ONU)",
-  "image_query": "taj mahal india"
+  "image_query": "taj mahal india",
+  "reseaux": {
+   "instagram": {
+    "statut": "delivered",
+    "lien": "https://www.instagram.com/reel/Dgdi7sezUn7/",
+    "id": "17889474630504831"
+   },
+   "tiktok": {
+    "statut": "delivered",
+    "id": "v_pub_url~v2-1.7714827642419841046"
+   },
+   "youtube": {
+    "statut": "delivered",
+    "lien": "https://www.youtube.com/watch?v=_PiZ3NpVf10"
+   }
+  },
+  "controle": {
+   "date": "2026-12-03T06:26+01:00",
+   "instagram": "delivered",
+   "tiktok": "delivered (commentaires ouverts)",
+   "youtube": "delivered (public)"
+  }
  },
  {
   "date": "2026-12-02T17:15+01:00",
@@ -13377,7 +13398,7 @@
   "couverture": "reels/2026-12-02-defi-cover.jpg",
   "heure_publication": "22",
   "publie_a": "2026-12-02T22:52:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "library",
   "duree_s": 67.6,
   "voix_off": true,
@@ -13393,7 +13414,28 @@
   "matiere": "anglais",
   "sujet": "be used to + -ing : He is used to getting up early",
   "image_query": "alarm clock",
-  "banque": "alarm-clock"
+  "banque": "alarm-clock",
+  "reseaux": {
+   "instagram": {
+    "statut": "delivered",
+    "lien": "https://www.instagram.com/reel/Dgdi7sezUn7/",
+    "id": "17889474630504831"
+   },
+   "tiktok": {
+    "statut": "delivered",
+    "id": "v_pub_url~v2-1.7714827642419841046"
+   },
+   "youtube": {
+    "statut": "delivered",
+    "lien": "https://www.youtube.com/watch?v=_PiZ3NpVf10"
+   }
+  },
+  "controle": {
+   "date": "2026-12-03T06:26+01:00",
+   "instagram": "delivered",
+   "tiktok": "delivered (commentaires ouverts)",
+   "youtube": "delivered (public)"
+  }
  },
  {
   "date": "2026-12-02T17:15+01:00",
@@ -13405,7 +13447,7 @@
   "couverture": "reels/2026-12-02-defi-cover.jpg",
   "heure_publication": "22",
   "publie_a": "2026-12-02T22:52:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "library",
   "duree_s": 67.6,
   "voix_off": true,
@@ -13421,7 +13463,28 @@
   "matiere": "maths",
   "sujet": "exp(x) = 5 donne x = ln 5 (ln réciproque de exp)",
   "image_query": "calculator",
-  "banque": "calculator"
+  "banque": "calculator",
+  "reseaux": {
+   "instagram": {
+    "statut": "delivered",
+    "lien": "https://www.instagram.com/reel/Dgdi7sezUn7/",
+    "id": "17889474630504831"
+   },
+   "tiktok": {
+    "statut": "delivered",
+    "id": "v_pub_url~v2-1.7714827642419841046"
+   },
+   "youtube": {
+    "statut": "delivered",
+    "lien": "https://www.youtube.com/watch?v=_PiZ3NpVf10"
+   }
+  },
+  "controle": {
+   "date": "2026-12-03T06:26+01:00",
+   "instagram": "delivered",
+   "tiktok": "delivered (commentaires ouverts)",
+   "youtube": "delivered (public)"
+  }
  },
  {
   "date": "2026-12-02T17:15+01:00",
@@ -13433,7 +13496,7 @@
   "couverture": "reels/2026-12-02-defi-cover.jpg",
   "heure_publication": "22",
   "publie_a": "2026-12-02T22:52:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "library",
   "duree_s": 67.6,
   "voix_off": true,
@@ -13448,6 +13511,256 @@
   "niveau": "Terminale",
   "matiere": "philosophie",
   "sujet": "allégorie de la caverne : Platon (La République, livre VII), pas Socrate",
-  "image_query": "plato bust (Wikimedia Commons, Plato Silanion)"
+  "image_query": "plato bust (Wikimedia Commons, Plato Silanion)",
+  "reseaux": {
+   "instagram": {
+    "statut": "delivered",
+    "lien": "https://www.instagram.com/reel/Dgdi7sezUn7/",
+    "id": "17889474630504831"
+   },
+   "tiktok": {
+    "statut": "delivered",
+    "id": "v_pub_url~v2-1.7714827642419841046"
+   },
+   "youtube": {
+    "statut": "delivered",
+    "lien": "https://www.youtube.com/watch?v=_PiZ3NpVf10"
+   }
+  },
+  "controle": {
+   "date": "2026-12-03T06:26+01:00",
+   "instagram": "delivered",
+   "tiktok": "delivered (commentaires ouverts)",
+   "youtube": "delivered (public)"
+  }
+ },
+ {
+  "date": "2026-12-03T06:00+01:00",
+  "creneau": "7h-9h59",
+  "type": "serie",
+  "format": "Quiz du jour",
+  "hook": "Un 8/8 ce matin ?\nLa dernière te piège",
+  "fichier": "reels/2026-12-03-quiz.mp4",
+  "couverture": "reels/2026-12-03-quiz-cover.jpg",
+  "heure_publication": "7",
+  "publie_a": "2026-12-03T07:47:00+01:00",
+  "statut": "scheduled",
+  "cover_banque": "alarm-clock",
+  "duree_s": 107.1,
+  "voix_off": true,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "posty_post_id": "p0mx742z0wrcpfxnrwr",
+  "posty_media_id": "med0mx742gb5jfisdfq1u",
+  "question_n": 1,
+  "niveau": "6e",
+  "matiere": "anglais",
+  "sujet": "« pomme » en anglais (apple ; pear = poire, peach = pêche)",
+  "image_query": "red apple fruit",
+  "source": "vocabulaire anglais de base (Larousse bilingue)"
+ },
+ {
+  "date": "2026-12-03T06:00+01:00",
+  "creneau": "7h-9h59",
+  "type": "serie",
+  "format": "Quiz du jour",
+  "hook": "Un 8/8 ce matin ?\nLa dernière te piège",
+  "fichier": "reels/2026-12-03-quiz.mp4",
+  "couverture": "reels/2026-12-03-quiz-cover.jpg",
+  "heure_publication": "7",
+  "publie_a": "2026-12-03T07:47:00+01:00",
+  "statut": "scheduled",
+  "cover_banque": "alarm-clock",
+  "duree_s": 107.1,
+  "voix_off": true,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "posty_post_id": "p0mx742z0wrcpfxnrwr",
+  "posty_media_id": "med0mx742gb5jfisdfq1u",
+  "question_n": 2,
+  "niveau": "6e",
+  "matiere": "maths",
+  "sujet": "nombre de côtés d'un pentagone (5)",
+  "image_query": "pentagon shape",
+  "source": "définition (Larousse : polygone à 5 côtés)",
+  "banque": "shapes"
+ },
+ {
+  "date": "2026-12-03T06:00+01:00",
+  "creneau": "7h-9h59",
+  "type": "serie",
+  "format": "Quiz du jour",
+  "hook": "Un 8/8 ce matin ?\nLa dernière te piège",
+  "fichier": "reels/2026-12-03-quiz.mp4",
+  "couverture": "reels/2026-12-03-quiz-cover.jpg",
+  "heure_publication": "7",
+  "publie_a": "2026-12-03T07:47:00+01:00",
+  "statut": "scheduled",
+  "cover_banque": "alarm-clock",
+  "duree_s": 107.1,
+  "voix_off": true,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "posty_post_id": "p0mx742z0wrcpfxnrwr",
+  "posty_media_id": "med0mx742gb5jfisdfq1u",
+  "question_n": 3,
+  "niveau": "5e",
+  "matiere": "géographie",
+  "sujet": "plus grand désert chaud du monde (Sahara, environ 9 millions de km²)",
+  "image_query": "sand dunes",
+  "source": "Larousse, encyclopédie Britannica (Sahara ≈ 9 millions de km²)",
+  "banque": "desert"
+ },
+ {
+  "date": "2026-12-03T06:00+01:00",
+  "creneau": "7h-9h59",
+  "type": "serie",
+  "format": "Quiz du jour",
+  "hook": "Un 8/8 ce matin ?\nLa dernière te piège",
+  "fichier": "reels/2026-12-03-quiz.mp4",
+  "couverture": "reels/2026-12-03-quiz-cover.jpg",
+  "heure_publication": "7",
+  "publie_a": "2026-12-03T07:47:00+01:00",
+  "statut": "scheduled",
+  "cover_banque": "alarm-clock",
+  "duree_s": 107.1,
+  "voix_off": true,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "posty_post_id": "p0mx742z0wrcpfxnrwr",
+  "posty_media_id": "med0mx742gb5jfisdfq1u",
+  "question_n": 4,
+  "niveau": "5e",
+  "matiere": "français",
+  "sujet": "auteur du « Corbeau et le Renard » (La Fontaine, Fables, 1668)",
+  "image_query": "crow fox fable",
+  "source": "BnF (Fables, livre I, 1668)",
+  "banque": "fox-crow"
+ },
+ {
+  "date": "2026-12-03T06:00+01:00",
+  "creneau": "7h-9h59",
+  "type": "serie",
+  "format": "Quiz du jour",
+  "hook": "Un 8/8 ce matin ?\nLa dernière te piège",
+  "fichier": "reels/2026-12-03-quiz.mp4",
+  "couverture": "reels/2026-12-03-quiz-cover.jpg",
+  "heure_publication": "7",
+  "publie_a": "2026-12-03T07:47:00+01:00",
+  "statut": "scheduled",
+  "cover_banque": "alarm-clock",
+  "duree_s": 107.1,
+  "voix_off": true,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "posty_post_id": "p0mx742z0wrcpfxnrwr",
+  "posty_media_id": "med0mx742gb5jfisdfq1u",
+  "question_n": 5,
+  "niveau": "6e",
+  "matiere": "histoire",
+  "sujet": "ville fondée par Romulus selon la légende (Rome, 753 av. J.-C.)",
+  "image_query": "capitoline wolf",
+  "source": "Larousse (fondation légendaire de Rome, 753 av. J.-C.)"
+ },
+ {
+  "date": "2026-12-03T06:00+01:00",
+  "creneau": "7h-9h59",
+  "type": "serie",
+  "format": "Quiz du jour",
+  "hook": "Un 8/8 ce matin ?\nLa dernière te piège",
+  "fichier": "reels/2026-12-03-quiz.mp4",
+  "couverture": "reels/2026-12-03-quiz-cover.jpg",
+  "heure_publication": "7",
+  "publie_a": "2026-12-03T07:47:00+01:00",
+  "statut": "scheduled",
+  "cover_banque": "alarm-clock",
+  "duree_s": 107.1,
+  "voix_off": true,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "posty_post_id": "p0mx742z0wrcpfxnrwr",
+  "posty_media_id": "med0mx742gb5jfisdfq1u",
+  "question_n": 6,
+  "niveau": "5e",
+  "matiere": "SVT",
+  "sujet": "lieu du passage des nutriments dans le sang : l'intestin grêle (absorption intestinale)",
+  "image_query": "human digestive system",
+  "source": "programme SVT cycle 4 (eduscol), absorption intestinale",
+  "banque": "digestive-system"
+ },
+ {
+  "date": "2026-12-03T06:00+01:00",
+  "creneau": "7h-9h59",
+  "type": "serie",
+  "format": "Quiz du jour",
+  "hook": "Un 8/8 ce matin ?\nLa dernière te piège",
+  "fichier": "reels/2026-12-03-quiz.mp4",
+  "couverture": "reels/2026-12-03-quiz-cover.jpg",
+  "heure_publication": "7",
+  "publie_a": "2026-12-03T07:47:00+01:00",
+  "statut": "scheduled",
+  "cover_banque": "alarm-clock",
+  "duree_s": 107.1,
+  "voix_off": true,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "posty_post_id": "p0mx742z0wrcpfxnrwr",
+  "posty_media_id": "med0mx742gb5jfisdfq1u",
+  "question_n": 7,
+  "niveau": "4e",
+  "matiere": "physique-chimie",
+  "sujet": "symbole chimique du potassium (K, kalium ; P = phosphore, Po = polonium)",
+  "image_query": "periodic table",
+  "source": "tableau périodique IUPAC"
+ },
+ {
+  "date": "2026-12-03T06:00+01:00",
+  "creneau": "7h-9h59",
+  "type": "serie",
+  "format": "Quiz du jour",
+  "hook": "Un 8/8 ce matin ?\nLa dernière te piège",
+  "fichier": "reels/2026-12-03-quiz.mp4",
+  "couverture": "reels/2026-12-03-quiz-cover.jpg",
+  "heure_publication": "7",
+  "publie_a": "2026-12-03T07:47:00+01:00",
+  "statut": "scheduled",
+  "cover_banque": "alarm-clock",
+  "duree_s": 107.1,
+  "voix_off": true,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "posty_post_id": "p0mx742z0wrcpfxnrwr",
+  "posty_media_id": "med0mx742gb5jfisdfq1u",
+  "question_n": 8,
+  "niveau": "3e",
+  "matiere": "maths",
+  "sujet": "x² - 2x pour x = -3 : 9 + 6 = 15 (piège 3)",
+  "image_query": "math equation blackboard",
+  "source": "calcul vérifié",
+  "banque": "graph-paper"
  }
 ]
