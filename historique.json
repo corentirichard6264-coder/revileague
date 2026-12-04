@@ -14514,7 +14514,9 @@
   "matiere": "anglais",
   "sujet": "« chat » en anglais (cat ; cow = vache, car = voiture)",
   "image_query": "cat sitting",
-  "source": "vocabulaire anglais de base (Larousse bilingue)"
+  "source": "vocabulaire anglais de base (Larousse bilingue)",
+  "posty_post_id": "p0mx8jgatac8le4w8xp",
+  "posty_media_id": "med0mx8jft4fk1jlcp6y1"
  },
  {
   "date": "2026-12-04T06:00+01:00",
@@ -14542,7 +14544,9 @@
   "sujet": "nombre de côtés d'un hexagone (6)",
   "image_query": "honeycomb hexagon",
   "source": "programme de mathématiques cycle 3 (eduscol)",
-  "banque": "honeycomb"
+  "banque": "honeycomb",
+  "posty_post_id": "p0mx8jgatac8le4w8xp",
+  "posty_media_id": "med0mx8jft4fk1jlcp6y1"
  },
  {
   "date": "2026-12-04T06:00+01:00",
@@ -14570,7 +14574,9 @@
   "sujet": "Christophe Colomb atteint l'Amérique en 1492 (Bahamas, 12 octobre)",
   "image_query": "caravel ship",
   "source": "Larousse / BnF : Christophe Colomb, 1492",
-  "banque": "caravel"
+  "banque": "caravel",
+  "posty_post_id": "p0mx8jgatac8le4w8xp",
+  "posty_media_id": "med0mx8jft4fk1jlcp6y1"
  },
  {
   "date": "2026-12-04T06:00+01:00",
@@ -14598,7 +14604,9 @@
   "sujet": "féminin d'acteur (actrice, -teur donne -trice)",
   "image_query": "theater stage curtains",
   "source": "Larousse : acteur, actrice",
-  "banque": "theater-stage"
+  "banque": "theater-stage",
+  "posty_post_id": "p0mx8jgatac8le4w8xp",
+  "posty_media_id": "med0mx8jft4fk1jlcp6y1"
  },
  {
   "date": "2026-12-04T06:00+01:00",
@@ -14626,7 +14634,9 @@
   "sujet": "gaz rejeté par les plantes à la lumière : dioxygène (photosynthèse)",
   "image_query": "green leaf sunlight",
   "source": "programme de SVT cycle 4 (eduscol)",
-  "banque": "leaf"
+  "banque": "leaf",
+  "posty_post_id": "p0mx8jgatac8le4w8xp",
+  "posty_media_id": "med0mx8jft4fk1jlcp6y1"
  },
  {
   "date": "2026-12-04T06:00+01:00",
@@ -14654,7 +14664,9 @@
   "sujet": "température d'ébullition de l'eau pure à pression normale (100 °C)",
   "image_query": "boiling water pot",
   "source": "programme de physique-chimie cycle 4 (eduscol)",
-  "banque": "boiling-water"
+  "banque": "boiling-water",
+  "posty_post_id": "p0mx8jgatac8le4w8xp",
+  "posty_media_id": "med0mx8jft4fk1jlcp6y1"
  },
  {
   "date": "2026-12-04T06:00+01:00",
@@ -14681,7 +14693,9 @@
   "matiere": "géographie",
   "sujet": "plus long fleuve de France (la Loire, environ 1 000 km)",
   "image_query": "loire river",
-  "source": "Larousse / IGN : la Loire, environ 1 006 km"
+  "source": "Larousse / IGN : la Loire, environ 1 006 km",
+  "posty_post_id": "p0mx8jgatac8le4w8xp",
+  "posty_media_id": "med0mx8jft4fk1jlcp6y1"
  },
  {
   "date": "2026-12-04T06:00+01:00",
@@ -14709,6 +14723,8 @@
   "sujet": "-3² sans parenthèses = -9 (priorité de la puissance sur le signe)",
   "image_query": "math blackboard",
   "source": "programme de mathématiques cycle 4 (eduscol)",
-  "banque": "blank-chalkboard"
+  "banque": "blank-chalkboard",
+  "posty_post_id": "p0mx8jgatac8le4w8xp",
+  "posty_media_id": "med0mx8jft4fk1jlcp6y1"
  }
 ]
