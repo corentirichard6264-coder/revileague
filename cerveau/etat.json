@@ -6,16 +6,16 @@
     "17959282623323296"
   ],
   "story_en_attente": {
-    "date": "2026-12-03",
-    "badge": "6e • Maths",
-    "question": "Combien de côtés\na un pentagone ?",
+    "date": "2026-12-04",
+    "badge": "6e • SVT",
+    "question": "Quel organe pompe\nle sang dans\nle corps ?",
     "options": [
-      "4",
-      "5",
-      "6"
+      "Coeur",
+      "Foie",
+      "Poumons"
     ],
-    "reponse": "5",
-    "explication": "Un pentagone a 5 côtés.\n(Penta = cinq en grec)"
+    "reponse": "Coeur",
+    "explication": "Le coeur pompe le sang\net l'envoie dans tout le corps."
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -29,6 +29,7 @@
     "gaz absorbé par les plantes (CO2)",
     "degrés d'un angle droit (90)",
     "capitale de l'Espagne (Madrid)",
-    "côtés d'un pentagone (5)"
+    "côtés d'un pentagone (5)",
+    "organe qui pompe le sang (coeur)"
   ]
 }
