@@ -6,16 +6,16 @@
     "17959282623323296"
   ],
   "story_en_attente": {
-    "date": "2026-12-04",
-    "badge": "6e • SVT",
-    "question": "Quel organe pompe\nle sang dans\nle corps ?",
+    "date": "2026-12-05",
+    "badge": "5e • Maths",
+    "question": "Combien font\n12 x 12 ?",
     "options": [
-      "Coeur",
-      "Foie",
-      "Poumons"
+      "124",
+      "144",
+      "154"
     ],
-    "reponse": "Coeur",
-    "explication": "Le coeur pompe le sang\net l'envoie dans tout le corps."
+    "reponse": "144",
+    "explication": "12 x 12 = 144\n(12 x 10 = 120, plus 12 x 2 = 24)."
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -30,6 +30,7 @@
     "degrés d'un angle droit (90)",
     "capitale de l'Espagne (Madrid)",
     "côtés d'un pentagone (5)",
-    "organe qui pompe le sang (coeur)"
+    "organe qui pompe le sang (coeur)",
+    "12 x 12 (144)"
   ]
 }
