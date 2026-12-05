@@ -99,6 +99,13 @@
 - Aucun nouveau commentaire à traiter (18 fils du 02-04/12 relus : CNRD, Mars Pathfinder, quiz défi n°4, SMS 1992, Fermi, J-194, Castor, etc.). Les CTA oui/non et mot-clé n'ont toujours aucune réponse.
 - Les actus qui touchent une classe restent le seul format enregistré.
 
+## Analyse du 05/12/2026 à 20h (7 derniers jours, Instagram)
+- Compte : 31 abonnés (+3 en 8 jours), 0 clic. Sur 27/11-05/12 : 4 497 impressions, 3 828 comptes touchés, 75 engagements, 8 enregistrements (période d'avant, avec le pic Bac : 8 713 impressions, 74 enregistrements).
+- Impressions par jour : 707, 570, 460, 603, 603, 420, 262 puis 360 aujourd'hui (journée en cours) : baisse sur les 3 derniers jours, 2 commentaires seulement en 8 jours (29/11).
+- Meilleurs posts : Olympiades de maths 420 impressions, Concours général lycée 261, J-194 dates de décembre 258 (2 enregistrements), quiz 8 questions du 01/12 213 (8 likes).
+- Aucun nouveau commentaire à traiter (8 fils du 04-05/12 relus : Mozart, J-201, quiz 8/8, défi n°4, Mars Pathfinder, CNRD, stories). Les CTA oui/non et mot-clé n'ont toujours aucune réponse.
+- Les actus qui touchent une classe restent le seul format enregistré.
+
 ## Commentaires fréquents
 - 3 commentaires d'élèves au total, tous sous « Bac 2027 » : une élève en Première (« Moi prémiére »), un élève qui passe les anticipées, un emoji ❤️.
   Les gens répondent à la question « Tu passes quoi en 2027 ? » : les questions ouvertes sur la classe fonctionnent mieux que les CTA de score.
