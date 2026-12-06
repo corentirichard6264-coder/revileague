@@ -106,6 +106,12 @@
 - Aucun nouveau commentaire à traiter (8 fils du 04-05/12 relus : Mozart, J-201, quiz 8/8, défi n°4, Mars Pathfinder, CNRD, stories). Les CTA oui/non et mot-clé n'ont toujours aucune réponse.
 - Les actus qui touchent une classe restent le seul format enregistré.
 
+## Analyse du 06/12/2026 à 20h (7 derniers jours, Instagram)
+- Compte : 31 abonnés (stable, 28 il y a une semaine), 0 clic. Sur 29/11-06/12 : 5 690 impressions, 4 873 comptes touchés, 136 engagements, 33 enregistrements (semaine d'avant : 5 999 impressions, 196 engagements, 32 enregistrements).
+- Pic du jour : « J-190 bac de français 15 juin 2027 » (publié 12h57) = 2 036 impressions, 40 likes, 16 partages, 26 enregistrements, 3 commentaires, le meilleur post de la semaine (les 4 suivants font 170-260 impressions). Les dates officielles d'épreuves confirment leur avantage.
+- 1 commentaire à traiter aujourd'hui (@lea_lrns8 sur les sessions de secours, réponse publiée à 17h, elle a répondu par un 👍 : pas de nouvelle réponse). Aucun commentaire sur les 7 autres fils relus (6/12 Nicolas/13e amendement, quiz 8 questions, défi n°4, Mozart, J-201, quiz 8/8).
+- Les questions de classe (« Tu es en 1re ? ») restent les seules à déclencher des commentaires ; les CTA mot-clé de score n'en ont toujours aucun.
+
 ## Commentaires fréquents
 - 3 commentaires d'élèves au total, tous sous « Bac 2027 » : une élève en Première (« Moi prémiére »), un élève qui passe les anticipées, un emoji ❤️.
   Les gens répondent à la question « Tu passes quoi en 2027 ? » : les questions ouvertes sur la classe fonctionnent mieux que les CTA de score.
