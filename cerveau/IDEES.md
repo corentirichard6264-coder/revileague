@@ -25,7 +25,7 @@ Ces idées ne changent pas seules le sujet des routines de production (décision
 | ID | Détectée | Idée et angle (accroche envisagée) | Format | Fenêtre | Score | Source | Statut |
 |---|---|---|---|---|---|---|---|
 | I01 | 2026-12-03 | « Parcoursup 2027 : les formations sont en ligne le 17 décembre », ce que les Terminales doivent faire avant Noël | Info actu | 14-17/12 | C3 P2 U2 A2 = 9 (re-noté le 05/12) | parcoursup.gouv.fr (calendrier 2027) ; service-public.gouv.fr A17923 | 🆕 |
-| I02 | 2026-12-03 | « Bac de français 2027 : tes dates » pour les 1re (décliner le post « Bac 2027 : les dates », notre meilleur, sur une seule classe) | Info actu | 04/12 → 18/12 | C3 P3 U1 A2 = 9 | BO spécial n° 2 du 25/08/2026 | 🆕 (04/12 : sautée, trop proche de « Bac 2027, calendrier » du 21/11 ; possible à partir du 06/12) |
+| I02 | 2026-12-03 | « Bac de français 2027 : tes dates » pour les 1re (décliner le post « Bac 2027 : les dates », notre meilleur, sur une seule classe) | Info actu | 04/12 → 18/12 | C3 P3 U1 A2 = 9 | BO spécial n° 2 du 25/08/2026 | ✅ produite (reels/2026-12-06-actu.mp4), source relue le 06/12 (annexes III et VI) |
 | I03 | 2026-12-03 | « Vacances de Noël : J-x », plus quoi réviser en priorité si t'es en 3e / en Tle (2 vidéos, une par classe) | Info actu | 15-18/12 | C3 P2 U2 A1 = 8 (re-noté le 05/12) | service-public.gouv.fr A18563 | 🆕 |
 | I04 | 2026-12-03 | « Concours général des lycées : plus que 3 jours pour t'inscrire » | Info actu | 11-12/12 | C2 P1 U3 A1 = 7 (re-noté le 05/12) | BO n° 41 (MENE2624777N) | 🆕 |
 | I05 | 2026-12-03 | Rappel « Concours général du collège : c'est dans 1 semaine » | Info actu | 26-30/01 | C3 P2 U0 A2 = 7 (urgence à re-noter en janvier) | BO n° 36 (MENE2624207N) | 📌 |
