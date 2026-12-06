@@ -6,16 +6,16 @@
     "17959282623323296"
   ],
   "story_en_attente": {
-    "date": "2026-12-05",
-    "badge": "5e • Maths",
-    "question": "Combien font\n12 x 12 ?",
+    "date": "2026-12-06",
+    "badge": "5e • Français",
+    "question": "Qui a écrit\nla pièce « L'Avare » ?",
     "options": [
-      "124",
-      "144",
-      "154"
+      "Molière",
+      "Victor Hugo",
+      "Racine"
     ],
-    "reponse": "144",
-    "explication": "12 x 12 = 144\n(12 x 10 = 120, plus 12 x 2 = 24)."
+    "reponse": "Molière",
+    "explication": "« L'Avare » (1668) est une comédie de Molière.\nHarpagon y est le célèbre avare."
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -31,6 +31,7 @@
     "capitale de l'Espagne (Madrid)",
     "côtés d'un pentagone (5)",
     "organe qui pompe le sang (coeur)",
-    "12 x 12 (144)"
+    "12 x 12 (144)",
+    "auteur de « L'Avare » (Molière)"
   ]
 }
