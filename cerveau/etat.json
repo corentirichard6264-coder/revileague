@@ -9,16 +9,16 @@
     "18661231180052961"
   ],
   "story_en_attente": {
-    "date": "2026-12-06",
-    "badge": "5e • Français",
-    "question": "Qui a écrit\nla pièce « L'Avare » ?",
+    "date": "2026-12-07",
+    "badge": "6e • Géographie",
+    "question": "Quelle est la capitale\nde l'Allemagne ?",
     "options": [
-      "Molière",
-      "Victor Hugo",
-      "Racine"
+      "Berlin",
+      "Munich",
+      "Hambourg"
     ],
-    "reponse": "Molière",
-    "explication": "« L'Avare » (1668) est une comédie de Molière.\nHarpagon y est le célèbre avare."
+    "reponse": "Berlin",
+    "explication": "Berlin est la capitale de l'Allemagne\n(et sa plus grande ville)."
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -35,6 +35,7 @@
     "côtés d'un pentagone (5)",
     "organe qui pompe le sang (coeur)",
     "12 x 12 (144)",
-    "auteur de « L'Avare » (Molière)"
+    "auteur de « L'Avare » (Molière)",
+    "capitale de l'Allemagne (Berlin)"
   ]
 }
