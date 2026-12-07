@@ -17530,7 +17530,14 @@
   "question": "Combien de centimètres\ndans 1 mètre ?",
   "source": "grandeurs et mesures, cycle 3",
   "banque": "measuring-tape",
-  "image_query": "measuring tape"
+  "image_query": "measuring tape",
+  "controle": {
+   "verifie_a": "2026-12-07T09:22+01:00",
+   "statut": "scheduled (pas encore l'heure, 9h31)",
+   "instagram": "pending",
+   "tiktok": "pending",
+   "youtube": "pending"
+  }
  },
  {
   "date": "2026-12-07T06:00+01:00",
@@ -17562,7 +17569,14 @@
   "question": "Quel est le plus grand\ncontinent ?",
   "source": "programme de géographie de 6e ; Larousse (Asie)",
   "banque": "earth-globe",
-  "image_query": "world map"
+  "image_query": "world map",
+  "controle": {
+   "verifie_a": "2026-12-07T09:22+01:00",
+   "statut": "scheduled (pas encore l'heure, 9h31)",
+   "instagram": "pending",
+   "tiktok": "pending",
+   "youtube": "pending"
+  }
  },
  {
   "date": "2026-12-07T06:00+01:00",
@@ -17593,7 +17607,14 @@
   "sujet": "« rouge » en anglais : red (read = lire)",
   "question": "« Rouge »\nen anglais ?",
   "source": "vocabulaire de base, cycle 4",
-  "image_query": "red apple"
+  "image_query": "red apple",
+  "controle": {
+   "verifie_a": "2026-12-07T09:22+01:00",
+   "statut": "scheduled (pas encore l'heure, 9h31)",
+   "instagram": "pending",
+   "tiktok": "pending",
+   "youtube": "pending"
+  }
  },
  {
   "date": "2026-12-07T06:00+01:00",
@@ -17625,7 +17646,14 @@
   "question": "Lequel est\nun reptile ?",
   "source": "programme de SVT cycle 4 (classification du vivant)",
   "image_query": "american crocodile",
-  "image": "https://live.staticflickr.com/450/30909166064_fae1a78639_b.jpg"
+  "image": "https://live.staticflickr.com/450/30909166064_fae1a78639_b.jpg",
+  "controle": {
+   "verifie_a": "2026-12-07T09:22+01:00",
+   "statut": "scheduled (pas encore l'heure, 9h31)",
+   "instagram": "pending",
+   "tiktok": "pending",
+   "youtube": "pending"
+  }
  },
  {
   "date": "2026-12-07T06:00+01:00",
@@ -17657,7 +17685,14 @@
   "question": "La lumière du Soleil\narrive sur Terre en…",
   "source": "programme de physique-chimie cycle 4 (signaux, vitesse de la lumière)",
   "banque": "solar-system",
-  "image_query": "sun"
+  "image_query": "sun",
+  "controle": {
+   "verifie_a": "2026-12-07T09:22+01:00",
+   "statut": "scheduled (pas encore l'heure, 9h31)",
+   "instagram": "pending",
+   "tiktok": "pending",
+   "youtube": "pending"
+  }
  },
  {
   "date": "2026-12-07T06:00+01:00",
@@ -17689,7 +17724,14 @@
   "question": "Passé simple de « courir » :\nil…",
   "source": "conjugaison, Bescherelle",
   "banque": "quill-ink",
-  "image_query": "quill ink"
+  "image_query": "quill ink",
+  "controle": {
+   "verifie_a": "2026-12-07T09:22+01:00",
+   "statut": "scheduled (pas encore l'heure, 9h31)",
+   "instagram": "pending",
+   "tiktok": "pending",
+   "youtube": "pending"
+  }
  },
  {
   "date": "2026-12-07T06:00+01:00",
@@ -17721,7 +17763,14 @@
   "question": "Abolition définitive\nde l'esclavage en France ?",
   "source": "programme d'histoire de 4e ; Sénat / ministère de la Culture (décret du 27 avril 1848)",
   "banque": "quill-parchment",
-  "image_query": "old parchment"
+  "image_query": "old parchment",
+  "controle": {
+   "verifie_a": "2026-12-07T09:22+01:00",
+   "statut": "scheduled (pas encore l'heure, 9h31)",
+   "instagram": "pending",
+   "tiktok": "pending",
+   "youtube": "pending"
+  }
  },
  {
   "date": "2026-12-07T06:00+01:00",
@@ -17753,6 +17802,235 @@
   "question": "Dans un triangle rectangle,\ncos d'un angle aigu = ?",
   "source": "programme de maths de 3e, trigonométrie",
   "banque": "geometry-tools",
-  "image_query": "geometry ruler"
+  "image_query": "geometry ruler",
+  "controle": {
+   "verifie_a": "2026-12-07T09:22+01:00",
+   "statut": "scheduled (pas encore l'heure, 9h31)",
+   "instagram": "pending",
+   "tiktok": "pending",
+   "youtube": "pending"
+  }
+ },
+ {
+  "date": "2026-12-07T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "1re-Tle",
+  "matiere": "physique-chimie (concours)",
+  "hook": "Olympiades de chimie :\nplus que 4 jours\npour t'inscrire",
+  "stamp": "À VENIR",
+  "source": "eduscol.education.gouv.fr, affiche officielle Olympiades nationales de la chimie 2027 (PDF relu le 07/12/2026) ; public 1re et Tle toutes filières : page eduscol Olympiades nationales de chimie",
+  "sources": [
+   "https://eduscol.education.gouv.fr/sites/default/files/document/affiche-des-olympiades-de-la-chimie-113406.pdf",
+   "https://eduscol.education.gouv.fr/6492/olympiades-nationales-de-chimie"
+  ],
+  "fichier": "reels/2026-12-07-actu.mp4",
+  "couverture": "reels/2026-12-07-actu-cover.jpg",
+  "cover_banque": "chemistry-lab",
+  "duree_s": 33.0,
+  "voix_off": false,
+  "remarque": "Fish Audio HTTP 402 (crédit API épuisé, 3e jour) : rendu sans voix off, 33 s (< 61 s). Photos retirées : salle de classe (élèves reconnaissables) et tour Eiffel illuminée de nuit (éclairage protégé).",
+  "heure_publication": "11",
+  "publie_a": "2026-12-07T11:42:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote fan de chimie",
+  "compte_a_rebours": "J-189 avant le bac",
+  "idee": "I07 (cerveau/IDEES.md)",
+  "conformite": "OK (À SIGNALER : sans voix off, 33 s < 61 s)",
+  "posty_post_id": "p0mxd04zl41r3imypwe",
+  "posty_media_id": "med0mxd04fvmqbkj1b1mw",
+  "question_n": 1,
+  "sujet": "Olympiades nationales de la chimie 2027 (inscriptions Adage jusqu'au 11 déc. 2026, chimie verte, sélection 2 avr., finale Paris 11-12 mai) : pour qui = 1re et Terminale"
+ },
+ {
+  "date": "2026-12-07T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "1re-Tle",
+  "matiere": "physique-chimie (concours)",
+  "hook": "Olympiades de chimie :\nplus que 4 jours\npour t'inscrire",
+  "stamp": "À VENIR",
+  "source": "eduscol.education.gouv.fr, affiche officielle Olympiades nationales de la chimie 2027 (PDF relu le 07/12/2026) ; public 1re et Tle toutes filières : page eduscol Olympiades nationales de chimie",
+  "sources": [
+   "https://eduscol.education.gouv.fr/sites/default/files/document/affiche-des-olympiades-de-la-chimie-113406.pdf",
+   "https://eduscol.education.gouv.fr/6492/olympiades-nationales-de-chimie"
+  ],
+  "fichier": "reels/2026-12-07-actu.mp4",
+  "couverture": "reels/2026-12-07-actu-cover.jpg",
+  "cover_banque": "chemistry-lab",
+  "duree_s": 33.0,
+  "voix_off": false,
+  "remarque": "Fish Audio HTTP 402 (crédit API épuisé, 3e jour) : rendu sans voix off, 33 s (< 61 s). Photos retirées : salle de classe (élèves reconnaissables) et tour Eiffel illuminée de nuit (éclairage protégé).",
+  "heure_publication": "11",
+  "publie_a": "2026-12-07T11:42:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote fan de chimie",
+  "compte_a_rebours": "J-189 avant le bac",
+  "idee": "I07 (cerveau/IDEES.md)",
+  "conformite": "OK (À SIGNALER : sans voix off, 33 s < 61 s)",
+  "posty_post_id": "p0mxd04zl41r3imypwe",
+  "posty_media_id": "med0mxd04fvmqbkj1b1mw",
+  "question_n": 2,
+  "sujet": "Olympiades nationales de la chimie 2027 (inscriptions Adage jusqu'au 11 déc. 2026, chimie verte, sélection 2 avr., finale Paris 11-12 mai) : thème = chimie verte"
+ },
+ {
+  "date": "2026-12-07T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "1re-Tle",
+  "matiere": "physique-chimie (concours)",
+  "hook": "Olympiades de chimie :\nplus que 4 jours\npour t'inscrire",
+  "stamp": "À VENIR",
+  "source": "eduscol.education.gouv.fr, affiche officielle Olympiades nationales de la chimie 2027 (PDF relu le 07/12/2026) ; public 1re et Tle toutes filières : page eduscol Olympiades nationales de chimie",
+  "sources": [
+   "https://eduscol.education.gouv.fr/sites/default/files/document/affiche-des-olympiades-de-la-chimie-113406.pdf",
+   "https://eduscol.education.gouv.fr/6492/olympiades-nationales-de-chimie"
+  ],
+  "fichier": "reels/2026-12-07-actu.mp4",
+  "couverture": "reels/2026-12-07-actu-cover.jpg",
+  "cover_banque": "chemistry-lab",
+  "duree_s": 33.0,
+  "voix_off": false,
+  "remarque": "Fish Audio HTTP 402 (crédit API épuisé, 3e jour) : rendu sans voix off, 33 s (< 61 s). Photos retirées : salle de classe (élèves reconnaissables) et tour Eiffel illuminée de nuit (éclairage protégé).",
+  "heure_publication": "11",
+  "publie_a": "2026-12-07T11:42:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote fan de chimie",
+  "compte_a_rebours": "J-189 avant le bac",
+  "idee": "I07 (cerveau/IDEES.md)",
+  "conformite": "OK (À SIGNALER : sans voix off, 33 s < 61 s)",
+  "posty_post_id": "p0mxd04zl41r3imypwe",
+  "posty_media_id": "med0mxd04fvmqbkj1b1mw",
+  "question_n": 3,
+  "sujet": "Olympiades nationales de la chimie 2027 (inscriptions Adage jusqu'au 11 déc. 2026, chimie verte, sélection 2 avr., finale Paris 11-12 mai) : inscription = avant le 11 déc."
+ },
+ {
+  "date": "2026-12-07T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "1re-Tle",
+  "matiere": "physique-chimie (concours)",
+  "hook": "Olympiades de chimie :\nplus que 4 jours\npour t'inscrire",
+  "stamp": "À VENIR",
+  "source": "eduscol.education.gouv.fr, affiche officielle Olympiades nationales de la chimie 2027 (PDF relu le 07/12/2026) ; public 1re et Tle toutes filières : page eduscol Olympiades nationales de chimie",
+  "sources": [
+   "https://eduscol.education.gouv.fr/sites/default/files/document/affiche-des-olympiades-de-la-chimie-113406.pdf",
+   "https://eduscol.education.gouv.fr/6492/olympiades-nationales-de-chimie"
+  ],
+  "fichier": "reels/2026-12-07-actu.mp4",
+  "couverture": "reels/2026-12-07-actu-cover.jpg",
+  "cover_banque": "chemistry-lab",
+  "duree_s": 33.0,
+  "voix_off": false,
+  "remarque": "Fish Audio HTTP 402 (crédit API épuisé, 3e jour) : rendu sans voix off, 33 s (< 61 s). Photos retirées : salle de classe (élèves reconnaissables) et tour Eiffel illuminée de nuit (éclairage protégé).",
+  "heure_publication": "11",
+  "publie_a": "2026-12-07T11:42:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote fan de chimie",
+  "compte_a_rebours": "J-189 avant le bac",
+  "idee": "I07 (cerveau/IDEES.md)",
+  "conformite": "OK (À SIGNALER : sans voix off, 33 s < 61 s)",
+  "posty_post_id": "p0mxd04zl41r3imypwe",
+  "posty_media_id": "med0mxd04fvmqbkj1b1mw",
+  "question_n": 4,
+  "sujet": "Olympiades nationales de la chimie 2027 (inscriptions Adage jusqu'au 11 déc. 2026, chimie verte, sélection 2 avr., finale Paris 11-12 mai) : comment = sur Adage"
+ },
+ {
+  "date": "2026-12-07T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "1re-Tle",
+  "matiere": "physique-chimie (concours)",
+  "hook": "Olympiades de chimie :\nplus que 4 jours\npour t'inscrire",
+  "stamp": "À VENIR",
+  "source": "eduscol.education.gouv.fr, affiche officielle Olympiades nationales de la chimie 2027 (PDF relu le 07/12/2026) ; public 1re et Tle toutes filières : page eduscol Olympiades nationales de chimie",
+  "sources": [
+   "https://eduscol.education.gouv.fr/sites/default/files/document/affiche-des-olympiades-de-la-chimie-113406.pdf",
+   "https://eduscol.education.gouv.fr/6492/olympiades-nationales-de-chimie"
+  ],
+  "fichier": "reels/2026-12-07-actu.mp4",
+  "couverture": "reels/2026-12-07-actu-cover.jpg",
+  "cover_banque": "chemistry-lab",
+  "duree_s": 33.0,
+  "voix_off": false,
+  "remarque": "Fish Audio HTTP 402 (crédit API épuisé, 3e jour) : rendu sans voix off, 33 s (< 61 s). Photos retirées : salle de classe (élèves reconnaissables) et tour Eiffel illuminée de nuit (éclairage protégé).",
+  "heure_publication": "11",
+  "publie_a": "2026-12-07T11:42:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote fan de chimie",
+  "compte_a_rebours": "J-189 avant le bac",
+  "idee": "I07 (cerveau/IDEES.md)",
+  "conformite": "OK (À SIGNALER : sans voix off, 33 s < 61 s)",
+  "posty_post_id": "p0mxd04zl41r3imypwe",
+  "posty_media_id": "med0mxd04fvmqbkj1b1mw",
+  "question_n": 5,
+  "sujet": "Olympiades nationales de la chimie 2027 (inscriptions Adage jusqu'au 11 déc. 2026, chimie verte, sélection 2 avr., finale Paris 11-12 mai) : sélection = 2 avril 2027"
+ },
+ {
+  "date": "2026-12-07T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "1re-Tle",
+  "matiere": "physique-chimie (concours)",
+  "hook": "Olympiades de chimie :\nplus que 4 jours\npour t'inscrire",
+  "stamp": "À VENIR",
+  "source": "eduscol.education.gouv.fr, affiche officielle Olympiades nationales de la chimie 2027 (PDF relu le 07/12/2026) ; public 1re et Tle toutes filières : page eduscol Olympiades nationales de chimie",
+  "sources": [
+   "https://eduscol.education.gouv.fr/sites/default/files/document/affiche-des-olympiades-de-la-chimie-113406.pdf",
+   "https://eduscol.education.gouv.fr/6492/olympiades-nationales-de-chimie"
+  ],
+  "fichier": "reels/2026-12-07-actu.mp4",
+  "couverture": "reels/2026-12-07-actu-cover.jpg",
+  "cover_banque": "chemistry-lab",
+  "duree_s": 33.0,
+  "voix_off": false,
+  "remarque": "Fish Audio HTTP 402 (crédit API épuisé, 3e jour) : rendu sans voix off, 33 s (< 61 s). Photos retirées : salle de classe (élèves reconnaissables) et tour Eiffel illuminée de nuit (éclairage protégé).",
+  "heure_publication": "11",
+  "publie_a": "2026-12-07T11:42:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote fan de chimie",
+  "compte_a_rebours": "J-189 avant le bac",
+  "idee": "I07 (cerveau/IDEES.md)",
+  "conformite": "OK (À SIGNALER : sans voix off, 33 s < 61 s)",
+  "posty_post_id": "p0mxd04zl41r3imypwe",
+  "posty_media_id": "med0mxd04fvmqbkj1b1mw",
+  "question_n": 6,
+  "sujet": "Olympiades nationales de la chimie 2027 (inscriptions Adage jusqu'au 11 déc. 2026, chimie verte, sélection 2 avr., finale Paris 11-12 mai) : finale = Paris, 11-12 mai"
  }
 ]
