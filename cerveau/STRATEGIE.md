@@ -112,12 +112,21 @@
 - 1 commentaire à traiter aujourd'hui (@lea_lrns8 sur les sessions de secours, réponse publiée à 17h, elle a répondu par un 👍 : pas de nouvelle réponse). Aucun commentaire sur les 7 autres fils relus (6/12 Nicolas/13e amendement, quiz 8 questions, défi n°4, Mozart, J-201, quiz 8/8).
 - Les questions de classe (« Tu es en 1re ? ») restent les seules à déclencher des commentaires ; les CTA mot-clé de score n'en ont toujours aucun.
 
+## Analyse du 07/12/2026 à 20h (8 derniers jours, Instagram)
+- Compte : 36 abonnés (+5 aujourd'hui, 28 il y a une semaine), 0 clic. Sur 29/11-07/12 : 9 289 impressions, 7 909 comptes touchés, 300 engagements, 87 enregistrements (période d'avant : 9 076 impressions, 369 engagements, 73 enregistrements).
+- Le « J-190 bac de français 15 juin 2027 » (06/12, 12h57) continue : 5 141 impressions, 110 likes, 46 partages, 79 enregistrements, 3 commentaires, soit le 2e plus gros post du compte après « Bac 2027 dates ». Impressions par jour : 524 (05/12), 3 123 (06/12), 2 724 (07/12, en cours) ; abonnés 31 → 36.
+- Les autres posts de la semaine restent à 170-260 impressions (J-194 décembre 258, quiz 8 questions 213, quiz 4/4 205, quiz 8/8 173). Les « dates officielles d'épreuves qui touchent ma classe » (1re ici) sont le seul format qui décolle, deux fois en 15 jours.
+- Aucun nouveau commentaire à traiter (12 fils du 04-07/12 relus ; les 3 commentaires du J-190 sont déjà traités : @lea_lrns8 sur les épreuves de secours, réponse publiée le 06/12, puis simple 👍). Les posts du 07/12 (Apollo 17, Olympiades de chimie, quiz 8) : 0 commentaire malgré « Oui ou non ? ».
+- Les questions de classe (« Tu es en 1re ? ») restent les seules à déclencher des commentaires.
+
 ## Commentaires fréquents
 - 3 commentaires d'élèves au total, tous sous « Bac 2027 » : une élève en Première (« Moi prémiére »), un élève qui passe les anticipées, un emoji ❤️.
   Les gens répondent à la question « Tu passes quoi en 2027 ? » : les questions ouvertes sur la classe fonctionnent mieux que les CTA de score.
 
 ## Idées pour l'utilisateur
 _(propositions de Léo : nouvelles entrées de FAQ, sujets demandés, changements de format — jamais appliquées seul)_
+- (07/12) Refaire dans la semaine un post « dates d'épreuves » pour la Tle (philo, grand oral, spécialités) sur le modèle du J-190 : 5 141 impressions et 79 enregistrements contre ~200 pour un quiz.
+- (07/12) FAQ : une élève demande ce que sont les « épreuves de secours » du bac ; entrée à ajouter seulement après vérification d'une source officielle.
 - Format : refaire des infos « dates officielles » (brevet 2027, calendrier du bac pro/techno, résultats, oral du brevet) : ce sont les seuls posts partagés et enregistrés.
 - CTA : remplacer « Écris CHAMPION si 4/4 » par une question de classe (« Tu es en quelle classe ? ») qui a généré les seuls commentaires.
 - FAQ : ajouter une entrée « Quand sont les épreuves du bac/brevet ? » avec renvoi à la vidéo dates (à valider par toi, source BO officielle).
