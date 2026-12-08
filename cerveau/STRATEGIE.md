@@ -119,6 +119,13 @@
 - Aucun nouveau commentaire à traiter (12 fils du 04-07/12 relus ; les 3 commentaires du J-190 sont déjà traités : @lea_lrns8 sur les épreuves de secours, réponse publiée le 06/12, puis simple 👍). Les posts du 07/12 (Apollo 17, Olympiades de chimie, quiz 8) : 0 commentaire malgré « Oui ou non ? ».
 - Les questions de classe (« Tu es en 1re ? ») restent les seules à déclencher des commentaires.
 
+## Analyse du 08/12/2026 à 20h (9 derniers jours, Instagram)
+- Compte : 36 abonnés (stable depuis hier, 29 il y a 9 jours), 0 clic. Sur 30/11-08/12 : 9 384 impressions, 8 003 comptes touchés, 303 engagements, 89 enregistrements (période d'avant : 6 569 impressions, 35 enregistrements).
+- Impressions par jour : 460, 603, 603, 420, 262, 524, 3 123 (06/12), 3 041 (07/12) puis 348 aujourd'hui : le pic du J-190 s'éteint, retour au plateau 250-600.
+- « J-190 bac de français » (06/12) : 5 308 impressions, 113 likes, 46 partages, 82 enregistrements, 3 commentaires. Tous les autres posts de la période font 200-260 impressions (J-194 258, défi n°4 223, quiz 8 questions 213, quiz 4/4 205).
+- Aucun nouveau commentaire à traiter (16 fils du 03-08/12 relus : Méliès, TrouveTaMission, quiz 8, défi n°4, Apollo 17, Olympiades de chimie, J-190, etc.). Les oui/non et CTA mot-clé n'ont aucune réponse.
+- Les dates officielles d'épreuves qui touchent une classe restent le seul format qui décolle ; les posts culture (« ce jour-là ») font ~200 impressions.
+
 ## Commentaires fréquents
 - 3 commentaires d'élèves au total, tous sous « Bac 2027 » : une élève en Première (« Moi prémiére »), un élève qui passe les anticipées, un emoji ❤️.
   Les gens répondent à la question « Tu passes quoi en 2027 ? » : les questions ouvertes sur la classe fonctionnent mieux que les CTA de score.
