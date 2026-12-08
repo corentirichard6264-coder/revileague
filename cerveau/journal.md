@@ -97,3 +97,4 @@
 - 07/12/2026 17h : 0 nouveau commentaire, 0 réponse, 0 signalement.
 - 07/12/2026 20h (Paris) : 0 nouveau commentaire, 0 réponse, 0 proposition, 0 signalement, 0 story (pas 11h). Analyse quotidienne faite (J-190 bac de français : 5 141 impressions, 79 enregistrements ; 36 abonnés). Mode AUTONOME.
 - 07/12/2026 23h : RAS (0 commentaire, 0 réponse, 0 signalement).
+- 08/12/2026 8h (Paris) : 0 nouveau commentaire (12 fils du 05-08/12 relus), 0 réponse, 0 proposition, 0 signalement, 0 story (pas 11h), pas d'analyse (pas 20h). Mode AUTONOME.
