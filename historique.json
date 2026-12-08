@@ -18543,7 +18543,9 @@
   "question": "Quelle est la capitale\ndu Maroc ?",
   "source": "programme de géographie ; Larousse (Maroc)",
   "banque": "world-globe-desk",
-  "image_query": "moroccan lanterns"
+  "image_query": "moroccan lanterns",
+  "posty_post_id": "p0mxe959p56bvcj6gvk",
+  "posty_media_id": "med0mxe94shzpdrvcgd6t"
  },
  {
   "date": "2026-12-08T06:00+01:00",
@@ -18572,7 +18574,9 @@
   "sujet": "lequel est un insecte : la fourmi (6 pattes ; araignée et scorpion = arachnides, 8 pattes)",
   "question": "Lequel est\nun insecte ?",
   "source": "programme de SVT cycle 3 (classification du vivant)",
-  "image_query": "ant macro"
+  "image_query": "ant macro",
+  "posty_post_id": "p0mxe959p56bvcj6gvk",
+  "posty_media_id": "med0mxe94shzpdrvcgd6t"
  },
  {
   "date": "2026-12-08T06:00+01:00",
@@ -18602,7 +18606,9 @@
   "question": "« Lundi »\nen anglais ?",
   "source": "vocabulaire de base, cycle 3",
   "banque": "calendar-desk",
-  "image_query": "calendar week"
+  "image_query": "calendar week",
+  "posty_post_id": "p0mxe959p56bvcj6gvk",
+  "posty_media_id": "med0mxe94shzpdrvcgd6t"
  },
  {
   "date": "2026-12-08T06:00+01:00",
@@ -18632,7 +18638,9 @@
   "question": "Combien d'arêtes\na un cube ?",
   "source": "programme de maths cycle 4 (solides)",
   "banque": "shapes",
-  "image_query": "cube geometry"
+  "image_query": "cube geometry",
+  "posty_post_id": "p0mxe959p56bvcj6gvk",
+  "posty_media_id": "med0mxe94shzpdrvcgd6t"
  },
  {
   "date": "2026-12-08T06:00+01:00",
@@ -18662,7 +18670,9 @@
   "question": "Le féminin\nde « héros » ?",
   "source": "dictionnaire Larousse (héros, héroïne)",
   "banque": "fairy-tale-castle",
-  "image_query": "open book"
+  "image_query": "open book",
+  "posty_post_id": "p0mxe959p56bvcj6gvk",
+  "posty_media_id": "med0mxe94shzpdrvcgd6t"
  },
  {
   "date": "2026-12-08T06:00+01:00",
@@ -18692,7 +18702,9 @@
   "question": "Unité de mesure\nd'une force ?",
   "source": "programme de physique-chimie cycle 4 (actions mécaniques, Système international)",
   "banque": "magnet",
-  "image_query": "magnet"
+  "image_query": "magnet",
+  "posty_post_id": "p0mxe959p56bvcj6gvk",
+  "posty_media_id": "med0mxe94shzpdrvcgd6t"
  },
  {
   "date": "2026-12-08T06:00+01:00",
@@ -18722,7 +18734,9 @@
   "question": "En quelle année\na été créée l'ONU ?",
   "source": "programme d'histoire de 3e ; un.org (histoire de l'ONU)",
   "banque": "earth-globe",
-  "image_query": "world map"
+  "image_query": "world map",
+  "posty_post_id": "p0mxe959p56bvcj6gvk",
+  "posty_media_id": "med0mxe94shzpdrvcgd6t"
  },
  {
   "date": "2026-12-08T06:00+01:00",
@@ -18752,6 +18766,8 @@
   "question": "Médiane de la série :\n3 ; 7 ; 8 ; 12 ; 15 ?",
   "source": "programme de maths cycle 4 (statistiques)",
   "banque": "cubes-stacks",
-  "image_query": "stacked blocks"
+  "image_query": "stacked blocks",
+  "posty_post_id": "p0mxe959p56bvcj6gvk",
+  "posty_media_id": "med0mxe94shzpdrvcgd6t"
  }
 ]
