@@ -19111,7 +19111,13 @@
   "posty_post_id": "p0mxeo3xyutkimnsk5r",
   "posty_media_id": "med0mxeo3fgi19ezmhia3",
   "question_n": 1,
-  "sujet": "8 déc. 1861, naissance de Georges Méliès (pionnier des trucages, Voyage dans la Lune) : qui = Georges Méliès"
+  "sujet": "8 déc. 1861, naissance de Georges Méliès (pionnier des trucages, Voyage dans la Lune) : qui = Georges Méliès",
+  "controle": {
+   "verifie_a": "2026-12-08T17:24+01:00",
+   "statut": "delivered",
+   "instagram": "delivered (https://www.instagram.com/reel/DgsIYzHhLtQ/)",
+   "tiktok": "delivered"
+  }
  },
  {
   "date": "2026-12-08T13:15+01:00",
@@ -19154,7 +19160,13 @@
   "posty_post_id": "p0mxeo3xyutkimnsk5r",
   "posty_media_id": "med0mxeo3fgi19ezmhia3",
   "question_n": 2,
-  "sujet": "8 déc. 1861, naissance de Georges Méliès (pionnier des trucages, Voyage dans la Lune) : son métier = magicien"
+  "sujet": "8 déc. 1861, naissance de Georges Méliès (pionnier des trucages, Voyage dans la Lune) : son métier = magicien",
+  "controle": {
+   "verifie_a": "2026-12-08T17:24+01:00",
+   "statut": "delivered",
+   "instagram": "delivered (https://www.instagram.com/reel/DgsIYzHhLtQ/)",
+   "tiktok": "delivered"
+  }
  },
  {
   "date": "2026-12-08T13:15+01:00",
@@ -19197,7 +19209,13 @@
   "posty_post_id": "p0mxeo3xyutkimnsk5r",
   "posty_media_id": "med0mxeo3fgi19ezmhia3",
   "question_n": 3,
-  "sujet": "8 déc. 1861, naissance de Georges Méliès (pionnier des trucages, Voyage dans la Lune) : le déclic = fin 1895"
+  "sujet": "8 déc. 1861, naissance de Georges Méliès (pionnier des trucages, Voyage dans la Lune) : le déclic = fin 1895",
+  "controle": {
+   "verifie_a": "2026-12-08T17:24+01:00",
+   "statut": "delivered",
+   "instagram": "delivered (https://www.instagram.com/reel/DgsIYzHhLtQ/)",
+   "tiktok": "delivered"
+  }
  },
  {
   "date": "2026-12-08T13:15+01:00",
@@ -19240,7 +19258,13 @@
   "posty_post_id": "p0mxeo3xyutkimnsk5r",
   "posty_media_id": "med0mxeo3fgi19ezmhia3",
   "question_n": 4,
-  "sujet": "8 déc. 1861, naissance de Georges Méliès (pionnier des trucages, Voyage dans la Lune) : son studio = Montreuil, 1897"
+  "sujet": "8 déc. 1861, naissance de Georges Méliès (pionnier des trucages, Voyage dans la Lune) : son studio = Montreuil, 1897",
+  "controle": {
+   "verifie_a": "2026-12-08T17:24+01:00",
+   "statut": "delivered",
+   "instagram": "delivered (https://www.instagram.com/reel/DgsIYzHhLtQ/)",
+   "tiktok": "delivered"
+  }
  },
  {
   "date": "2026-12-08T13:15+01:00",
@@ -19283,7 +19307,13 @@
   "posty_post_id": "p0mxeo3xyutkimnsk5r",
   "posty_media_id": "med0mxeo3fgi19ezmhia3",
   "question_n": 5,
-  "sujet": "8 déc. 1861, naissance de Georges Méliès (pionnier des trucages, Voyage dans la Lune) : ses trucages = surimpressions"
+  "sujet": "8 déc. 1861, naissance de Georges Méliès (pionnier des trucages, Voyage dans la Lune) : ses trucages = surimpressions",
+  "controle": {
+   "verifie_a": "2026-12-08T17:24+01:00",
+   "statut": "delivered",
+   "instagram": "delivered (https://www.instagram.com/reel/DgsIYzHhLtQ/)",
+   "tiktok": "delivered"
+  }
  },
  {
   "date": "2026-12-08T13:15+01:00",
@@ -19326,6 +19356,138 @@
   "posty_post_id": "p0mxeo3xyutkimnsk5r",
   "posty_media_id": "med0mxeo3fgi19ezmhia3",
   "question_n": 6,
-  "sujet": "8 déc. 1861, naissance de Georges Méliès (pionnier des trucages, Voyage dans la Lune) : le film = Voyage dans la Lune"
+  "sujet": "8 déc. 1861, naissance de Georges Méliès (pionnier des trucages, Voyage dans la Lune) : le film = Voyage dans la Lune",
+  "controle": {
+   "verifie_a": "2026-12-08T17:24+01:00",
+   "statut": "delivered",
+   "instagram": "delivered (https://www.instagram.com/reel/DgsIYzHhLtQ/)",
+   "tiktok": "delivered"
+  }
+ },
+ {
+  "date": "2026-12-08T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "serie",
+  "format": "Défi de la Ligue",
+  "hook": "4/4 sans tricher ?\nBonne chance au n°4",
+  "fichier": "reels/2026-12-08-defi.mp4",
+  "couverture": "reels/2026-12-08-defi-cover.jpg",
+  "heure_publication": "18",
+  "publie_a": "2026-12-08T18:01:00+01:00",
+  "statut": "scheduled",
+  "cover_banque": "stopwatch",
+  "duree_s": 52.2,
+  "voix_off": false,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "conformite": "OK (à signaler : 52 s < 61 s et sans voix off, Fish Audio 402)",
+  "posty_post_id": "p0mxewsot1dlg55clmv",
+  "posty_media_id": "med0mxews53aki25dnb65",
+  "remarque": "Fish Audio HTTP 402 (crédit API épuisé, 5e jour) : rendu sans voix off, 52 s (< 61 s), comme les 04-05/12. Voix non changée. Openverse en 429 : images Wikimedia (domaine public) téléchargées et passées en file:. Badge « → » non affiché par la police : remplacé par « À ».",
+  "question_n": 1,
+  "niveau": "3e",
+  "matiere": "anglais",
+  "sujet": "prétérit de to think : thought (think, thought, thought ; taught = teach)",
+  "question": "Prétérit de\n« to think » ?",
+  "source": "verbes irréguliers anglais (programme cycle 4)",
+  "banque": "headphones-globe",
+  "image_query": "english dictionary"
+ },
+ {
+  "date": "2026-12-08T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "serie",
+  "format": "Défi de la Ligue",
+  "hook": "4/4 sans tricher ?\nBonne chance au n°4",
+  "fichier": "reels/2026-12-08-defi.mp4",
+  "couverture": "reels/2026-12-08-defi-cover.jpg",
+  "heure_publication": "18",
+  "publie_a": "2026-12-08T18:01:00+01:00",
+  "statut": "scheduled",
+  "cover_banque": "stopwatch",
+  "duree_s": 52.2,
+  "voix_off": false,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "conformite": "OK (à signaler : 52 s < 61 s et sans voix off, Fish Audio 402)",
+  "posty_post_id": "p0mxewsot1dlg55clmv",
+  "posty_media_id": "med0mxews53aki25dnb65",
+  "remarque": "Fish Audio HTTP 402 (crédit API épuisé, 5e jour) : rendu sans voix off, 52 s (< 61 s), comme les 04-05/12. Voix non changée. Openverse en 429 : images Wikimedia (domaine public) téléchargées et passées en file:. Badge « → » non affiché par la police : remplacé par « À ».",
+  "question_n": 2,
+  "niveau": "2de",
+  "matiere": "histoire",
+  "sujet": "prise de Constantinople par les Ottomans : 29 mai 1453 (Mehmed II, fin de l'Empire byzantin)",
+  "question": "Prise de Constantinople\npar les Ottomans ?",
+  "source": "Larousse / Britannica : chute de Constantinople, 29 mai 1453",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Le_si%C3%A8ge_de_Constantinople_%281453%29_by_Jean_Le_Tavernier_after_1455.jpg (domaine public, Jean Le Tavernier)"
+ },
+ {
+  "date": "2026-12-08T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "serie",
+  "format": "Défi de la Ligue",
+  "hook": "4/4 sans tricher ?\nBonne chance au n°4",
+  "fichier": "reels/2026-12-08-defi.mp4",
+  "couverture": "reels/2026-12-08-defi-cover.jpg",
+  "heure_publication": "18",
+  "publie_a": "2026-12-08T18:01:00+01:00",
+  "statut": "scheduled",
+  "cover_banque": "stopwatch",
+  "duree_s": 52.2,
+  "voix_off": false,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "conformite": "OK (à signaler : 52 s < 61 s et sans voix off, Fish Audio 402)",
+  "posty_post_id": "p0mxewsot1dlg55clmv",
+  "posty_media_id": "med0mxews53aki25dnb65",
+  "remarque": "Fish Audio HTTP 402 (crédit API épuisé, 5e jour) : rendu sans voix off, 52 s (< 61 s), comme les 04-05/12. Voix non changée. Openverse en 429 : images Wikimedia (domaine public) téléchargées et passées en file:. Badge « → » non affiché par la police : remplacé par « À ».",
+  "question_n": 3,
+  "niveau": "2de",
+  "matiere": "physique-chimie",
+  "sujet": "concentration en quantité de matière C = n / V : 0,5 mol dans 2 L = 0,25 mol/L",
+  "question": "0,5 mol dissous dans 2 L.\nConcentration ?",
+  "source": "programme de physique-chimie 2de (concentration C = n/V)",
+  "banque": "chemistry-lab",
+  "image_query": "chemistry flask"
+ },
+ {
+  "date": "2026-12-08T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "serie",
+  "format": "Défi de la Ligue",
+  "hook": "4/4 sans tricher ?\nBonne chance au n°4",
+  "fichier": "reels/2026-12-08-defi.mp4",
+  "couverture": "reels/2026-12-08-defi-cover.jpg",
+  "heure_publication": "18",
+  "publie_a": "2026-12-08T18:01:00+01:00",
+  "statut": "scheduled",
+  "cover_banque": "stopwatch",
+  "duree_s": 52.2,
+  "voix_off": false,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "conformite": "OK (à signaler : 52 s < 61 s et sans voix off, Fish Audio 402)",
+  "posty_post_id": "p0mxewsot1dlg55clmv",
+  "posty_media_id": "med0mxews53aki25dnb65",
+  "remarque": "Fish Audio HTTP 402 (crédit API épuisé, 5e jour) : rendu sans voix off, 52 s (< 61 s), comme les 04-05/12. Voix non changée. Openverse en 429 : images Wikimedia (domaine public) téléchargées et passées en file:. Badge « → » non affiché par la police : remplacé par « À ».",
+  "question_n": 4,
+  "niveau": "Terminale",
+  "matiere": "philosophie",
+  "sujet": "« Sapere aude » devise des Lumières : Kant, Qu'est-ce que les Lumières ? (1784)",
+  "question": "Qui a fait de « Sapere aude »\nla devise des Lumières ?",
+  "source": "Kant, Réponse à la question : qu'est-ce que les Lumières ? (1784), 1er paragraphe",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Immanuel_Kant_-_Gemaelde_1.jpg (domaine public)"
  }
 ]
