@@ -9,16 +9,16 @@
     "18661231180052961"
   ],
   "story_en_attente": {
-    "date": "2026-12-07",
-    "badge": "6e • Géographie",
-    "question": "Quelle est la capitale\nde l'Allemagne ?",
+    "date": "2026-12-08",
+    "badge": "6e • Maths",
+    "question": "Combien font\n8 x 6 ?",
     "options": [
-      "Berlin",
-      "Munich",
-      "Hambourg"
+      "42",
+      "48",
+      "54"
     ],
-    "reponse": "Berlin",
-    "explication": "Berlin est la capitale de l'Allemagne\n(et sa plus grande ville)."
+    "reponse": "48",
+    "explication": "8 x 6 = 48\n(6 x 8, même résultat)."
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -36,6 +36,7 @@
     "organe qui pompe le sang (coeur)",
     "12 x 12 (144)",
     "auteur de « L'Avare » (Molière)",
-    "capitale de l'Allemagne (Berlin)"
+    "capitale de l'Allemagne (Berlin)",
+    "8 x 6 (48)"
   ]
 }
