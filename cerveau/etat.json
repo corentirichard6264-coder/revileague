@@ -9,16 +9,16 @@
     "18661231180052961"
   ],
   "story_en_attente": {
-    "date": "2026-12-08",
-    "badge": "6e • Maths",
-    "question": "Combien font\n8 x 6 ?",
+    "date": "2026-12-09",
+    "badge": "5e • Histoire",
+    "question": "Quel roi de France\nétait surnommé\nle Roi-Soleil ?",
     "options": [
-      "42",
-      "48",
-      "54"
+      "Louis XIV",
+      "Henri IV",
+      "Louis XVI"
     ],
-    "reponse": "48",
-    "explication": "8 x 6 = 48\n(6 x 8, même résultat)."
+    "reponse": "Louis XIV",
+    "explication": "Louis XIV a régné 72 ans\n(1643-1715) et vivait\nà Versailles."
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -37,6 +37,7 @@
     "12 x 12 (144)",
     "auteur de « L'Avare » (Molière)",
     "capitale de l'Allemagne (Berlin)",
-    "8 x 6 (48)"
+    "8 x 6 (48)",
+    "surnom Roi-Soleil (Louis XIV)"
   ]
 }
