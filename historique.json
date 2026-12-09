@@ -19524,7 +19524,7 @@
   "couverture": "reels/2026-12-09-quiz-cover.jpg",
   "heure_publication": "8",
   "publie_a": "2026-12-09T08:50:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "alarm-clock",
   "duree_s": 79.0,
   "voix_off": false,
@@ -19544,7 +19544,13 @@
   "question": "Que mesure\nun thermomètre ?",
   "source": "programme de sciences 6e ; Larousse (thermomètre)",
   "banque": "thermometer",
-  "image_query": "thermometer"
+  "image_query": "thermometer",
+  "controle": {
+   "verifie_a": "2026-12-09T09:20+01:00",
+   "instagram": "delivered https://www.instagram.com/reel/DguEIY0BWic/",
+   "tiktok": "delivered",
+   "youtube": "delivered https://www.youtube.com/watch?v=vr6L2x9nzKg"
+  }
  },
  {
   "date": "2026-12-09T06:00+01:00",
@@ -19556,7 +19562,7 @@
   "couverture": "reels/2026-12-09-quiz-cover.jpg",
   "heure_publication": "8",
   "publie_a": "2026-12-09T08:50:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "alarm-clock",
   "duree_s": 79.0,
   "voix_off": false,
@@ -19576,7 +19582,13 @@
   "question": "« Cheval »\nen anglais ?",
   "source": "dictionnaire Larousse français-anglais",
   "banque": "headphones-globe",
-  "image_query": "horse meadow"
+  "image_query": "horse meadow",
+  "controle": {
+   "verifie_a": "2026-12-09T09:20+01:00",
+   "instagram": "delivered https://www.instagram.com/reel/DguEIY0BWic/",
+   "tiktok": "delivered",
+   "youtube": "delivered https://www.youtube.com/watch?v=vr6L2x9nzKg"
+  }
  },
  {
   "date": "2026-12-09T06:00+01:00",
@@ -19588,7 +19600,7 @@
   "couverture": "reels/2026-12-09-quiz-cover.jpg",
   "heure_publication": "8",
   "publie_a": "2026-12-09T08:50:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "alarm-clock",
   "duree_s": 79.0,
   "voix_off": false,
@@ -19608,7 +19620,13 @@
   "question": "Sur quel continent\nse trouve le Kenya ?",
   "source": "Larousse (Kenya)",
   "banque": "savanna",
-  "image_query": "african savanna"
+  "image_query": "african savanna",
+  "controle": {
+   "verifie_a": "2026-12-09T09:20+01:00",
+   "instagram": "delivered https://www.instagram.com/reel/DguEIY0BWic/",
+   "tiktok": "delivered",
+   "youtube": "delivered https://www.youtube.com/watch?v=vr6L2x9nzKg"
+  }
  },
  {
   "date": "2026-12-09T06:00+01:00",
@@ -19620,7 +19638,7 @@
   "couverture": "reels/2026-12-09-quiz-cover.jpg",
   "heure_publication": "8",
   "publie_a": "2026-12-09T08:50:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "alarm-clock",
   "duree_s": 79.0,
   "voix_off": false,
@@ -19640,7 +19658,13 @@
   "question": "Combien font\n25 % de 200 ?",
   "source": "calcul : 200 × 25 / 100 = 50",
   "banque": "pizza-fractions",
-  "image_query": "pizza slices"
+  "image_query": "pizza slices",
+  "controle": {
+   "verifie_a": "2026-12-09T09:20+01:00",
+   "instagram": "delivered https://www.instagram.com/reel/DguEIY0BWic/",
+   "tiktok": "delivered",
+   "youtube": "delivered https://www.youtube.com/watch?v=vr6L2x9nzKg"
+  }
  },
  {
   "date": "2026-12-09T06:00+01:00",
@@ -19652,7 +19676,7 @@
   "couverture": "reels/2026-12-09-quiz-cover.jpg",
   "heure_publication": "8",
   "publie_a": "2026-12-09T08:50:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "alarm-clock",
   "duree_s": 79.0,
   "voix_off": false,
@@ -19672,7 +19696,13 @@
   "question": "Des poumons aux organes,\nle sang transporte…",
   "source": "programme de SVT cycle 4 (respiration et circulation)",
   "banque": "lungs",
-  "image_query": "human lungs"
+  "image_query": "human lungs",
+  "controle": {
+   "verifie_a": "2026-12-09T09:20+01:00",
+   "instagram": "delivered https://www.instagram.com/reel/DguEIY0BWic/",
+   "tiktok": "delivered",
+   "youtube": "delivered https://www.youtube.com/watch?v=vr6L2x9nzKg"
+  }
  },
  {
   "date": "2026-12-09T06:00+01:00",
@@ -19684,7 +19714,7 @@
   "couverture": "reels/2026-12-09-quiz-cover.jpg",
   "heure_publication": "8",
   "publie_a": "2026-12-09T08:50:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "alarm-clock",
   "duree_s": 79.0,
   "voix_off": false,
@@ -19704,7 +19734,13 @@
   "question": "« La mer chante doucement » :\nquelle figure de style ?",
   "source": "programme de français (figures de style) ; Larousse (personnification)",
   "banque": "ocean-waves",
-  "image_query": "ocean waves"
+  "image_query": "ocean waves",
+  "controle": {
+   "verifie_a": "2026-12-09T09:20+01:00",
+   "instagram": "delivered https://www.instagram.com/reel/DguEIY0BWic/",
+   "tiktok": "delivered",
+   "youtube": "delivered https://www.youtube.com/watch?v=vr6L2x9nzKg"
+  }
  },
  {
   "date": "2026-12-09T06:00+01:00",
@@ -19716,7 +19752,7 @@
   "couverture": "reels/2026-12-09-quiz-cover.jpg",
   "heure_publication": "8",
   "publie_a": "2026-12-09T08:50:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "alarm-clock",
   "duree_s": 79.0,
   "voix_off": false,
@@ -19736,7 +19772,13 @@
   "question": "L'appel du 18 juin\ndu général de Gaulle ?",
   "source": "programme d'histoire 3e ; Larousse / Fondation Charles de Gaulle",
   "banque": "ww2-tank",
-  "image_query": "vintage radio"
+  "image_query": "vintage radio",
+  "controle": {
+   "verifie_a": "2026-12-09T09:20+01:00",
+   "instagram": "delivered https://www.instagram.com/reel/DguEIY0BWic/",
+   "tiktok": "delivered",
+   "youtube": "delivered https://www.youtube.com/watch?v=vr6L2x9nzKg"
+  }
  },
  {
   "date": "2026-12-09T06:00+01:00",
@@ -19748,7 +19790,7 @@
   "couverture": "reels/2026-12-09-quiz-cover.jpg",
   "heure_publication": "8",
   "publie_a": "2026-12-09T08:50:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "alarm-clock",
   "duree_s": 79.0,
   "voix_off": false,
@@ -19768,6 +19810,228 @@
   "question": "Combien de nombres premiers\nentre 1 et 20 ?",
   "source": "programme de maths cycle 4 (nombres premiers)",
   "banque": "blank-chalkboard",
-  "image_query": "blackboard math"
+  "image_query": "blackboard math",
+  "controle": {
+   "verifie_a": "2026-12-09T09:20+01:00",
+   "instagram": "delivered https://www.instagram.com/reel/DguEIY0BWic/",
+   "tiktok": "delivered",
+   "youtube": "delivered https://www.youtube.com/watch?v=vr6L2x9nzKg"
+  }
+ },
+ {
+  "date": "2026-12-09T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "Tle",
+  "matiere": "orientation / bac",
+  "hook": "Si t'es en Terminale :\nton année 2027\nen 6 dates",
+  "stamp": "DATES",
+  "source": "parcoursup.gouv.fr, « Calendrier de Terminale 2026-2027 » (MEN, septembre 2026, PDF relu le 09/12) ; recoupé avec service-public.gouv.fr A17923 du 02/11/2026 (relue le 09/12)",
+  "sources": [
+   "https://www.parcoursup.gouv.fr/sites/default/files/database/documents/2026-11/calendrier-terminale-2026-2027-1189.pdf",
+   "https://www.service-public.gouv.fr/particuliers/actualites/A17923"
+  ],
+  "fichier": "reels/2026-12-09-actu.mp4",
+  "couverture": "reels/2026-12-09-actu-cover.jpg",
+  "cover_banque": "calendar-desk",
+  "duree_s": 33.0,
+  "voix_off": false,
+  "remarque": "Fish Audio HTTP 402 (crédit API épuisé, 7e jour) : rendu sans voix off, 33 s (< 61 s). Aucune idée IDEES.md éligible (I07/I02 produites, I01 à partir du 14/12). Annonces du 07/12 pour les lycéens écartées (mobilisation lycéenne, non publiées au BO = politique actuelle). Calendrier complet (1 jour sur 2). Flèche « → » non rendue par la police : remplacée par « au ».",
+  "heure_publication": "11",
+  "publie_a": "2026-12-09T11:50:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote qui passe le bac",
+  "compte_a_rebours": "J-187 avant le bac",
+  "conformite": "OK (À SIGNALER : sans voix off, 33 s < 61 s)",
+  "posty_post_id": "p0mxfuy0t12rcm06pyw",
+  "posty_media_id": "med0mxfuxilea9wojx068",
+  "question_n": 1,
+  "sujet": "Terminale 2027, calendrier bac + Parcoursup (formations 17 déc., vœux 18 janv.-11 mars, philo 14 juin, spécialités 16-18 juin, Grand oral 21 juin-2 juil., résultats 6 juil.) : formations = jeudi 17 déc."
+ },
+ {
+  "date": "2026-12-09T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "Tle",
+  "matiere": "orientation / bac",
+  "hook": "Si t'es en Terminale :\nton année 2027\nen 6 dates",
+  "stamp": "DATES",
+  "source": "parcoursup.gouv.fr, « Calendrier de Terminale 2026-2027 » (MEN, septembre 2026, PDF relu le 09/12) ; recoupé avec service-public.gouv.fr A17923 du 02/11/2026 (relue le 09/12)",
+  "sources": [
+   "https://www.parcoursup.gouv.fr/sites/default/files/database/documents/2026-11/calendrier-terminale-2026-2027-1189.pdf",
+   "https://www.service-public.gouv.fr/particuliers/actualites/A17923"
+  ],
+  "fichier": "reels/2026-12-09-actu.mp4",
+  "couverture": "reels/2026-12-09-actu-cover.jpg",
+  "cover_banque": "calendar-desk",
+  "duree_s": 33.0,
+  "voix_off": false,
+  "remarque": "Fish Audio HTTP 402 (crédit API épuisé, 7e jour) : rendu sans voix off, 33 s (< 61 s). Aucune idée IDEES.md éligible (I07/I02 produites, I01 à partir du 14/12). Annonces du 07/12 pour les lycéens écartées (mobilisation lycéenne, non publiées au BO = politique actuelle). Calendrier complet (1 jour sur 2). Flèche « → » non rendue par la police : remplacée par « au ».",
+  "heure_publication": "11",
+  "publie_a": "2026-12-09T11:50:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote qui passe le bac",
+  "compte_a_rebours": "J-187 avant le bac",
+  "conformite": "OK (À SIGNALER : sans voix off, 33 s < 61 s)",
+  "posty_post_id": "p0mxfuy0t12rcm06pyw",
+  "posty_media_id": "med0mxfuxilea9wojx068",
+  "question_n": 2,
+  "sujet": "Terminale 2027, calendrier bac + Parcoursup (formations 17 déc., vœux 18 janv.-11 mars, philo 14 juin, spécialités 16-18 juin, Grand oral 21 juin-2 juil., résultats 6 juil.) : tes vœux = 18 janv. au 11 mars"
+ },
+ {
+  "date": "2026-12-09T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "Tle",
+  "matiere": "orientation / bac",
+  "hook": "Si t'es en Terminale :\nton année 2027\nen 6 dates",
+  "stamp": "DATES",
+  "source": "parcoursup.gouv.fr, « Calendrier de Terminale 2026-2027 » (MEN, septembre 2026, PDF relu le 09/12) ; recoupé avec service-public.gouv.fr A17923 du 02/11/2026 (relue le 09/12)",
+  "sources": [
+   "https://www.parcoursup.gouv.fr/sites/default/files/database/documents/2026-11/calendrier-terminale-2026-2027-1189.pdf",
+   "https://www.service-public.gouv.fr/particuliers/actualites/A17923"
+  ],
+  "fichier": "reels/2026-12-09-actu.mp4",
+  "couverture": "reels/2026-12-09-actu-cover.jpg",
+  "cover_banque": "calendar-desk",
+  "duree_s": 33.0,
+  "voix_off": false,
+  "remarque": "Fish Audio HTTP 402 (crédit API épuisé, 7e jour) : rendu sans voix off, 33 s (< 61 s). Aucune idée IDEES.md éligible (I07/I02 produites, I01 à partir du 14/12). Annonces du 07/12 pour les lycéens écartées (mobilisation lycéenne, non publiées au BO = politique actuelle). Calendrier complet (1 jour sur 2). Flèche « → » non rendue par la police : remplacée par « au ».",
+  "heure_publication": "11",
+  "publie_a": "2026-12-09T11:50:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote qui passe le bac",
+  "compte_a_rebours": "J-187 avant le bac",
+  "conformite": "OK (À SIGNALER : sans voix off, 33 s < 61 s)",
+  "posty_post_id": "p0mxfuy0t12rcm06pyw",
+  "posty_media_id": "med0mxfuxilea9wojx068",
+  "question_n": 3,
+  "sujet": "Terminale 2027, calendrier bac + Parcoursup (formations 17 déc., vœux 18 janv.-11 mars, philo 14 juin, spécialités 16-18 juin, Grand oral 21 juin-2 juil., résultats 6 juil.) : philo = lundi 14 juin"
+ },
+ {
+  "date": "2026-12-09T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "Tle",
+  "matiere": "orientation / bac",
+  "hook": "Si t'es en Terminale :\nton année 2027\nen 6 dates",
+  "stamp": "DATES",
+  "source": "parcoursup.gouv.fr, « Calendrier de Terminale 2026-2027 » (MEN, septembre 2026, PDF relu le 09/12) ; recoupé avec service-public.gouv.fr A17923 du 02/11/2026 (relue le 09/12)",
+  "sources": [
+   "https://www.parcoursup.gouv.fr/sites/default/files/database/documents/2026-11/calendrier-terminale-2026-2027-1189.pdf",
+   "https://www.service-public.gouv.fr/particuliers/actualites/A17923"
+  ],
+  "fichier": "reels/2026-12-09-actu.mp4",
+  "couverture": "reels/2026-12-09-actu-cover.jpg",
+  "cover_banque": "calendar-desk",
+  "duree_s": 33.0,
+  "voix_off": false,
+  "remarque": "Fish Audio HTTP 402 (crédit API épuisé, 7e jour) : rendu sans voix off, 33 s (< 61 s). Aucune idée IDEES.md éligible (I07/I02 produites, I01 à partir du 14/12). Annonces du 07/12 pour les lycéens écartées (mobilisation lycéenne, non publiées au BO = politique actuelle). Calendrier complet (1 jour sur 2). Flèche « → » non rendue par la police : remplacée par « au ».",
+  "heure_publication": "11",
+  "publie_a": "2026-12-09T11:50:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote qui passe le bac",
+  "compte_a_rebours": "J-187 avant le bac",
+  "conformite": "OK (À SIGNALER : sans voix off, 33 s < 61 s)",
+  "posty_post_id": "p0mxfuy0t12rcm06pyw",
+  "posty_media_id": "med0mxfuxilea9wojx068",
+  "question_n": 4,
+  "sujet": "Terminale 2027, calendrier bac + Parcoursup (formations 17 déc., vœux 18 janv.-11 mars, philo 14 juin, spécialités 16-18 juin, Grand oral 21 juin-2 juil., résultats 6 juil.) : spécialités = 16 au 18 juin"
+ },
+ {
+  "date": "2026-12-09T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "Tle",
+  "matiere": "orientation / bac",
+  "hook": "Si t'es en Terminale :\nton année 2027\nen 6 dates",
+  "stamp": "DATES",
+  "source": "parcoursup.gouv.fr, « Calendrier de Terminale 2026-2027 » (MEN, septembre 2026, PDF relu le 09/12) ; recoupé avec service-public.gouv.fr A17923 du 02/11/2026 (relue le 09/12)",
+  "sources": [
+   "https://www.parcoursup.gouv.fr/sites/default/files/database/documents/2026-11/calendrier-terminale-2026-2027-1189.pdf",
+   "https://www.service-public.gouv.fr/particuliers/actualites/A17923"
+  ],
+  "fichier": "reels/2026-12-09-actu.mp4",
+  "couverture": "reels/2026-12-09-actu-cover.jpg",
+  "cover_banque": "calendar-desk",
+  "duree_s": 33.0,
+  "voix_off": false,
+  "remarque": "Fish Audio HTTP 402 (crédit API épuisé, 7e jour) : rendu sans voix off, 33 s (< 61 s). Aucune idée IDEES.md éligible (I07/I02 produites, I01 à partir du 14/12). Annonces du 07/12 pour les lycéens écartées (mobilisation lycéenne, non publiées au BO = politique actuelle). Calendrier complet (1 jour sur 2). Flèche « → » non rendue par la police : remplacée par « au ».",
+  "heure_publication": "11",
+  "publie_a": "2026-12-09T11:50:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote qui passe le bac",
+  "compte_a_rebours": "J-187 avant le bac",
+  "conformite": "OK (À SIGNALER : sans voix off, 33 s < 61 s)",
+  "posty_post_id": "p0mxfuy0t12rcm06pyw",
+  "posty_media_id": "med0mxfuxilea9wojx068",
+  "question_n": 5,
+  "sujet": "Terminale 2027, calendrier bac + Parcoursup (formations 17 déc., vœux 18 janv.-11 mars, philo 14 juin, spécialités 16-18 juin, Grand oral 21 juin-2 juil., résultats 6 juil.) : Grand oral = 21 juin au 2 juil."
+ },
+ {
+  "date": "2026-12-09T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "Tle",
+  "matiere": "orientation / bac",
+  "hook": "Si t'es en Terminale :\nton année 2027\nen 6 dates",
+  "stamp": "DATES",
+  "source": "parcoursup.gouv.fr, « Calendrier de Terminale 2026-2027 » (MEN, septembre 2026, PDF relu le 09/12) ; recoupé avec service-public.gouv.fr A17923 du 02/11/2026 (relue le 09/12)",
+  "sources": [
+   "https://www.parcoursup.gouv.fr/sites/default/files/database/documents/2026-11/calendrier-terminale-2026-2027-1189.pdf",
+   "https://www.service-public.gouv.fr/particuliers/actualites/A17923"
+  ],
+  "fichier": "reels/2026-12-09-actu.mp4",
+  "couverture": "reels/2026-12-09-actu-cover.jpg",
+  "cover_banque": "calendar-desk",
+  "duree_s": 33.0,
+  "voix_off": false,
+  "remarque": "Fish Audio HTTP 402 (crédit API épuisé, 7e jour) : rendu sans voix off, 33 s (< 61 s). Aucune idée IDEES.md éligible (I07/I02 produites, I01 à partir du 14/12). Annonces du 07/12 pour les lycéens écartées (mobilisation lycéenne, non publiées au BO = politique actuelle). Calendrier complet (1 jour sur 2). Flèche « → » non rendue par la police : remplacée par « au ».",
+  "heure_publication": "11",
+  "publie_a": "2026-12-09T11:50:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote qui passe le bac",
+  "compte_a_rebours": "J-187 avant le bac",
+  "conformite": "OK (À SIGNALER : sans voix off, 33 s < 61 s)",
+  "posty_post_id": "p0mxfuy0t12rcm06pyw",
+  "posty_media_id": "med0mxfuxilea9wojx068",
+  "question_n": 6,
+  "sujet": "Terminale 2027, calendrier bac + Parcoursup (formations 17 déc., vœux 18 janv.-11 mars, philo 14 juin, spécialités 16-18 juin, Grand oral 21 juin-2 juil., résultats 6 juil.) : résultats = 6 juillet"
  }
 ]
