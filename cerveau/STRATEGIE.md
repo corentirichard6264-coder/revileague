@@ -126,6 +126,12 @@
 - Aucun nouveau commentaire à traiter (16 fils du 03-08/12 relus : Méliès, TrouveTaMission, quiz 8, défi n°4, Apollo 17, Olympiades de chimie, J-190, etc.). Les oui/non et CTA mot-clé n'ont aucune réponse.
 - Les dates officielles d'épreuves qui touchent une classe restent le seul format qui décolle ; les posts culture (« ce jour-là ») font ~200 impressions.
 
+## Analyse du 09/12/2026 à 20h (30 derniers jours, Instagram)
+- Compte : 37 abonnés (36 hier, 31 il y a 5 jours), 0 clic. Impressions Instagram par jour : 603, 420, 262, 524, 3 123 (06/12), 3 041 (07/12), 423 (08/12) puis 651 aujourd'hui (journée en cours) : retour au plateau 250-650 après le pic J-190.
+- « J-190 bac de français » reste n°2 du compte : 5 399 impressions, 114 likes, 46 partages, 84 enregistrements, 3 commentaires. « Bac 2027 dates » : 3 974 impressions. Tout le reste fait 200-650.
+- Aucun nouveau commentaire à traiter (6 fils du 08-09/12 relus : Engelbart, J-187 Tle, quiz 8 Réveillé, défi n°4 x2, Méliès). Les CTA mot-clé et oui/non n'ont aucune réponse.
+- Le J-187 « 6 dates de Terminale » (10h50) est le candidat pour décoller comme le J-190 : à re-vérifier demain.
+
 ## Commentaires fréquents
 - 3 commentaires d'élèves au total, tous sous « Bac 2027 » : une élève en Première (« Moi prémiére »), un élève qui passe les anticipées, un emoji ❤️.
   Les gens répondent à la question « Tu passes quoi en 2027 ? » : les questions ouvertes sur la classe fonctionnent mieux que les CTA de score.
