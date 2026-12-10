@@ -21103,7 +21103,13 @@
   "posty_post_id": "p0mxhj0uln3xzqzyyad",
   "posty_media_id": "med0mxhj0ck455ebu39he",
   "question_n": 1,
-  "sujet": "10 déc. 1948, adoption de la Déclaration universelle des droits de l'homme (Palais de Chaillot, Paris) : où = Paris, Chaillot"
+  "sujet": "10 déc. 1948, adoption de la Déclaration universelle des droits de l'homme (Palais de Chaillot, Paris) : où = Paris, Chaillot",
+  "controle": {
+   "verifie_a": "2026-12-10T17:18+01:00",
+   "statut": "scheduled (17h26), livraison pending à la vérification",
+   "instagram": "pending",
+   "tiktok": "pending"
+  }
  },
  {
   "date": "2026-12-10T13:15+01:00",
@@ -21150,7 +21156,13 @@
   "posty_post_id": "p0mxhj0uln3xzqzyyad",
   "posty_media_id": "med0mxhj0ck455ebu39he",
   "question_n": 2,
-  "sujet": "10 déc. 1948, adoption de la Déclaration universelle des droits de l'homme (Palais de Chaillot, Paris) : le contexte = après la guerre"
+  "sujet": "10 déc. 1948, adoption de la Déclaration universelle des droits de l'homme (Palais de Chaillot, Paris) : le contexte = après la guerre",
+  "controle": {
+   "verifie_a": "2026-12-10T17:18+01:00",
+   "statut": "scheduled (17h26), livraison pending à la vérification",
+   "instagram": "pending",
+   "tiktok": "pending"
+  }
  },
  {
   "date": "2026-12-10T13:15+01:00",
@@ -21197,7 +21209,13 @@
   "posty_post_id": "p0mxhj0uln3xzqzyyad",
   "posty_media_id": "med0mxhj0ck455ebu39he",
   "question_n": 3,
-  "sujet": "10 déc. 1948, adoption de la Déclaration universelle des droits de l'homme (Palais de Chaillot, Paris) : qui = Eleanor Roosevelt"
+  "sujet": "10 déc. 1948, adoption de la Déclaration universelle des droits de l'homme (Palais de Chaillot, Paris) : qui = Eleanor Roosevelt",
+  "controle": {
+   "verifie_a": "2026-12-10T17:18+01:00",
+   "statut": "scheduled (17h26), livraison pending à la vérification",
+   "instagram": "pending",
+   "tiktok": "pending"
+  }
  },
  {
   "date": "2026-12-10T13:15+01:00",
@@ -21244,7 +21262,13 @@
   "posty_post_id": "p0mxhj0uln3xzqzyyad",
   "posty_media_id": "med0mxhj0ck455ebu39he",
   "question_n": 4,
-  "sujet": "10 déc. 1948, adoption de la Déclaration universelle des droits de l'homme (Palais de Chaillot, Paris) : le vote = 48 pour, 0 contre"
+  "sujet": "10 déc. 1948, adoption de la Déclaration universelle des droits de l'homme (Palais de Chaillot, Paris) : le vote = 48 pour, 0 contre",
+  "controle": {
+   "verifie_a": "2026-12-10T17:18+01:00",
+   "statut": "scheduled (17h26), livraison pending à la vérification",
+   "instagram": "pending",
+   "tiktok": "pending"
+  }
  },
  {
   "date": "2026-12-10T13:15+01:00",
@@ -21291,7 +21315,13 @@
   "posty_post_id": "p0mxhj0uln3xzqzyyad",
   "posty_media_id": "med0mxhj0ck455ebu39he",
   "question_n": 5,
-  "sujet": "10 déc. 1948, adoption de la Déclaration universelle des droits de l'homme (Palais de Chaillot, Paris) : le texte = 30 articles"
+  "sujet": "10 déc. 1948, adoption de la Déclaration universelle des droits de l'homme (Palais de Chaillot, Paris) : le texte = 30 articles",
+  "controle": {
+   "verifie_a": "2026-12-10T17:18+01:00",
+   "statut": "scheduled (17h26), livraison pending à la vérification",
+   "instagram": "pending",
+   "tiktok": "pending"
+  }
  },
  {
   "date": "2026-12-10T13:15+01:00",
@@ -21338,6 +21368,136 @@
   "posty_post_id": "p0mxhj0uln3xzqzyyad",
   "posty_media_id": "med0mxhj0ck455ebu39he",
   "question_n": 6,
-  "sujet": "10 déc. 1948, adoption de la Déclaration universelle des droits de l'homme (Palais de Chaillot, Paris) : aujourd'hui = 500+ langues"
+  "sujet": "10 déc. 1948, adoption de la Déclaration universelle des droits de l'homme (Palais de Chaillot, Paris) : aujourd'hui = 500+ langues",
+  "controle": {
+   "verifie_a": "2026-12-10T17:18+01:00",
+   "statut": "scheduled (17h26), livraison pending à la vérification",
+   "instagram": "pending",
+   "tiktok": "pending"
+  }
+ },
+ {
+  "date": "2026-12-10T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "serie",
+  "format": "Défi de la Ligue",
+  "hook": "Un 4/4 ici ?\nJe n'y crois pas",
+  "fichier": "reels/2026-12-10-defi.mp4",
+  "couverture": "reels/2026-12-10-defi-cover.jpg",
+  "heure_publication": "20",
+  "publie_a": "2026-12-10T20:42:00+01:00",
+  "statut": "scheduled",
+  "cover_banque": "lightbulb",
+  "duree_s": 87.1,
+  "voix_off": true,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "conformite": "OK",
+  "posty_post_id": "p0mxhrs5z1s84vsq980",
+  "posty_media_id": "med0mxhrrp740rvbful6r",
+  "remarque": "Fish Audio refonctionne (voix off oui). Openverse en 429 : images Q3/Q4 prises dans la banque maison (airplane, puzzle).",
+  "question_n": 1,
+  "niveau": "3e",
+  "matiere": "SVT",
+  "sujet": "groupe sanguin AB : porte les antigènes A et B (O : aucun)",
+  "question": "Quel groupe sanguin\na les antigènes A et B ?",
+  "source": "programme SVT cycle 4 / 2de (groupes sanguins ABO)",
+  "banque": "blood-cells"
+ },
+ {
+  "date": "2026-12-10T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "serie",
+  "format": "Défi de la Ligue",
+  "hook": "Un 4/4 ici ?\nJe n'y crois pas",
+  "fichier": "reels/2026-12-10-defi.mp4",
+  "couverture": "reels/2026-12-10-defi-cover.jpg",
+  "heure_publication": "20",
+  "publie_a": "2026-12-10T20:42:00+01:00",
+  "statut": "scheduled",
+  "cover_banque": "lightbulb",
+  "duree_s": 87.1,
+  "voix_off": true,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "conformite": "OK",
+  "posty_post_id": "p0mxhrs5z1s84vsq980",
+  "posty_media_id": "med0mxhrrp740rvbful6r",
+  "remarque": "Fish Audio refonctionne (voix off oui). Openverse en 429 : images Q3/Q4 prises dans la banque maison (airplane, puzzle).",
+  "question_n": 2,
+  "niveau": "2de",
+  "matiere": "anglais",
+  "sujet": "present perfect avec since : I have lived here since 2020",
+  "question": "« I ___ here\nsince 2020. »",
+  "source": "grammaire anglaise : since + present perfect pour une action qui dure encore",
+  "banque": "london-bus"
+ },
+ {
+  "date": "2026-12-10T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "serie",
+  "format": "Défi de la Ligue",
+  "hook": "Un 4/4 ici ?\nJe n'y crois pas",
+  "fichier": "reels/2026-12-10-defi.mp4",
+  "couverture": "reels/2026-12-10-defi-cover.jpg",
+  "heure_publication": "20",
+  "publie_a": "2026-12-10T20:42:00+01:00",
+  "statut": "scheduled",
+  "cover_banque": "lightbulb",
+  "duree_s": 87.1,
+  "voix_off": true,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "conformite": "OK",
+  "posty_post_id": "p0mxhrs5z1s84vsq980",
+  "posty_media_id": "med0mxhrrp740rvbful6r",
+  "remarque": "Fish Audio refonctionne (voix off oui). Openverse en 429 : images Q3/Q4 prises dans la banque maison (airplane, puzzle).",
+  "question_n": 3,
+  "niveau": "1re",
+  "matiere": "physique-chimie",
+  "sujet": "énergie potentielle de pesanteur Ep = m g h (½ m v² = énergie cinétique)",
+  "question": "Énergie potentielle\nde pesanteur ?",
+  "source": "programme de 1re spécialité physique-chimie (énergie mécanique, Ep = mgh)",
+  "banque": "airplane"
+ },
+ {
+  "date": "2026-12-10T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "serie",
+  "format": "Défi de la Ligue",
+  "hook": "Un 4/4 ici ?\nJe n'y crois pas",
+  "fichier": "reels/2026-12-10-defi.mp4",
+  "couverture": "reels/2026-12-10-defi-cover.jpg",
+  "heure_publication": "20",
+  "publie_a": "2026-12-10T20:42:00+01:00",
+  "statut": "scheduled",
+  "cover_banque": "lightbulb",
+  "duree_s": 87.1,
+  "voix_off": true,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "conformite": "OK",
+  "posty_post_id": "p0mxhrs5z1s84vsq980",
+  "posty_media_id": "med0mxhrrp740rvbful6r",
+  "remarque": "Fish Audio refonctionne (voix off oui). Openverse en 429 : images Q3/Q4 prises dans la banque maison (airplane, puzzle).",
+  "question_n": 4,
+  "niveau": "Terminale",
+  "matiere": "maths",
+  "sujet": "anagrammes de MATHS : 5 lettres distinctes, 5! = 120 permutations",
+  "question": "Combien d'anagrammes\npour le mot MATHS ?",
+  "source": "programme de Terminale spécialité maths (dénombrement, permutations n!)",
+  "banque": "puzzle"
  }
 ]
