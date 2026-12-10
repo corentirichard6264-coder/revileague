@@ -20548,7 +20548,14 @@
   "banque": "bee-flower",
   "image_query": "honey bee",
   "posty_post_id": "p0mxh41jsfsj6xa988p",
-  "posty_media_id": "med0mxh410yzsb6q8ljw9"
+  "posty_media_id": "med0mxh410yzsb6q8ljw9",
+  "controle": {
+   "verifie_a": "2026-12-10T09:20+01:00",
+   "statut": "scheduled (programmé 09:43, pas encore publié au contrôle)",
+   "instagram": "pending",
+   "tiktok": "pending",
+   "youtube": "pending"
+  }
  },
  {
   "date": "2026-12-10T06:00+01:00",
@@ -20580,7 +20587,14 @@
   "image_query": "kitchen interior",
   "image": "https://cdn.stocksnap.io/img-thumbs/960w/3ZX53UFU8B.jpg",
   "posty_post_id": "p0mxh41jsfsj6xa988p",
-  "posty_media_id": "med0mxh410yzsb6q8ljw9"
+  "posty_media_id": "med0mxh410yzsb6q8ljw9",
+  "controle": {
+   "verifie_a": "2026-12-10T09:20+01:00",
+   "statut": "scheduled (programmé 09:43, pas encore publié au contrôle)",
+   "instagram": "pending",
+   "tiktok": "pending",
+   "youtube": "pending"
+  }
  },
  {
   "date": "2026-12-10T06:00+01:00",
@@ -20612,7 +20626,14 @@
   "banque": "coins",
   "image_query": "gold coins",
   "posty_post_id": "p0mxh41jsfsj6xa988p",
-  "posty_media_id": "med0mxh410yzsb6q8ljw9"
+  "posty_media_id": "med0mxh410yzsb6q8ljw9",
+  "controle": {
+   "verifie_a": "2026-12-10T09:20+01:00",
+   "statut": "scheduled (programmé 09:43, pas encore publié au contrôle)",
+   "instagram": "pending",
+   "tiktok": "pending",
+   "youtube": "pending"
+  }
  },
  {
   "date": "2026-12-10T06:00+01:00",
@@ -20644,7 +20665,14 @@
   "banque": "balance-scale",
   "image_query": "balance scale",
   "posty_post_id": "p0mxh41jsfsj6xa988p",
-  "posty_media_id": "med0mxh410yzsb6q8ljw9"
+  "posty_media_id": "med0mxh410yzsb6q8ljw9",
+  "controle": {
+   "verifie_a": "2026-12-10T09:20+01:00",
+   "statut": "scheduled (programmé 09:43, pas encore publié au contrôle)",
+   "instagram": "pending",
+   "tiktok": "pending",
+   "youtube": "pending"
+  }
  },
  {
   "date": "2026-12-10T06:00+01:00",
@@ -20676,7 +20704,14 @@
   "banque": "quill-ink",
   "image_query": "quill ink",
   "posty_post_id": "p0mxh41jsfsj6xa988p",
-  "posty_media_id": "med0mxh410yzsb6q8ljw9"
+  "posty_media_id": "med0mxh410yzsb6q8ljw9",
+  "controle": {
+   "verifie_a": "2026-12-10T09:20+01:00",
+   "statut": "scheduled (programmé 09:43, pas encore publié au contrôle)",
+   "instagram": "pending",
+   "tiktok": "pending",
+   "youtube": "pending"
+  }
  },
  {
   "date": "2026-12-10T06:00+01:00",
@@ -20708,7 +20743,14 @@
   "banque": "calculator",
   "image_query": "calculator",
   "posty_post_id": "p0mxh41jsfsj6xa988p",
-  "posty_media_id": "med0mxh410yzsb6q8ljw9"
+  "posty_media_id": "med0mxh410yzsb6q8ljw9",
+  "controle": {
+   "verifie_a": "2026-12-10T09:20+01:00",
+   "statut": "scheduled (programmé 09:43, pas encore publié au contrôle)",
+   "instagram": "pending",
+   "tiktok": "pending",
+   "youtube": "pending"
+  }
  },
  {
   "date": "2026-12-10T06:00+01:00",
@@ -20740,7 +20782,14 @@
   "banque": "telescope",
   "image_query": "jupiter planet",
   "posty_post_id": "p0mxh41jsfsj6xa988p",
-  "posty_media_id": "med0mxh410yzsb6q8ljw9"
+  "posty_media_id": "med0mxh410yzsb6q8ljw9",
+  "controle": {
+   "verifie_a": "2026-12-10T09:20+01:00",
+   "statut": "scheduled (programmé 09:43, pas encore publié au contrôle)",
+   "instagram": "pending",
+   "tiktok": "pending",
+   "youtube": "pending"
+  }
  },
  {
   "date": "2026-12-10T06:00+01:00",
@@ -20772,6 +20821,235 @@
   "banque": "old-map",
   "image_query": "old map",
   "posty_post_id": "p0mxh41jsfsj6xa988p",
-  "posty_media_id": "med0mxh410yzsb6q8ljw9"
+  "posty_media_id": "med0mxh410yzsb6q8ljw9",
+  "controle": {
+   "verifie_a": "2026-12-10T09:20+01:00",
+   "statut": "scheduled (programmé 09:43, pas encore publié au contrôle)",
+   "instagram": "pending",
+   "tiktok": "pending",
+   "youtube": "pending"
+  }
+ },
+ {
+  "date": "2026-12-10T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "1re",
+  "matiere": "maths / bac",
+  "hook": "Si t'es en 1re :\nen maths, l'orthographe\nva compter au bac",
+  "stamp": "NOUVEAU",
+  "source": "education.gouv.fr, BO spécial n° 4 du 17/09/2026 (note de service MENE2622640N du 11/09/2026, PDF relu le 10/12) ; date : BO spécial n° 2 du 25/08/2026, annexe III (PDF relu le 10/12)",
+  "sources": [
+   "https://www.education.gouv.fr/sites/default/files/document/bulletin-officiel-special-ndeg-4-du-17-septembre-2026-521035.pdf",
+   "https://www.education.gouv.fr/bo/2026/Special4/MENE2622640N",
+   "https://www.education.gouv.fr/sites/default/files/document/annexe-iii-session-2027-calendrier-des-epreuves-ecrites-du-baccalaureat-general-519826.pdf"
+  ],
+  "fichier": "reels/2026-12-10-actu.mp4",
+  "couverture": "reels/2026-12-10-actu-cover.jpg",
+  "cover_banque": "calculator",
+  "duree_s": 33.0,
+  "voix_off": false,
+  "remarque": "Fish Audio HTTP 402 sur s1 et s2.1-pro-free (crédit épuisé) : rendu sans voix off, 33 s (< 61 s). Aucune idée IDEES.md éligible (I01 fenêtre 14-17/12, I04 score 7). Aucune actu officielle des 7 derniers jours retenue : annonces du 07/12 pour les lycéens écartées (politique, non publiées au BO). service-public.gouv.fr en maintenance (sujet recensement abandonné). Info bac : nouvelle note de service de l'épreuve anticipée de maths (applicable aux 1re de 2026-2027).",
+  "heure_publication": "13",
+  "publie_a": "2026-12-10T13:21:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote de 1re",
+  "compte_a_rebours": "J-186 avant le bac",
+  "conformite": "OK (À SIGNALER : sans voix off, 33 s < 61 s)",
+  "posty_post_id": "p0mxhaebeqd4zt4dpvh",
+  "posty_media_id": "med0mxhadm1vvmuxjlh9r",
+  "question_n": 1,
+  "sujet": "Épreuve anticipée de maths de 1re 2027 (21 juin, 2 h, coef 2, sans calculatrice, automatismes /6 en réponses courtes, exercices /14, langue 2 pts/20) : quand ? = lundi 21 juin 2027"
+ },
+ {
+  "date": "2026-12-10T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "1re",
+  "matiere": "maths / bac",
+  "hook": "Si t'es en 1re :\nen maths, l'orthographe\nva compter au bac",
+  "stamp": "NOUVEAU",
+  "source": "education.gouv.fr, BO spécial n° 4 du 17/09/2026 (note de service MENE2622640N du 11/09/2026, PDF relu le 10/12) ; date : BO spécial n° 2 du 25/08/2026, annexe III (PDF relu le 10/12)",
+  "sources": [
+   "https://www.education.gouv.fr/sites/default/files/document/bulletin-officiel-special-ndeg-4-du-17-septembre-2026-521035.pdf",
+   "https://www.education.gouv.fr/bo/2026/Special4/MENE2622640N",
+   "https://www.education.gouv.fr/sites/default/files/document/annexe-iii-session-2027-calendrier-des-epreuves-ecrites-du-baccalaureat-general-519826.pdf"
+  ],
+  "fichier": "reels/2026-12-10-actu.mp4",
+  "couverture": "reels/2026-12-10-actu-cover.jpg",
+  "cover_banque": "calculator",
+  "duree_s": 33.0,
+  "voix_off": false,
+  "remarque": "Fish Audio HTTP 402 sur s1 et s2.1-pro-free (crédit épuisé) : rendu sans voix off, 33 s (< 61 s). Aucune idée IDEES.md éligible (I01 fenêtre 14-17/12, I04 score 7). Aucune actu officielle des 7 derniers jours retenue : annonces du 07/12 pour les lycéens écartées (politique, non publiées au BO). service-public.gouv.fr en maintenance (sujet recensement abandonné). Info bac : nouvelle note de service de l'épreuve anticipée de maths (applicable aux 1re de 2026-2027).",
+  "heure_publication": "13",
+  "publie_a": "2026-12-10T13:21:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote de 1re",
+  "compte_a_rebours": "J-186 avant le bac",
+  "conformite": "OK (À SIGNALER : sans voix off, 33 s < 61 s)",
+  "posty_post_id": "p0mxhaebeqd4zt4dpvh",
+  "posty_media_id": "med0mxhadm1vvmuxjlh9r",
+  "question_n": 2,
+  "sujet": "Épreuve anticipée de maths de 1re 2027 (21 juin, 2 h, coef 2, sans calculatrice, automatismes /6 en réponses courtes, exercices /14, langue 2 pts/20) : durée = 2 h • coef 2"
+ },
+ {
+  "date": "2026-12-10T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "1re",
+  "matiere": "maths / bac",
+  "hook": "Si t'es en 1re :\nen maths, l'orthographe\nva compter au bac",
+  "stamp": "NOUVEAU",
+  "source": "education.gouv.fr, BO spécial n° 4 du 17/09/2026 (note de service MENE2622640N du 11/09/2026, PDF relu le 10/12) ; date : BO spécial n° 2 du 25/08/2026, annexe III (PDF relu le 10/12)",
+  "sources": [
+   "https://www.education.gouv.fr/sites/default/files/document/bulletin-officiel-special-ndeg-4-du-17-septembre-2026-521035.pdf",
+   "https://www.education.gouv.fr/bo/2026/Special4/MENE2622640N",
+   "https://www.education.gouv.fr/sites/default/files/document/annexe-iii-session-2027-calendrier-des-epreuves-ecrites-du-baccalaureat-general-519826.pdf"
+  ],
+  "fichier": "reels/2026-12-10-actu.mp4",
+  "couverture": "reels/2026-12-10-actu-cover.jpg",
+  "cover_banque": "calculator",
+  "duree_s": 33.0,
+  "voix_off": false,
+  "remarque": "Fish Audio HTTP 402 sur s1 et s2.1-pro-free (crédit épuisé) : rendu sans voix off, 33 s (< 61 s). Aucune idée IDEES.md éligible (I01 fenêtre 14-17/12, I04 score 7). Aucune actu officielle des 7 derniers jours retenue : annonces du 07/12 pour les lycéens écartées (politique, non publiées au BO). service-public.gouv.fr en maintenance (sujet recensement abandonné). Info bac : nouvelle note de service de l'épreuve anticipée de maths (applicable aux 1re de 2026-2027).",
+  "heure_publication": "13",
+  "publie_a": "2026-12-10T13:21:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote de 1re",
+  "compte_a_rebours": "J-186 avant le bac",
+  "conformite": "OK (À SIGNALER : sans voix off, 33 s < 61 s)",
+  "posty_post_id": "p0mxhaebeqd4zt4dpvh",
+  "posty_media_id": "med0mxhadm1vvmuxjlh9r",
+  "question_n": 3,
+  "sujet": "Épreuve anticipée de maths de 1re 2027 (21 juin, 2 h, coef 2, sans calculatrice, automatismes /6 en réponses courtes, exercices /14, langue 2 pts/20) : partie 1 = automatismes /6"
+ },
+ {
+  "date": "2026-12-10T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "1re",
+  "matiere": "maths / bac",
+  "hook": "Si t'es en 1re :\nen maths, l'orthographe\nva compter au bac",
+  "stamp": "NOUVEAU",
+  "source": "education.gouv.fr, BO spécial n° 4 du 17/09/2026 (note de service MENE2622640N du 11/09/2026, PDF relu le 10/12) ; date : BO spécial n° 2 du 25/08/2026, annexe III (PDF relu le 10/12)",
+  "sources": [
+   "https://www.education.gouv.fr/sites/default/files/document/bulletin-officiel-special-ndeg-4-du-17-septembre-2026-521035.pdf",
+   "https://www.education.gouv.fr/bo/2026/Special4/MENE2622640N",
+   "https://www.education.gouv.fr/sites/default/files/document/annexe-iii-session-2027-calendrier-des-epreuves-ecrites-du-baccalaureat-general-519826.pdf"
+  ],
+  "fichier": "reels/2026-12-10-actu.mp4",
+  "couverture": "reels/2026-12-10-actu-cover.jpg",
+  "cover_banque": "calculator",
+  "duree_s": 33.0,
+  "voix_off": false,
+  "remarque": "Fish Audio HTTP 402 sur s1 et s2.1-pro-free (crédit épuisé) : rendu sans voix off, 33 s (< 61 s). Aucune idée IDEES.md éligible (I01 fenêtre 14-17/12, I04 score 7). Aucune actu officielle des 7 derniers jours retenue : annonces du 07/12 pour les lycéens écartées (politique, non publiées au BO). service-public.gouv.fr en maintenance (sujet recensement abandonné). Info bac : nouvelle note de service de l'épreuve anticipée de maths (applicable aux 1re de 2026-2027).",
+  "heure_publication": "13",
+  "publie_a": "2026-12-10T13:21:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote de 1re",
+  "compte_a_rebours": "J-186 avant le bac",
+  "conformite": "OK (À SIGNALER : sans voix off, 33 s < 61 s)",
+  "posty_post_id": "p0mxhaebeqd4zt4dpvh",
+  "posty_media_id": "med0mxhadm1vvmuxjlh9r",
+  "question_n": 4,
+  "sujet": "Épreuve anticipée de maths de 1re 2027 (21 juin, 2 h, coef 2, sans calculatrice, automatismes /6 en réponses courtes, exercices /14, langue 2 pts/20) : partie 2 = 2-3 exercices /14"
+ },
+ {
+  "date": "2026-12-10T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "1re",
+  "matiere": "maths / bac",
+  "hook": "Si t'es en 1re :\nen maths, l'orthographe\nva compter au bac",
+  "stamp": "NOUVEAU",
+  "source": "education.gouv.fr, BO spécial n° 4 du 17/09/2026 (note de service MENE2622640N du 11/09/2026, PDF relu le 10/12) ; date : BO spécial n° 2 du 25/08/2026, annexe III (PDF relu le 10/12)",
+  "sources": [
+   "https://www.education.gouv.fr/sites/default/files/document/bulletin-officiel-special-ndeg-4-du-17-septembre-2026-521035.pdf",
+   "https://www.education.gouv.fr/bo/2026/Special4/MENE2622640N",
+   "https://www.education.gouv.fr/sites/default/files/document/annexe-iii-session-2027-calendrier-des-epreuves-ecrites-du-baccalaureat-general-519826.pdf"
+  ],
+  "fichier": "reels/2026-12-10-actu.mp4",
+  "couverture": "reels/2026-12-10-actu-cover.jpg",
+  "cover_banque": "calculator",
+  "duree_s": 33.0,
+  "voix_off": false,
+  "remarque": "Fish Audio HTTP 402 sur s1 et s2.1-pro-free (crédit épuisé) : rendu sans voix off, 33 s (< 61 s). Aucune idée IDEES.md éligible (I01 fenêtre 14-17/12, I04 score 7). Aucune actu officielle des 7 derniers jours retenue : annonces du 07/12 pour les lycéens écartées (politique, non publiées au BO). service-public.gouv.fr en maintenance (sujet recensement abandonné). Info bac : nouvelle note de service de l'épreuve anticipée de maths (applicable aux 1re de 2026-2027).",
+  "heure_publication": "13",
+  "publie_a": "2026-12-10T13:21:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote de 1re",
+  "compte_a_rebours": "J-186 avant le bac",
+  "conformite": "OK (À SIGNALER : sans voix off, 33 s < 61 s)",
+  "posty_post_id": "p0mxhaebeqd4zt4dpvh",
+  "posty_media_id": "med0mxhadm1vvmuxjlh9r",
+  "question_n": 5,
+  "sujet": "Épreuve anticipée de maths de 1re 2027 (21 juin, 2 h, coef 2, sans calculatrice, automatismes /6 en réponses courtes, exercices /14, langue 2 pts/20) : calculatrice = interdite"
+ },
+ {
+  "date": "2026-12-10T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "1re",
+  "matiere": "maths / bac",
+  "hook": "Si t'es en 1re :\nen maths, l'orthographe\nva compter au bac",
+  "stamp": "NOUVEAU",
+  "source": "education.gouv.fr, BO spécial n° 4 du 17/09/2026 (note de service MENE2622640N du 11/09/2026, PDF relu le 10/12) ; date : BO spécial n° 2 du 25/08/2026, annexe III (PDF relu le 10/12)",
+  "sources": [
+   "https://www.education.gouv.fr/sites/default/files/document/bulletin-officiel-special-ndeg-4-du-17-septembre-2026-521035.pdf",
+   "https://www.education.gouv.fr/bo/2026/Special4/MENE2622640N",
+   "https://www.education.gouv.fr/sites/default/files/document/annexe-iii-session-2027-calendrier-des-epreuves-ecrites-du-baccalaureat-general-519826.pdf"
+  ],
+  "fichier": "reels/2026-12-10-actu.mp4",
+  "couverture": "reels/2026-12-10-actu-cover.jpg",
+  "cover_banque": "calculator",
+  "duree_s": 33.0,
+  "voix_off": false,
+  "remarque": "Fish Audio HTTP 402 sur s1 et s2.1-pro-free (crédit épuisé) : rendu sans voix off, 33 s (< 61 s). Aucune idée IDEES.md éligible (I01 fenêtre 14-17/12, I04 score 7). Aucune actu officielle des 7 derniers jours retenue : annonces du 07/12 pour les lycéens écartées (politique, non publiées au BO). service-public.gouv.fr en maintenance (sujet recensement abandonné). Info bac : nouvelle note de service de l'épreuve anticipée de maths (applicable aux 1re de 2026-2027).",
+  "heure_publication": "13",
+  "publie_a": "2026-12-10T13:21:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote de 1re",
+  "compte_a_rebours": "J-186 avant le bac",
+  "conformite": "OK (À SIGNALER : sans voix off, 33 s < 61 s)",
+  "posty_post_id": "p0mxhaebeqd4zt4dpvh",
+  "posty_media_id": "med0mxhadm1vvmuxjlh9r",
+  "question_n": 6,
+  "sujet": "Épreuve anticipée de maths de 1re 2027 (21 juin, 2 h, coef 2, sans calculatrice, automatismes /6 en réponses courtes, exercices /14, langue 2 pts/20) : orthographe = 2 points sur 20"
  }
 ]
