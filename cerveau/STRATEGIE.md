@@ -143,3 +143,14 @@ _(propositions de Léo : nouvelles entrées de FAQ, sujets demandés, changement
 - Format : refaire des infos « dates officielles » (brevet 2027, calendrier du bac pro/techno, résultats, oral du brevet) : ce sont les seuls posts partagés et enregistrés.
 - CTA : remplacer « Écris CHAMPION si 4/4 » par une question de classe (« Tu es en quelle classe ? ») qui a généré les seuls commentaires.
 - FAQ : ajouter une entrée « Quand sont les épreuves du bac/brevet ? » avec renvoi à la vidéo dates (à valider par toi, source BO officielle).
+
+## Analyse du 10/12/2026 à 20h (7 derniers jours, Instagram)
+- Compte : 37 abonnés (+7 sur la semaine, 30 le 03/12), 9 670 impressions (4 069 la semaine d'avant), 8 281 comptes touchés, 338 engagements, 112 enregistrements, 0 clic, 47 posts (stories comprises).
+- Nouveau pic les 6-7/12 (3 100 impressions/jour) porté par « J-190 : bac de français le 15 juin, maths anticipées le 21 juin » (1res) : 5 469 impressions, 115 likes, 47 partages, 84 enregistrements, 3 commentaires. C'est le meilleur post à ce jour.
+- « J-187 Terminale : 6 dates de 2027 » (09/12) : 1 062 impressions, 13 partages, 20 enregistrements : bon, mais 5x moins que le J-190. Les quiz restent à 135-225 impressions, 0 commentaire.
+- Le format « J-xxx avant le bac + dates officielles + garde-la » ciblant une classe (1re) bat tout le reste ; il touche aussi des abonnés (+5 le 07/12).
+- 0 commentaire à traiter sur tous les fils du 05 au 10/12 (« Tu es en 1re ? Oui ou non ? » et « Tu vises quelle formation ? » n'ont rien déclenché).
+
+### Idées pour l'utilisateur
+- Refaire des « J-xxx » centrés sur la 1re (bac de français : oral, écrit, œuvres) : c'est le sujet le plus partagé.
+- Les CTA par commentaire n'engagent pas ; les partages et enregistrements, si : miser sur « garde-la / envoie-la à un pote ».
