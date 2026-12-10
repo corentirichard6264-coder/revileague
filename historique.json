@@ -20380,7 +20380,7 @@
   "couverture": "reels/2026-12-09-defi-cover.jpg",
   "heure_publication": "19",
   "publie_a": "2026-12-09T19:41:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "trophy",
   "duree_s": 52.2,
   "voix_off": false,
@@ -20399,7 +20399,13 @@
   "sujet": "formule de la vitesse moyenne v = d / t",
   "question": "Formule de la vitesse\nmoyenne ?",
   "source": "programme de physique-chimie cycle 4 (vitesse moyenne v = d/t)",
-  "banque": "car-speed"
+  "banque": "car-speed",
+  "controle": {
+   "verifie_a": "2026-12-10T06:22+01:00",
+   "instagram": "delivered https://www.instagram.com/reel/DgvOqAGh4vP/",
+   "tiktok": "delivered",
+   "youtube": "delivered https://www.youtube.com/watch?v=C85CrGBUwzc"
+  }
  },
  {
   "date": "2026-12-09T17:15+01:00",
@@ -20411,7 +20417,7 @@
   "couverture": "reels/2026-12-09-defi-cover.jpg",
   "heure_publication": "19",
   "publie_a": "2026-12-09T19:41:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "trophy",
   "duree_s": 52.2,
   "voix_off": false,
@@ -20430,7 +20436,13 @@
   "sujet": "Madame Bovary : Gustave Flaubert (1857), roman réaliste",
   "question": "Qui a écrit\n« Madame Bovary » ?",
   "source": "Flaubert, Madame Bovary, publié en volume en 1857 (BnF / Larousse)",
-  "banque": "quill-ink"
+  "banque": "quill-ink",
+  "controle": {
+   "verifie_a": "2026-12-10T06:22+01:00",
+   "instagram": "delivered https://www.instagram.com/reel/DgvOqAGh4vP/",
+   "tiktok": "delivered",
+   "youtube": "delivered https://www.youtube.com/watch?v=C85CrGBUwzc"
+  }
  },
  {
   "date": "2026-12-09T17:15+01:00",
@@ -20442,7 +20454,7 @@
   "couverture": "reels/2026-12-09-defi-cover.jpg",
   "heure_publication": "19",
   "publie_a": "2026-12-09T19:41:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "trophy",
   "duree_s": 52.2,
   "voix_off": false,
@@ -20461,7 +20473,13 @@
   "sujet": "édit de Nantes signé par Henri IV en 1598 (révoqué par Louis XIV en 1685, édit de Fontainebleau)",
   "question": "Henri IV signe l'édit\nde Nantes en…",
   "source": "édit de Nantes, avril 1598 ; révocation 1685 (Larousse, Archives nationales)",
-  "image": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvZmlsZXMvd2Vic2l0ZS8yMDIyLTA5L21ldDE5Nzc3OS1pbWFnZS5qcGc.jpg (médaille Henri IV, MET, CC0)"
+  "image": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvZmlsZXMvd2Vic2l0ZS8yMDIyLTA5L21ldDE5Nzc3OS1pbWFnZS5qcGc.jpg (médaille Henri IV, MET, CC0)",
+  "controle": {
+   "verifie_a": "2026-12-10T06:22+01:00",
+   "instagram": "delivered https://www.instagram.com/reel/DgvOqAGh4vP/",
+   "tiktok": "delivered",
+   "youtube": "delivered https://www.youtube.com/watch?v=C85CrGBUwzc"
+  }
  },
  {
   "date": "2026-12-09T17:15+01:00",
@@ -20473,7 +20491,7 @@
   "couverture": "reels/2026-12-09-defi-cover.jpg",
   "heure_publication": "19",
   "publie_a": "2026-12-09T19:41:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "trophy",
   "duree_s": 52.2,
   "voix_off": false,
@@ -20492,7 +20510,13 @@
   "sujet": "dérivée de exp(x²) = 2x exp(x²), (exp u)' = u' exp u",
   "question": "Dérivée de exp(x²) ?",
   "source": "programme de Terminale spécialité maths (dérivée de exp(u))",
-  "banque": "blank-chalkboard"
+  "banque": "blank-chalkboard",
+  "controle": {
+   "verifie_a": "2026-12-10T06:22+01:00",
+   "instagram": "delivered https://www.instagram.com/reel/DgvOqAGh4vP/",
+   "tiktok": "delivered",
+   "youtube": "delivered https://www.youtube.com/watch?v=C85CrGBUwzc"
+  }
  },
  {
   "date": "2026-12-10T06:00+01:00",
@@ -20522,7 +20546,9 @@
   "question": "Que fabriquent\nles abeilles ?",
   "source": "programme de sciences 6e ; Larousse (abeille, miel)",
   "banque": "bee-flower",
-  "image_query": "honey bee"
+  "image_query": "honey bee",
+  "posty_post_id": "p0mxh41jsfsj6xa988p",
+  "posty_media_id": "med0mxh410yzsb6q8ljw9"
  },
  {
   "date": "2026-12-10T06:00+01:00",
@@ -20552,7 +20578,9 @@
   "question": "« Cuisine »\nen anglais ?",
   "source": "dictionnaire Larousse français-anglais",
   "image_query": "kitchen interior",
-  "image": "https://cdn.stocksnap.io/img-thumbs/960w/3ZX53UFU8B.jpg"
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/3ZX53UFU8B.jpg",
+  "posty_post_id": "p0mxh41jsfsj6xa988p",
+  "posty_media_id": "med0mxh410yzsb6q8ljw9"
  },
  {
   "date": "2026-12-10T06:00+01:00",
@@ -20582,7 +20610,9 @@
   "question": "Le contraire\nde « généreux » ?",
   "source": "dictionnaire Larousse (généreux, antonyme avare)",
   "banque": "coins",
-  "image_query": "gold coins"
+  "image_query": "gold coins",
+  "posty_post_id": "p0mxh41jsfsj6xa988p",
+  "posty_media_id": "med0mxh410yzsb6q8ljw9"
  },
  {
   "date": "2026-12-10T06:00+01:00",
@@ -20612,7 +20642,9 @@
   "question": "L'unité de la masse ?",
   "source": "programme de physique-chimie cycle 4 ; BIPM (SI, kilogramme)",
   "banque": "balance-scale",
-  "image_query": "balance scale"
+  "image_query": "balance scale",
+  "posty_post_id": "p0mxh41jsfsj6xa988p",
+  "posty_media_id": "med0mxh410yzsb6q8ljw9"
  },
  {
   "date": "2026-12-10T06:00+01:00",
@@ -20642,7 +20674,9 @@
   "question": "Qui a écrit\n« La Marseillaise » ?",
   "source": "Élysée.fr (La Marseillaise) ; Larousse (Rouget de Lisle)",
   "banque": "quill-ink",
-  "image_query": "quill ink"
+  "image_query": "quill ink",
+  "posty_post_id": "p0mxh41jsfsj6xa988p",
+  "posty_media_id": "med0mxh410yzsb6q8ljw9"
  },
  {
   "date": "2026-12-10T06:00+01:00",
@@ -20672,7 +20706,9 @@
   "question": "7 puissance 0 = ?",
   "source": "programme de maths cycle 4 (puissances)",
   "banque": "calculator",
-  "image_query": "calculator"
+  "image_query": "calculator",
+  "posty_post_id": "p0mxh41jsfsj6xa988p",
+  "posty_media_id": "med0mxh410yzsb6q8ljw9"
  },
  {
   "date": "2026-12-10T06:00+01:00",
@@ -20702,7 +20738,9 @@
   "question": "Qui découvre les lunes\nde Jupiter en 1610 ?",
   "source": "Larousse (Galilée) ; NASA (Galilean moons)",
   "banque": "telescope",
-  "image_query": "jupiter planet"
+  "image_query": "jupiter planet",
+  "posty_post_id": "p0mxh41jsfsj6xa988p",
+  "posty_media_id": "med0mxh410yzsb6q8ljw9"
  },
  {
   "date": "2026-12-10T06:00+01:00",
@@ -20732,6 +20770,8 @@
   "question": "Février 1945 : Roosevelt,\nChurchill et Staline à…",
   "source": "programme d'histoire 3e ; Larousse (conférence de Yalta)",
   "banque": "old-map",
-  "image_query": "old map"
+  "image_query": "old map",
+  "posty_post_id": "p0mxh41jsfsj6xa988p",
+  "posty_media_id": "med0mxh410yzsb6q8ljw9"
  }
 ]
