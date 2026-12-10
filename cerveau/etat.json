@@ -9,16 +9,16 @@
     "18661231180052961"
   ],
   "story_en_attente": {
-    "date": "2026-12-09",
-    "badge": "5e • Histoire",
-    "question": "Quel roi de France\nétait surnommé\nle Roi-Soleil ?",
+    "date": "2026-12-10",
+    "badge": "4e • Maths",
+    "question": "Quelle est la racine\ncarrée de 81 ?",
     "options": [
-      "Louis XIV",
-      "Henri IV",
-      "Louis XVI"
+      "7",
+      "9",
+      "11"
     ],
-    "reponse": "Louis XIV",
-    "explication": "Louis XIV a régné 72 ans\n(1643-1715) et vivait\nà Versailles."
+    "reponse": "9",
+    "explication": "9 x 9 = 81,\ndonc la racine carrée\nde 81 est 9."
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -38,6 +38,7 @@
     "auteur de « L'Avare » (Molière)",
     "capitale de l'Allemagne (Berlin)",
     "8 x 6 (48)",
-    "surnom Roi-Soleil (Louis XIV)"
+    "surnom Roi-Soleil (Louis XIV)",
+    "racine carrée de 81 (9)"
   ]
 }
