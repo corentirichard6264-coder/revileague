@@ -9,16 +9,16 @@
     "18661231180052961"
   ],
   "story_en_attente": {
-    "date": "2026-12-10",
-    "badge": "4e • Maths",
-    "question": "Quelle est la racine\ncarrée de 81 ?",
+    "date": "2026-12-11",
+    "badge": "6e • SVT",
+    "question": "Quel organe nous\nsert à respirer ?",
     "options": [
-      "7",
-      "9",
-      "11"
+      "Foie",
+      "Poumons",
+      "Estomac"
     ],
-    "reponse": "9",
-    "explication": "9 x 9 = 81,\ndonc la racine carrée\nde 81 est 9."
+    "reponse": "Poumons",
+    "explication": "Les poumons font entrer\nl'oxygène de l'air\ndans notre sang."
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -39,6 +39,7 @@
     "capitale de l'Allemagne (Berlin)",
     "8 x 6 (48)",
     "surnom Roi-Soleil (Louis XIV)",
-    "racine carrée de 81 (9)"
+    "racine carrée de 81 (9)",
+    "organe de la respiration (poumons)"
   ]
 }
