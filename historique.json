@@ -21538,7 +21538,7 @@
   "couverture": "reels/2026-12-11-quiz-cover.jpg",
   "heure_publication": "8",
   "publie_a": "2026-12-11T08:44:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "alarm-clock",
   "duree_s": 79.0,
   "voix_off": false,
@@ -21558,7 +21558,22 @@
   "question": "Combien de faces a une\npyramide à base carrée ?",
   "source": "définition géométrique (programme 6e)",
   "banque": "pyramid-geometry",
-  "image_query": "pyramid geometry"
+  "image_query": "pyramid geometry",
+  "reseaux": {
+   "instagram": {
+    "statut": "delivered",
+    "permalink": "https://www.instagram.com/reel/DgzNCdxhxvU/"
+   },
+   "tiktok": {
+    "statut": "delivered"
+   },
+   "youtube": {
+    "statut": "delivered",
+    "permalink": "https://www.youtube.com/watch?v=d5Ljou5tl3o",
+    "public": true
+   }
+  },
+  "controle": "2026-12-11 09:25 (routine Info actu) : delivered sur Instagram, TikTok et YouTube (YouTube public)"
  },
  {
   "date": "2026-12-11T06:00+01:00",
@@ -21570,7 +21585,7 @@
   "couverture": "reels/2026-12-11-quiz-cover.jpg",
   "heure_publication": "8",
   "publie_a": "2026-12-11T08:44:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "alarm-clock",
   "duree_s": 79.0,
   "voix_off": false,
@@ -21589,7 +21604,22 @@
   "sujet": "mer qui borde Marseille (Méditerranée)",
   "question": "Quelle mer borde\nMarseille ?",
   "source": "IGN / Larousse",
-  "image": "https://cdn.stocksnap.io/img-thumbs/960w/EDDK69AJRI.jpg"
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/EDDK69AJRI.jpg",
+  "reseaux": {
+   "instagram": {
+    "statut": "delivered",
+    "permalink": "https://www.instagram.com/reel/DgzNCdxhxvU/"
+   },
+   "tiktok": {
+    "statut": "delivered"
+   },
+   "youtube": {
+    "statut": "delivered",
+    "permalink": "https://www.youtube.com/watch?v=d5Ljou5tl3o",
+    "public": true
+   }
+  },
+  "controle": "2026-12-11 09:25 (routine Info actu) : delivered sur Instagram, TikTok et YouTube (YouTube public)"
  },
  {
   "date": "2026-12-11T06:00+01:00",
@@ -21601,7 +21631,7 @@
   "couverture": "reels/2026-12-11-quiz-cover.jpg",
   "heure_publication": "8",
   "publie_a": "2026-12-11T08:44:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "alarm-clock",
   "duree_s": 79.0,
   "voix_off": false,
@@ -21620,7 +21650,22 @@
   "sujet": "pluriel irrégulier de mouse (mice)",
   "question": "Le pluriel de\n« mouse » ?",
   "source": "Cambridge Dictionary",
-  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg0Nzg0MDktaW1hZ2Uta3d2dmdjaHcuanBn.jpg"
+  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg0Nzg0MDktaW1hZ2Uta3d2dmdjaHcuanBn.jpg",
+  "reseaux": {
+   "instagram": {
+    "statut": "delivered",
+    "permalink": "https://www.instagram.com/reel/DgzNCdxhxvU/"
+   },
+   "tiktok": {
+    "statut": "delivered"
+   },
+   "youtube": {
+    "statut": "delivered",
+    "permalink": "https://www.youtube.com/watch?v=d5Ljou5tl3o",
+    "public": true
+   }
+  },
+  "controle": "2026-12-11 09:25 (routine Info actu) : delivered sur Instagram, TikTok et YouTube (YouTube public)"
  },
  {
   "date": "2026-12-11T06:00+01:00",
@@ -21632,7 +21677,7 @@
   "couverture": "reels/2026-12-11-quiz-cover.jpg",
   "heure_publication": "8",
   "publie_a": "2026-12-11T08:44:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "alarm-clock",
   "duree_s": 79.0,
   "voix_off": false,
@@ -21651,7 +21696,22 @@
   "sujet": "plus grand organe du corps humain (la peau, environ 2 m²)",
   "question": "Le plus grand organe\ndu corps humain ?",
   "source": "Larousse médical / Inserm",
-  "image": "https://cdn.stocksnap.io/img-thumbs/960w/XDRW3QDNN7.jpg"
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/XDRW3QDNN7.jpg",
+  "reseaux": {
+   "instagram": {
+    "statut": "delivered",
+    "permalink": "https://www.instagram.com/reel/DgzNCdxhxvU/"
+   },
+   "tiktok": {
+    "statut": "delivered"
+   },
+   "youtube": {
+    "statut": "delivered",
+    "permalink": "https://www.youtube.com/watch?v=d5Ljou5tl3o",
+    "public": true
+   }
+  },
+  "controle": "2026-12-11 09:25 (routine Info actu) : delivered sur Instagram, TikTok et YouTube (YouTube public)"
  },
  {
   "date": "2026-12-11T06:00+01:00",
@@ -21663,7 +21723,7 @@
   "couverture": "reels/2026-12-11-quiz-cover.jpg",
   "heure_publication": "8",
   "publie_a": "2026-12-11T08:44:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "alarm-clock",
   "duree_s": 79.0,
   "voix_off": false,
@@ -21682,7 +21742,22 @@
   "sujet": "accord du participe passé pronominal avec COD après : elle s'est lavé les mains",
   "question": "« Elle s'est ___ les mains. »\n(laver)",
   "source": "grammaire (accord du participe passé des verbes pronominaux)",
-  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvYnMxNDA0LWltYWdlLWt3dnlsOTU0LmpwZw.jpg"
+  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvYnMxNDA0LWltYWdlLWt3dnlsOTU0LmpwZw.jpg",
+  "reseaux": {
+   "instagram": {
+    "statut": "delivered",
+    "permalink": "https://www.instagram.com/reel/DgzNCdxhxvU/"
+   },
+   "tiktok": {
+    "statut": "delivered"
+   },
+   "youtube": {
+    "statut": "delivered",
+    "permalink": "https://www.youtube.com/watch?v=d5Ljou5tl3o",
+    "public": true
+   }
+  },
+  "controle": "2026-12-11 09:25 (routine Info actu) : delivered sur Instagram, TikTok et YouTube (YouTube public)"
  },
  {
   "date": "2026-12-11T06:00+01:00",
@@ -21694,7 +21769,7 @@
   "couverture": "reels/2026-12-11-quiz-cover.jpg",
   "heure_publication": "8",
   "publie_a": "2026-12-11T08:44:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "alarm-clock",
   "duree_s": 79.0,
   "voix_off": false,
@@ -21714,7 +21789,22 @@
   "question": "Loi d'Ohm : U = ?",
   "source": "programme de physique-chimie cycle 4",
   "banque": "circuit",
-  "image_query": "electric circuit"
+  "image_query": "electric circuit",
+  "reseaux": {
+   "instagram": {
+    "statut": "delivered",
+    "permalink": "https://www.instagram.com/reel/DgzNCdxhxvU/"
+   },
+   "tiktok": {
+    "statut": "delivered"
+   },
+   "youtube": {
+    "statut": "delivered",
+    "permalink": "https://www.youtube.com/watch?v=d5Ljou5tl3o",
+    "public": true
+   }
+  },
+  "controle": "2026-12-11 09:25 (routine Info actu) : delivered sur Instagram, TikTok et YouTube (YouTube public)"
  },
  {
   "date": "2026-12-11T06:00+01:00",
@@ -21726,7 +21816,7 @@
   "couverture": "reels/2026-12-11-quiz-cover.jpg",
   "heure_publication": "8",
   "publie_a": "2026-12-11T08:44:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "alarm-clock",
   "duree_s": 79.0,
   "voix_off": false,
@@ -21746,7 +21836,22 @@
   "question": "Les pièces et billets en euros\narrivent en France en…",
   "source": "Banque de France / Commission européenne",
   "banque": "coins",
-  "image_query": "euro coins"
+  "image_query": "euro coins",
+  "reseaux": {
+   "instagram": {
+    "statut": "delivered",
+    "permalink": "https://www.instagram.com/reel/DgzNCdxhxvU/"
+   },
+   "tiktok": {
+    "statut": "delivered"
+   },
+   "youtube": {
+    "statut": "delivered",
+    "permalink": "https://www.youtube.com/watch?v=d5Ljou5tl3o",
+    "public": true
+   }
+  },
+  "controle": "2026-12-11 09:25 (routine Info actu) : delivered sur Instagram, TikTok et YouTube (YouTube public)"
  },
  {
   "date": "2026-12-11T06:00+01:00",
@@ -21758,7 +21863,7 @@
   "couverture": "reels/2026-12-11-quiz-cover.jpg",
   "heure_publication": "8",
   "publie_a": "2026-12-11T08:44:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "alarm-clock",
   "duree_s": 79.0,
   "voix_off": false,
@@ -21778,6 +21883,231 @@
   "question": "On lance un dé à 6 faces.\nP(multiple de 3) ?",
   "source": "calcul de probabilités (programme 3e)",
   "banque": "dice",
-  "image_query": "dice"
+  "image_query": "dice",
+  "reseaux": {
+   "instagram": {
+    "statut": "delivered",
+    "permalink": "https://www.instagram.com/reel/DgzNCdxhxvU/"
+   },
+   "tiktok": {
+    "statut": "delivered"
+   },
+   "youtube": {
+    "statut": "delivered",
+    "permalink": "https://www.youtube.com/watch?v=d5Ljou5tl3o",
+    "public": true
+   }
+  },
+  "controle": "2026-12-11 09:25 (routine Info actu) : delivered sur Instagram, TikTok et YouTube (YouTube public)"
+ },
+ {
+  "date": "2026-12-11T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "lycée (16 ans)",
+  "matiere": "citoyenneté / bac",
+  "hook": "Si t'as 16 ans :\nsans ce papier, pas\nd'inscription au bac",
+  "stamp": "OFFICIEL",
+  "source": "service-public.gouv.fr, fiche F870 « Recensement citoyen » (vérifiée le 19/10/2026 par la DILA, relue le 11/12/2026)",
+  "sources": [
+   "https://www.service-public.gouv.fr/particuliers/vosdroits/F870"
+  ],
+  "fichier": "reels/2026-12-11-actu.mp4",
+  "couverture": "reels/2026-12-11-actu-cover.jpg",
+  "cover_banque": "exam-hall",
+  "duree_s": 62.2,
+  "voix_off": true,
+  "remarque": "Aucune idée IDEES.md éligible (I01 fenêtre 14-17/12, I04 score 7 et Concours général déjà traité le 27/11). Annonces gouvernementales du 07/12 pour les lycéens écartées (contexte politique / mobilisation, non publiées au BO). Sujet recensement repris (abandonné le 10/12 car service-public en maintenance). Photo « mairie » Openverse rejetée (bâtiment non français avec enseignes) ; ligne « où ? » sans photo (Openverse 429). Fish Audio OK.",
+  "heure_publication": "10",
+  "publie_a": "2026-12-11T10:17:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote qui a 16 ans",
+  "compte_a_rebours": "J-185 avant le bac",
+  "conformite": "OK",
+  "posty_post_id": "p0mxiq02fz6n17sehvl",
+  "posty_media_id": "med0mxipzfivo2qs5ohf6",
+  "question_n": 1,
+  "sujet": "Recensement citoyen à 16 ans (dans les 3 mois, en ligne ou mairie, attestation pour s'inscrire aux examens avant 18 ans, puis JDC) : quand ? = 3 mois après 16 ans"
+ },
+ {
+  "date": "2026-12-11T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "lycée (16 ans)",
+  "matiere": "citoyenneté / bac",
+  "hook": "Si t'as 16 ans :\nsans ce papier, pas\nd'inscription au bac",
+  "stamp": "OFFICIEL",
+  "source": "service-public.gouv.fr, fiche F870 « Recensement citoyen » (vérifiée le 19/10/2026 par la DILA, relue le 11/12/2026)",
+  "sources": [
+   "https://www.service-public.gouv.fr/particuliers/vosdroits/F870"
+  ],
+  "fichier": "reels/2026-12-11-actu.mp4",
+  "couverture": "reels/2026-12-11-actu-cover.jpg",
+  "cover_banque": "exam-hall",
+  "duree_s": 62.2,
+  "voix_off": true,
+  "remarque": "Aucune idée IDEES.md éligible (I01 fenêtre 14-17/12, I04 score 7 et Concours général déjà traité le 27/11). Annonces gouvernementales du 07/12 pour les lycéens écartées (contexte politique / mobilisation, non publiées au BO). Sujet recensement repris (abandonné le 10/12 car service-public en maintenance). Photo « mairie » Openverse rejetée (bâtiment non français avec enseignes) ; ligne « où ? » sans photo (Openverse 429). Fish Audio OK.",
+  "heure_publication": "10",
+  "publie_a": "2026-12-11T10:17:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote qui a 16 ans",
+  "compte_a_rebours": "J-185 avant le bac",
+  "conformite": "OK",
+  "posty_post_id": "p0mxiq02fz6n17sehvl",
+  "posty_media_id": "med0mxipzfivo2qs5ohf6",
+  "question_n": 2,
+  "sujet": "Recensement citoyen à 16 ans (dans les 3 mois, en ligne ou mairie, attestation pour s'inscrire aux examens avant 18 ans, puis JDC) : où ? = en ligne ou mairie"
+ },
+ {
+  "date": "2026-12-11T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "lycée (16 ans)",
+  "matiere": "citoyenneté / bac",
+  "hook": "Si t'as 16 ans :\nsans ce papier, pas\nd'inscription au bac",
+  "stamp": "OFFICIEL",
+  "source": "service-public.gouv.fr, fiche F870 « Recensement citoyen » (vérifiée le 19/10/2026 par la DILA, relue le 11/12/2026)",
+  "sources": [
+   "https://www.service-public.gouv.fr/particuliers/vosdroits/F870"
+  ],
+  "fichier": "reels/2026-12-11-actu.mp4",
+  "couverture": "reels/2026-12-11-actu-cover.jpg",
+  "cover_banque": "exam-hall",
+  "duree_s": 62.2,
+  "voix_off": true,
+  "remarque": "Aucune idée IDEES.md éligible (I01 fenêtre 14-17/12, I04 score 7 et Concours général déjà traité le 27/11). Annonces gouvernementales du 07/12 pour les lycéens écartées (contexte politique / mobilisation, non publiées au BO). Sujet recensement repris (abandonné le 10/12 car service-public en maintenance). Photo « mairie » Openverse rejetée (bâtiment non français avec enseignes) ; ligne « où ? » sans photo (Openverse 429). Fish Audio OK.",
+  "heure_publication": "10",
+  "publie_a": "2026-12-11T10:17:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote qui a 16 ans",
+  "compte_a_rebours": "J-185 avant le bac",
+  "conformite": "OK",
+  "posty_post_id": "p0mxiq02fz6n17sehvl",
+  "posty_media_id": "med0mxipzfivo2qs5ohf6",
+  "question_n": 3,
+  "sujet": "Recensement citoyen à 16 ans (dans les 3 mois, en ligne ou mairie, attestation pour s'inscrire aux examens avant 18 ans, puis JDC) : documents = CNI + livret famille"
+ },
+ {
+  "date": "2026-12-11T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "lycée (16 ans)",
+  "matiere": "citoyenneté / bac",
+  "hook": "Si t'as 16 ans :\nsans ce papier, pas\nd'inscription au bac",
+  "stamp": "OFFICIEL",
+  "source": "service-public.gouv.fr, fiche F870 « Recensement citoyen » (vérifiée le 19/10/2026 par la DILA, relue le 11/12/2026)",
+  "sources": [
+   "https://www.service-public.gouv.fr/particuliers/vosdroits/F870"
+  ],
+  "fichier": "reels/2026-12-11-actu.mp4",
+  "couverture": "reels/2026-12-11-actu-cover.jpg",
+  "cover_banque": "exam-hall",
+  "duree_s": 62.2,
+  "voix_off": true,
+  "remarque": "Aucune idée IDEES.md éligible (I01 fenêtre 14-17/12, I04 score 7 et Concours général déjà traité le 27/11). Annonces gouvernementales du 07/12 pour les lycéens écartées (contexte politique / mobilisation, non publiées au BO). Sujet recensement repris (abandonné le 10/12 car service-public en maintenance). Photo « mairie » Openverse rejetée (bâtiment non français avec enseignes) ; ligne « où ? » sans photo (Openverse 429). Fish Audio OK.",
+  "heure_publication": "10",
+  "publie_a": "2026-12-11T10:17:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote qui a 16 ans",
+  "compte_a_rebours": "J-185 avant le bac",
+  "conformite": "OK",
+  "posty_post_id": "p0mxiq02fz6n17sehvl",
+  "posty_media_id": "med0mxipzfivo2qs5ohf6",
+  "question_n": 4,
+  "sujet": "Recensement citoyen à 16 ans (dans les 3 mois, en ligne ou mairie, attestation pour s'inscrire aux examens avant 18 ans, puis JDC) : tu reçois = une attestation"
+ },
+ {
+  "date": "2026-12-11T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "lycée (16 ans)",
+  "matiere": "citoyenneté / bac",
+  "hook": "Si t'as 16 ans :\nsans ce papier, pas\nd'inscription au bac",
+  "stamp": "OFFICIEL",
+  "source": "service-public.gouv.fr, fiche F870 « Recensement citoyen » (vérifiée le 19/10/2026 par la DILA, relue le 11/12/2026)",
+  "sources": [
+   "https://www.service-public.gouv.fr/particuliers/vosdroits/F870"
+  ],
+  "fichier": "reels/2026-12-11-actu.mp4",
+  "couverture": "reels/2026-12-11-actu-cover.jpg",
+  "cover_banque": "exam-hall",
+  "duree_s": 62.2,
+  "voix_off": true,
+  "remarque": "Aucune idée IDEES.md éligible (I01 fenêtre 14-17/12, I04 score 7 et Concours général déjà traité le 27/11). Annonces gouvernementales du 07/12 pour les lycéens écartées (contexte politique / mobilisation, non publiées au BO). Sujet recensement repris (abandonné le 10/12 car service-public en maintenance). Photo « mairie » Openverse rejetée (bâtiment non français avec enseignes) ; ligne « où ? » sans photo (Openverse 429). Fish Audio OK.",
+  "heure_publication": "10",
+  "publie_a": "2026-12-11T10:17:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote qui a 16 ans",
+  "compte_a_rebours": "J-185 avant le bac",
+  "conformite": "OK",
+  "posty_post_id": "p0mxiq02fz6n17sehvl",
+  "posty_media_id": "med0mxipzfivo2qs5ohf6",
+  "question_n": 5,
+  "sujet": "Recensement citoyen à 16 ans (dans les 3 mois, en ligne ou mairie, attestation pour s'inscrire aux examens avant 18 ans, puis JDC) : elle sert = à t'inscrire au bac"
+ },
+ {
+  "date": "2026-12-11T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "lycée (16 ans)",
+  "matiere": "citoyenneté / bac",
+  "hook": "Si t'as 16 ans :\nsans ce papier, pas\nd'inscription au bac",
+  "stamp": "OFFICIEL",
+  "source": "service-public.gouv.fr, fiche F870 « Recensement citoyen » (vérifiée le 19/10/2026 par la DILA, relue le 11/12/2026)",
+  "sources": [
+   "https://www.service-public.gouv.fr/particuliers/vosdroits/F870"
+  ],
+  "fichier": "reels/2026-12-11-actu.mp4",
+  "couverture": "reels/2026-12-11-actu-cover.jpg",
+  "cover_banque": "exam-hall",
+  "duree_s": 62.2,
+  "voix_off": true,
+  "remarque": "Aucune idée IDEES.md éligible (I01 fenêtre 14-17/12, I04 score 7 et Concours général déjà traité le 27/11). Annonces gouvernementales du 07/12 pour les lycéens écartées (contexte politique / mobilisation, non publiées au BO). Sujet recensement repris (abandonné le 10/12 car service-public en maintenance). Photo « mairie » Openverse rejetée (bâtiment non français avec enseignes) ; ligne « où ? » sans photo (Openverse 429). Fish Audio OK.",
+  "heure_publication": "10",
+  "publie_a": "2026-12-11T10:17:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote qui a 16 ans",
+  "compte_a_rebours": "J-185 avant le bac",
+  "conformite": "OK",
+  "posty_post_id": "p0mxiq02fz6n17sehvl",
+  "posty_media_id": "med0mxipzfivo2qs5ohf6",
+  "question_n": 6,
+  "sujet": "Recensement citoyen à 16 ans (dans les 3 mois, en ligne ou mairie, attestation pour s'inscrire aux examens avant 18 ans, puis JDC) : ensuite = la JDC avant 18 ans"
  }
 ]
