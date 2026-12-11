@@ -154,3 +154,10 @@ _(propositions de Léo : nouvelles entrées de FAQ, sujets demandés, changement
 ### Idées pour l'utilisateur
 - Refaire des « J-xxx » centrés sur la 1re (bac de français : oral, écrit, œuvres) : c'est le sujet le plus partagé.
 - Les CTA par commentaire n'engagent pas ; les partages et enregistrements, si : miser sur « garde-la / envoie-la à un pote ».
+
+## Analyse du 11/12/2026 à 20h (7 derniers jours, tous réseaux)
+- Compte : 97 abonnés cumulés (80 la semaine précédente), dont Instagram 37 (30), YouTube 27, TikTok 33. 16 567 impressions, 8 688 comptes touchés, 608 interactions, 119 enregistrements, 0 clic, 130 posts.
+- Instagram : le pic reste le 6-7/12 (« J-190 bac de français » : 5 521 impressions, 115 likes, 48 partages, 85 enregistrements, 3 commentaires). Ensuite « Parcoursup 6 dates Terminale » : 1 068 impressions, 20 enregistrements, 13 partages.
+- Impressions Instagram par jour : 3 123 (6/12), 3 041, 423, 904, 1 245, 607 aujourd'hui (en cours). Commentaires : 0 depuis le 9/12.
+- Aucun nouveau commentaire à traiter (6 fils récents relus). Les CTA « score / mot-clé » n'engagent toujours pas ; les dates officielles « garde-la » restent le format enregistré et partagé.
+- YouTube progresse bien en abonnés (+10 en 7 jours) ; TikTok plafonne à 33.
