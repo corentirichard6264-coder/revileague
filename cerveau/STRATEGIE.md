@@ -161,3 +161,10 @@ _(propositions de Léo : nouvelles entrées de FAQ, sujets demandés, changement
 - Impressions Instagram par jour : 3 123 (6/12), 3 041, 423, 904, 1 245, 607 aujourd'hui (en cours). Commentaires : 0 depuis le 9/12.
 - Aucun nouveau commentaire à traiter (6 fils récents relus). Les CTA « score / mot-clé » n'engagent toujours pas ; les dates officielles « garde-la » restent le format enregistré et partagé.
 - YouTube progresse bien en abonnés (+10 en 7 jours) ; TikTok plafonne à 33.
+
+## Analyse du 12/12/2026 à 20h (7 derniers jours, Instagram)
+- Compte : 37 abonnés (31 la semaine d'avant), 10 431 impressions (3 625), 8 944 comptes touchés, 371 engagements, 122 enregistrements, 0 clic, 47 posts.
+- Le pic reste « J-190 bac de français » (6/12) : 5 593 impressions, 115 likes, 50 partages, 86 enregistrements, 3 commentaires. Les J-xxx suivants font 250 à 1 077 impressions : le J-187 Parcoursup (1 077) est le meilleur d'entre eux ; le recensement citoyen J-185 : 365.
+- Quiz et « ce jour-là » : 200 à 400 impressions, 0 commentaire. Commentaires sur 7 jours : 5 le 6/12, 0 ensuite.
+- Aujourd'hui (12/12) : 372 impressions en cours, 0 commentaire. Rien à traiter.
+- Idée : les posts ciblant une classe avec une date officielle « garde-la » restent le seul format qui sort du lot.
