@@ -22945,7 +22945,14 @@
   "sujet": "AI Act : contenus générés ou modifiés par IA signalés depuis le 2 déc. 2026 (fin de la dérogation de 4 mois, 3 icônes AI / AI generated / AI modified, reconnaissance des émotions interdite à l'école) : depuis = le 2 déc. 2026",
   "image_query": "european union flag",
   "posty_post_id": "p0mxk5kmffkx6898w5c",
-  "posty_media_id": "med0mxk5k2frt8adiye21"
+  "posty_media_id": "med0mxk5k2frt8adiye21",
+  "controle": {
+   "verifie_a": "2026-12-12T13:22+01:00",
+   "statut": "scheduled (livraison in_progress)",
+   "instagram": "in_progress",
+   "tiktok": "in_progress",
+   "youtube": "in_progress"
+  }
  },
  {
   "date": "2026-12-12T09:15+01:00",
@@ -22979,7 +22986,14 @@
   "question_n": 2,
   "sujet": "AI Act : contenus générés ou modifiés par IA signalés depuis le 2 déc. 2026 (fin de la dérogation de 4 mois, 3 icônes AI / AI generated / AI modified, reconnaissance des émotions interdite à l'école) : la règle = contenu IA signalé",
   "posty_post_id": "p0mxk5kmffkx6898w5c",
-  "posty_media_id": "med0mxk5k2frt8adiye21"
+  "posty_media_id": "med0mxk5k2frt8adiye21",
+  "controle": {
+   "verifie_a": "2026-12-12T13:22+01:00",
+   "statut": "scheduled (livraison in_progress)",
+   "instagram": "in_progress",
+   "tiktok": "in_progress",
+   "youtube": "in_progress"
+  }
  },
  {
   "date": "2026-12-12T09:15+01:00",
@@ -23013,7 +23027,14 @@
   "question_n": 3,
   "sujet": "AI Act : contenus générés ou modifiés par IA signalés depuis le 2 déc. 2026 (fin de la dérogation de 4 mois, 3 icônes AI / AI generated / AI modified, reconnaissance des émotions interdite à l'école) : icône 1 = « AI »",
   "posty_post_id": "p0mxk5kmffkx6898w5c",
-  "posty_media_id": "med0mxk5k2frt8adiye21"
+  "posty_media_id": "med0mxk5k2frt8adiye21",
+  "controle": {
+   "verifie_a": "2026-12-12T13:22+01:00",
+   "statut": "scheduled (livraison in_progress)",
+   "instagram": "in_progress",
+   "tiktok": "in_progress",
+   "youtube": "in_progress"
+  }
  },
  {
   "date": "2026-12-12T09:15+01:00",
@@ -23048,7 +23069,14 @@
   "sujet": "AI Act : contenus générés ou modifiés par IA signalés depuis le 2 déc. 2026 (fin de la dérogation de 4 mois, 3 icônes AI / AI generated / AI modified, reconnaissance des émotions interdite à l'école) : icône 2 = « AI generated »",
   "image_query": "computer keyboard",
   "posty_post_id": "p0mxk5kmffkx6898w5c",
-  "posty_media_id": "med0mxk5k2frt8adiye21"
+  "posty_media_id": "med0mxk5k2frt8adiye21",
+  "controle": {
+   "verifie_a": "2026-12-12T13:22+01:00",
+   "statut": "scheduled (livraison in_progress)",
+   "instagram": "in_progress",
+   "tiktok": "in_progress",
+   "youtube": "in_progress"
+  }
  },
  {
   "date": "2026-12-12T09:15+01:00",
@@ -23082,7 +23110,14 @@
   "question_n": 5,
   "sujet": "AI Act : contenus générés ou modifiés par IA signalés depuis le 2 déc. 2026 (fin de la dérogation de 4 mois, 3 icônes AI / AI generated / AI modified, reconnaissance des émotions interdite à l'école) : icône 3 = « AI modified »",
   "posty_post_id": "p0mxk5kmffkx6898w5c",
-  "posty_media_id": "med0mxk5k2frt8adiye21"
+  "posty_media_id": "med0mxk5k2frt8adiye21",
+  "controle": {
+   "verifie_a": "2026-12-12T13:22+01:00",
+   "statut": "scheduled (livraison in_progress)",
+   "instagram": "in_progress",
+   "tiktok": "in_progress",
+   "youtube": "in_progress"
+  }
  },
  {
   "date": "2026-12-12T09:15+01:00",
@@ -23117,6 +23152,265 @@
   "sujet": "AI Act : contenus générés ou modifiés par IA signalés depuis le 2 déc. 2026 (fin de la dérogation de 4 mois, 3 icônes AI / AI generated / AI modified, reconnaissance des émotions interdite à l'école) : à l'école = émotions : interdit",
   "image_query": "school chalkboard classroom",
   "posty_post_id": "p0mxk5kmffkx6898w5c",
-  "posty_media_id": "med0mxk5k2frt8adiye21"
+  "posty_media_id": "med0mxk5k2frt8adiye21",
+  "controle": {
+   "verifie_a": "2026-12-12T13:22+01:00",
+   "statut": "scheduled (livraison in_progress)",
+   "instagram": "in_progress",
+   "tiktok": "in_progress",
+   "youtube": "in_progress"
+  }
+ },
+ {
+  "date": "2026-12-12T13:15+01:00",
+  "creneau": "14h-17h59",
+  "type": "info",
+  "format": "Ce jour-là",
+  "niveau": "6e à Terminale",
+  "matiere": "physique-chimie / histoire des sciences",
+  "hook": "12 décembre :\nle jour où un message\na traversé l'océan sans fil",
+  "stamp": "CE JOUR-LÀ",
+  "source": "IEEE (ETHW) • Musée d'histoire des sciences d'Oxford",
+  "sources": [
+   "https://ethw.org/Milestones:Reception_of_Transatlantic_Radio_Signals,_1901 (IEEE Milestone : 12/12/1901, Signal Hill, St. John's, Terre-Neuve ; lettre S en morse émise depuis Poldhu, Cornouailles ; cerf-volant portant 500 pieds (≈150 m) de fil ; 1er cerf-volant emporté ; Kemp seul témoin ; doutes d'historiens ; preuve 2 mois plus tard devant témoins)",
+   "https://www.mhs.ox.ac.uk/marconi/exhibition/atlanticcrossing.html (Musée d'histoire des sciences d'Oxford : 12 décembre, Poldhu → St John's, trois points = lettre S, Kemp et Paget, ballons échoués et un cerf-volant emporté, signal trop faible pour être enregistré, plus de 2 000 miles)",
+   "https://www.history.com/this-day-in-history/december-12/marconi-sends-first-atlantic-wireless-transmission (12/12/1901, ~2 100 miles ; via résultat de recherche)",
+   "https://www.nobelprize.org/prizes/physics/1909/marconi/facts/ (né le 25/04/1874 à Bologne → 27 ans ; Nobel de physique 1909 avec Ferdinand Braun, télégraphie sans fil ; via résultat de recherche)",
+   "https://nominis.cef.fr/ (12 décembre 2026 : saint Corentin, évêque de Quimper ; prénoms fêtés Corentin, Guadalupe, Alfred)",
+   "https://www.catholic.org/saints/saint.php?saint_id=613 et https://diocese-bourges.org/avent-2018/12-dec-st-corentin.pdf/view (2e calendrier : saint Corentin le 12 décembre ; via résultats de recherche)"
+  ],
+  "fichier": "reels/2026-12-12-jour.mp4",
+  "couverture": "reels/2026-12-12-jour-cover.jpg",
+  "cover_image": "https://commons.wikimedia.org/wiki/File:Guglielmo_Marconi.jpg (Pach Brothers 1908, LoC cph.3a40043, domaine public)",
+  "images": [
+   "Wikimedia Commons Guglielmo_Marconi.jpg (1908, domaine public)",
+   "Smithsonian NMAH-RWS2019-01537 : manipulateur télégraphique (Openverse, CC0)",
+   "pd.w.org : côte atlantique, vagues sur rochers (Openverse, CC0)"
+  ],
+  "duree_s": 75.5,
+  "voix_off": true,
+  "remarque": "Distance affichée « plus de 3 000 km » (Oxford : plus de 2 000 miles ; History.com ~2 100 miles). Doutes historiques mentionnés honnêtement dans la vidéo. Fish Audio OK. API Wikimedia en 429 : images téléchargées en local.",
+  "heure_publication": "17",
+  "publie_a": "2026-12-12T17:32:00+01:00",
+  "statut": "a_programmer",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok"
+  ],
+  "saint_du_jour": "Corentin",
+  "partage": "Envoie-la à ton pote accro au wifi",
+  "conformite": "OK",
+  "question_n": 1,
+  "sujet": "12 déc. 1901, Marconi reçoit le 1er signal radio transatlantique (lettre S, Poldhu → Signal Hill) : qui = Marconi, 27 ans"
+ },
+ {
+  "date": "2026-12-12T13:15+01:00",
+  "creneau": "14h-17h59",
+  "type": "info",
+  "format": "Ce jour-là",
+  "niveau": "6e à Terminale",
+  "matiere": "physique-chimie / histoire des sciences",
+  "hook": "12 décembre :\nle jour où un message\na traversé l'océan sans fil",
+  "stamp": "CE JOUR-LÀ",
+  "source": "IEEE (ETHW) • Musée d'histoire des sciences d'Oxford",
+  "sources": [
+   "https://ethw.org/Milestones:Reception_of_Transatlantic_Radio_Signals,_1901 (IEEE Milestone : 12/12/1901, Signal Hill, St. John's, Terre-Neuve ; lettre S en morse émise depuis Poldhu, Cornouailles ; cerf-volant portant 500 pieds (≈150 m) de fil ; 1er cerf-volant emporté ; Kemp seul témoin ; doutes d'historiens ; preuve 2 mois plus tard devant témoins)",
+   "https://www.mhs.ox.ac.uk/marconi/exhibition/atlanticcrossing.html (Musée d'histoire des sciences d'Oxford : 12 décembre, Poldhu → St John's, trois points = lettre S, Kemp et Paget, ballons échoués et un cerf-volant emporté, signal trop faible pour être enregistré, plus de 2 000 miles)",
+   "https://www.history.com/this-day-in-history/december-12/marconi-sends-first-atlantic-wireless-transmission (12/12/1901, ~2 100 miles ; via résultat de recherche)",
+   "https://www.nobelprize.org/prizes/physics/1909/marconi/facts/ (né le 25/04/1874 à Bologne → 27 ans ; Nobel de physique 1909 avec Ferdinand Braun, télégraphie sans fil ; via résultat de recherche)",
+   "https://nominis.cef.fr/ (12 décembre 2026 : saint Corentin, évêque de Quimper ; prénoms fêtés Corentin, Guadalupe, Alfred)",
+   "https://www.catholic.org/saints/saint.php?saint_id=613 et https://diocese-bourges.org/avent-2018/12-dec-st-corentin.pdf/view (2e calendrier : saint Corentin le 12 décembre ; via résultats de recherche)"
+  ],
+  "fichier": "reels/2026-12-12-jour.mp4",
+  "couverture": "reels/2026-12-12-jour-cover.jpg",
+  "cover_image": "https://commons.wikimedia.org/wiki/File:Guglielmo_Marconi.jpg (Pach Brothers 1908, LoC cph.3a40043, domaine public)",
+  "images": [
+   "Wikimedia Commons Guglielmo_Marconi.jpg (1908, domaine public)",
+   "Smithsonian NMAH-RWS2019-01537 : manipulateur télégraphique (Openverse, CC0)",
+   "pd.w.org : côte atlantique, vagues sur rochers (Openverse, CC0)"
+  ],
+  "duree_s": 75.5,
+  "voix_off": true,
+  "remarque": "Distance affichée « plus de 3 000 km » (Oxford : plus de 2 000 miles ; History.com ~2 100 miles). Doutes historiques mentionnés honnêtement dans la vidéo. Fish Audio OK. API Wikimedia en 429 : images téléchargées en local.",
+  "heure_publication": "17",
+  "publie_a": "2026-12-12T17:32:00+01:00",
+  "statut": "a_programmer",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok"
+  ],
+  "saint_du_jour": "Corentin",
+  "partage": "Envoie-la à ton pote accro au wifi",
+  "conformite": "OK",
+  "question_n": 2,
+  "sujet": "12 déc. 1901, Marconi reçoit le 1er signal radio transatlantique (lettre S, Poldhu → Signal Hill) : où = Terre-Neuve"
+ },
+ {
+  "date": "2026-12-12T13:15+01:00",
+  "creneau": "14h-17h59",
+  "type": "info",
+  "format": "Ce jour-là",
+  "niveau": "6e à Terminale",
+  "matiere": "physique-chimie / histoire des sciences",
+  "hook": "12 décembre :\nle jour où un message\na traversé l'océan sans fil",
+  "stamp": "CE JOUR-LÀ",
+  "source": "IEEE (ETHW) • Musée d'histoire des sciences d'Oxford",
+  "sources": [
+   "https://ethw.org/Milestones:Reception_of_Transatlantic_Radio_Signals,_1901 (IEEE Milestone : 12/12/1901, Signal Hill, St. John's, Terre-Neuve ; lettre S en morse émise depuis Poldhu, Cornouailles ; cerf-volant portant 500 pieds (≈150 m) de fil ; 1er cerf-volant emporté ; Kemp seul témoin ; doutes d'historiens ; preuve 2 mois plus tard devant témoins)",
+   "https://www.mhs.ox.ac.uk/marconi/exhibition/atlanticcrossing.html (Musée d'histoire des sciences d'Oxford : 12 décembre, Poldhu → St John's, trois points = lettre S, Kemp et Paget, ballons échoués et un cerf-volant emporté, signal trop faible pour être enregistré, plus de 2 000 miles)",
+   "https://www.history.com/this-day-in-history/december-12/marconi-sends-first-atlantic-wireless-transmission (12/12/1901, ~2 100 miles ; via résultat de recherche)",
+   "https://www.nobelprize.org/prizes/physics/1909/marconi/facts/ (né le 25/04/1874 à Bologne → 27 ans ; Nobel de physique 1909 avec Ferdinand Braun, télégraphie sans fil ; via résultat de recherche)",
+   "https://nominis.cef.fr/ (12 décembre 2026 : saint Corentin, évêque de Quimper ; prénoms fêtés Corentin, Guadalupe, Alfred)",
+   "https://www.catholic.org/saints/saint.php?saint_id=613 et https://diocese-bourges.org/avent-2018/12-dec-st-corentin.pdf/view (2e calendrier : saint Corentin le 12 décembre ; via résultats de recherche)"
+  ],
+  "fichier": "reels/2026-12-12-jour.mp4",
+  "couverture": "reels/2026-12-12-jour-cover.jpg",
+  "cover_image": "https://commons.wikimedia.org/wiki/File:Guglielmo_Marconi.jpg (Pach Brothers 1908, LoC cph.3a40043, domaine public)",
+  "images": [
+   "Wikimedia Commons Guglielmo_Marconi.jpg (1908, domaine public)",
+   "Smithsonian NMAH-RWS2019-01537 : manipulateur télégraphique (Openverse, CC0)",
+   "pd.w.org : côte atlantique, vagues sur rochers (Openverse, CC0)"
+  ],
+  "duree_s": 75.5,
+  "voix_off": true,
+  "remarque": "Distance affichée « plus de 3 000 km » (Oxford : plus de 2 000 miles ; History.com ~2 100 miles). Doutes historiques mentionnés honnêtement dans la vidéo. Fish Audio OK. API Wikimedia en 429 : images téléchargées en local.",
+  "heure_publication": "17",
+  "publie_a": "2026-12-12T17:32:00+01:00",
+  "statut": "a_programmer",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok"
+  ],
+  "saint_du_jour": "Corentin",
+  "partage": "Envoie-la à ton pote accro au wifi",
+  "conformite": "OK",
+  "question_n": 3,
+  "sujet": "12 déc. 1901, Marconi reçoit le 1er signal radio transatlantique (lettre S, Poldhu → Signal Hill) : le message = la lettre S"
+ },
+ {
+  "date": "2026-12-12T13:15+01:00",
+  "creneau": "14h-17h59",
+  "type": "info",
+  "format": "Ce jour-là",
+  "niveau": "6e à Terminale",
+  "matiere": "physique-chimie / histoire des sciences",
+  "hook": "12 décembre :\nle jour où un message\na traversé l'océan sans fil",
+  "stamp": "CE JOUR-LÀ",
+  "source": "IEEE (ETHW) • Musée d'histoire des sciences d'Oxford",
+  "sources": [
+   "https://ethw.org/Milestones:Reception_of_Transatlantic_Radio_Signals,_1901 (IEEE Milestone : 12/12/1901, Signal Hill, St. John's, Terre-Neuve ; lettre S en morse émise depuis Poldhu, Cornouailles ; cerf-volant portant 500 pieds (≈150 m) de fil ; 1er cerf-volant emporté ; Kemp seul témoin ; doutes d'historiens ; preuve 2 mois plus tard devant témoins)",
+   "https://www.mhs.ox.ac.uk/marconi/exhibition/atlanticcrossing.html (Musée d'histoire des sciences d'Oxford : 12 décembre, Poldhu → St John's, trois points = lettre S, Kemp et Paget, ballons échoués et un cerf-volant emporté, signal trop faible pour être enregistré, plus de 2 000 miles)",
+   "https://www.history.com/this-day-in-history/december-12/marconi-sends-first-atlantic-wireless-transmission (12/12/1901, ~2 100 miles ; via résultat de recherche)",
+   "https://www.nobelprize.org/prizes/physics/1909/marconi/facts/ (né le 25/04/1874 à Bologne → 27 ans ; Nobel de physique 1909 avec Ferdinand Braun, télégraphie sans fil ; via résultat de recherche)",
+   "https://nominis.cef.fr/ (12 décembre 2026 : saint Corentin, évêque de Quimper ; prénoms fêtés Corentin, Guadalupe, Alfred)",
+   "https://www.catholic.org/saints/saint.php?saint_id=613 et https://diocese-bourges.org/avent-2018/12-dec-st-corentin.pdf/view (2e calendrier : saint Corentin le 12 décembre ; via résultats de recherche)"
+  ],
+  "fichier": "reels/2026-12-12-jour.mp4",
+  "couverture": "reels/2026-12-12-jour-cover.jpg",
+  "cover_image": "https://commons.wikimedia.org/wiki/File:Guglielmo_Marconi.jpg (Pach Brothers 1908, LoC cph.3a40043, domaine public)",
+  "images": [
+   "Wikimedia Commons Guglielmo_Marconi.jpg (1908, domaine public)",
+   "Smithsonian NMAH-RWS2019-01537 : manipulateur télégraphique (Openverse, CC0)",
+   "pd.w.org : côte atlantique, vagues sur rochers (Openverse, CC0)"
+  ],
+  "duree_s": 75.5,
+  "voix_off": true,
+  "remarque": "Distance affichée « plus de 3 000 km » (Oxford : plus de 2 000 miles ; History.com ~2 100 miles). Doutes historiques mentionnés honnêtement dans la vidéo. Fish Audio OK. API Wikimedia en 429 : images téléchargées en local.",
+  "heure_publication": "17",
+  "publie_a": "2026-12-12T17:32:00+01:00",
+  "statut": "a_programmer",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok"
+  ],
+  "saint_du_jour": "Corentin",
+  "partage": "Envoie-la à ton pote accro au wifi",
+  "conformite": "OK",
+  "question_n": 4,
+  "sujet": "12 déc. 1901, Marconi reçoit le 1er signal radio transatlantique (lettre S, Poldhu → Signal Hill) : l'antenne = un cerf-volant"
+ },
+ {
+  "date": "2026-12-12T13:15+01:00",
+  "creneau": "14h-17h59",
+  "type": "info",
+  "format": "Ce jour-là",
+  "niveau": "6e à Terminale",
+  "matiere": "physique-chimie / histoire des sciences",
+  "hook": "12 décembre :\nle jour où un message\na traversé l'océan sans fil",
+  "stamp": "CE JOUR-LÀ",
+  "source": "IEEE (ETHW) • Musée d'histoire des sciences d'Oxford",
+  "sources": [
+   "https://ethw.org/Milestones:Reception_of_Transatlantic_Radio_Signals,_1901 (IEEE Milestone : 12/12/1901, Signal Hill, St. John's, Terre-Neuve ; lettre S en morse émise depuis Poldhu, Cornouailles ; cerf-volant portant 500 pieds (≈150 m) de fil ; 1er cerf-volant emporté ; Kemp seul témoin ; doutes d'historiens ; preuve 2 mois plus tard devant témoins)",
+   "https://www.mhs.ox.ac.uk/marconi/exhibition/atlanticcrossing.html (Musée d'histoire des sciences d'Oxford : 12 décembre, Poldhu → St John's, trois points = lettre S, Kemp et Paget, ballons échoués et un cerf-volant emporté, signal trop faible pour être enregistré, plus de 2 000 miles)",
+   "https://www.history.com/this-day-in-history/december-12/marconi-sends-first-atlantic-wireless-transmission (12/12/1901, ~2 100 miles ; via résultat de recherche)",
+   "https://www.nobelprize.org/prizes/physics/1909/marconi/facts/ (né le 25/04/1874 à Bologne → 27 ans ; Nobel de physique 1909 avec Ferdinand Braun, télégraphie sans fil ; via résultat de recherche)",
+   "https://nominis.cef.fr/ (12 décembre 2026 : saint Corentin, évêque de Quimper ; prénoms fêtés Corentin, Guadalupe, Alfred)",
+   "https://www.catholic.org/saints/saint.php?saint_id=613 et https://diocese-bourges.org/avent-2018/12-dec-st-corentin.pdf/view (2e calendrier : saint Corentin le 12 décembre ; via résultats de recherche)"
+  ],
+  "fichier": "reels/2026-12-12-jour.mp4",
+  "couverture": "reels/2026-12-12-jour-cover.jpg",
+  "cover_image": "https://commons.wikimedia.org/wiki/File:Guglielmo_Marconi.jpg (Pach Brothers 1908, LoC cph.3a40043, domaine public)",
+  "images": [
+   "Wikimedia Commons Guglielmo_Marconi.jpg (1908, domaine public)",
+   "Smithsonian NMAH-RWS2019-01537 : manipulateur télégraphique (Openverse, CC0)",
+   "pd.w.org : côte atlantique, vagues sur rochers (Openverse, CC0)"
+  ],
+  "duree_s": 75.5,
+  "voix_off": true,
+  "remarque": "Distance affichée « plus de 3 000 km » (Oxford : plus de 2 000 miles ; History.com ~2 100 miles). Doutes historiques mentionnés honnêtement dans la vidéo. Fish Audio OK. API Wikimedia en 429 : images téléchargées en local.",
+  "heure_publication": "17",
+  "publie_a": "2026-12-12T17:32:00+01:00",
+  "statut": "a_programmer",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok"
+  ],
+  "saint_du_jour": "Corentin",
+  "partage": "Envoie-la à ton pote accro au wifi",
+  "conformite": "OK",
+  "question_n": 5,
+  "sujet": "12 déc. 1901, Marconi reçoit le 1er signal radio transatlantique (lettre S, Poldhu → Signal Hill) : la distance = plus de 3 000 km"
+ },
+ {
+  "date": "2026-12-12T13:15+01:00",
+  "creneau": "14h-17h59",
+  "type": "info",
+  "format": "Ce jour-là",
+  "niveau": "6e à Terminale",
+  "matiere": "physique-chimie / histoire des sciences",
+  "hook": "12 décembre :\nle jour où un message\na traversé l'océan sans fil",
+  "stamp": "CE JOUR-LÀ",
+  "source": "IEEE (ETHW) • Musée d'histoire des sciences d'Oxford",
+  "sources": [
+   "https://ethw.org/Milestones:Reception_of_Transatlantic_Radio_Signals,_1901 (IEEE Milestone : 12/12/1901, Signal Hill, St. John's, Terre-Neuve ; lettre S en morse émise depuis Poldhu, Cornouailles ; cerf-volant portant 500 pieds (≈150 m) de fil ; 1er cerf-volant emporté ; Kemp seul témoin ; doutes d'historiens ; preuve 2 mois plus tard devant témoins)",
+   "https://www.mhs.ox.ac.uk/marconi/exhibition/atlanticcrossing.html (Musée d'histoire des sciences d'Oxford : 12 décembre, Poldhu → St John's, trois points = lettre S, Kemp et Paget, ballons échoués et un cerf-volant emporté, signal trop faible pour être enregistré, plus de 2 000 miles)",
+   "https://www.history.com/this-day-in-history/december-12/marconi-sends-first-atlantic-wireless-transmission (12/12/1901, ~2 100 miles ; via résultat de recherche)",
+   "https://www.nobelprize.org/prizes/physics/1909/marconi/facts/ (né le 25/04/1874 à Bologne → 27 ans ; Nobel de physique 1909 avec Ferdinand Braun, télégraphie sans fil ; via résultat de recherche)",
+   "https://nominis.cef.fr/ (12 décembre 2026 : saint Corentin, évêque de Quimper ; prénoms fêtés Corentin, Guadalupe, Alfred)",
+   "https://www.catholic.org/saints/saint.php?saint_id=613 et https://diocese-bourges.org/avent-2018/12-dec-st-corentin.pdf/view (2e calendrier : saint Corentin le 12 décembre ; via résultats de recherche)"
+  ],
+  "fichier": "reels/2026-12-12-jour.mp4",
+  "couverture": "reels/2026-12-12-jour-cover.jpg",
+  "cover_image": "https://commons.wikimedia.org/wiki/File:Guglielmo_Marconi.jpg (Pach Brothers 1908, LoC cph.3a40043, domaine public)",
+  "images": [
+   "Wikimedia Commons Guglielmo_Marconi.jpg (1908, domaine public)",
+   "Smithsonian NMAH-RWS2019-01537 : manipulateur télégraphique (Openverse, CC0)",
+   "pd.w.org : côte atlantique, vagues sur rochers (Openverse, CC0)"
+  ],
+  "duree_s": 75.5,
+  "voix_off": true,
+  "remarque": "Distance affichée « plus de 3 000 km » (Oxford : plus de 2 000 miles ; History.com ~2 100 miles). Doutes historiques mentionnés honnêtement dans la vidéo. Fish Audio OK. API Wikimedia en 429 : images téléchargées en local.",
+  "heure_publication": "17",
+  "publie_a": "2026-12-12T17:32:00+01:00",
+  "statut": "a_programmer",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok"
+  ],
+  "saint_du_jour": "Corentin",
+  "partage": "Envoie-la à ton pote accro au wifi",
+  "conformite": "OK",
+  "question_n": 6,
+  "sujet": "12 déc. 1901, Marconi reçoit le 1er signal radio transatlantique (lettre S, Poldhu → Signal Hill) : aujourd'hui = radio, wifi, GPS"
  }
 ]
