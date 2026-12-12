@@ -23441,7 +23441,7 @@
   "couverture": "reels/2026-12-12-defi-cover.jpg",
   "heure_publication": "22",
   "publie_a": "2026-12-12T22:59:00+01:00",
-  "statut": "a_programmer",
+  "statut": "scheduled",
   "cover_banque": "stopwatch",
   "duree_s": 74.7,
   "voix_off": true,
@@ -23458,7 +23458,9 @@
   "sujet": "échanges gazeux dans les poumons : au niveau des alvéoles pulmonaires (O2 → sang, CO2 → air)",
   "question": "Où se font les échanges\nde gaz dans les poumons ?",
   "source": "programme de SVT cycle 4 (respiration, échanges gazeux) ; vérifié : alvéoles pulmonaires",
-  "banque": "lungs"
+  "banque": "lungs",
+  "posty_post_id": "p0mxkmkllxwerprl0jv",
+  "posty_media_id": "med0mxkmk3z1h6cz0e8of"
  },
  {
   "date": "2026-12-12T17:15+01:00",
@@ -23470,7 +23472,7 @@
   "couverture": "reels/2026-12-12-defi-cover.jpg",
   "heure_publication": "22",
   "publie_a": "2026-12-12T22:59:00+01:00",
-  "statut": "a_programmer",
+  "statut": "scheduled",
   "cover_banque": "stopwatch",
   "duree_s": 74.7,
   "voix_off": true,
@@ -23487,7 +23489,9 @@
   "sujet": "prétérit de to catch : caught (catch, caught, caught)",
   "question": "Prétérit\nde « to catch » ?",
   "source": "liste des verbes irréguliers anglais (Cambridge Dictionary : catch, caught, caught)",
-  "banque": "uk-flag"
+  "banque": "uk-flag",
+  "posty_post_id": "p0mxkmkllxwerprl0jv",
+  "posty_media_id": "med0mxkmk3z1h6cz0e8of"
  },
  {
   "date": "2026-12-12T17:15+01:00",
@@ -23499,7 +23503,7 @@
   "couverture": "reels/2026-12-12-defi-cover.jpg",
   "heure_publication": "22",
   "publie_a": "2026-12-12T22:59:00+01:00",
-  "statut": "a_programmer",
+  "statut": "scheduled",
   "cover_banque": "stopwatch",
   "duree_s": 74.7,
   "voix_off": true,
@@ -23516,7 +23520,9 @@
   "sujet": "Alcools (1913) : recueil de Guillaume Apollinaire (« Zone », « Le Pont Mirabeau »)",
   "question": "Qui a écrit le recueil\n« Alcools » (1913) ?",
   "source": "BnF / Larousse : Alcools, Guillaume Apollinaire, Mercure de France, 1913",
-  "banque": "quill-ink"
+  "banque": "quill-ink",
+  "posty_post_id": "p0mxkmkllxwerprl0jv",
+  "posty_media_id": "med0mxkmk3z1h6cz0e8of"
  },
  {
   "date": "2026-12-12T17:15+01:00",
@@ -23528,7 +23534,7 @@
   "couverture": "reels/2026-12-12-defi-cover.jpg",
   "heure_publication": "22",
   "publie_a": "2026-12-12T22:59:00+01:00",
-  "statut": "a_programmer",
+  "statut": "scheduled",
   "cover_banque": "stopwatch",
   "duree_s": 74.7,
   "voix_off": true,
@@ -23545,6 +23551,8 @@
   "sujet": "intégrale de 0 à π de sin(x) dx = 2 ([-cos x] de 0 à π = 1 + 1)",
   "question": "Intégrale de 0 à π\nde sin(x) dx ?",
   "source": "programme de Terminale spé maths (calcul intégral) ; vérif : -cos(π) + cos(0) = 1 + 1 = 2",
-  "banque": "graph-paper"
+  "banque": "graph-paper",
+  "posty_post_id": "p0mxkmkllxwerprl0jv",
+  "posty_media_id": "med0mxkmk3z1h6cz0e8of"
  }
 ]
