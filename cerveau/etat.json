@@ -9,16 +9,16 @@
     "18661231180052961"
   ],
   "story_en_attente": {
-    "date": "2026-12-11",
-    "badge": "6e • SVT",
-    "question": "Quel organe nous\nsert à respirer ?",
+    "date": "2026-12-12",
+    "badge": "5e • Géographie",
+    "question": "Quelle est la capitale\ndes États-Unis ?",
     "options": [
-      "Foie",
-      "Poumons",
-      "Estomac"
+      "Miami",
+      "Washington",
+      "Boston"
     ],
-    "reponse": "Poumons",
-    "explication": "Les poumons font entrer\nl'oxygène de l'air\ndans notre sang."
+    "reponse": "Washington",
+    "explication": "Washington D.C. est la capitale\nfédérale des États-Unis,\npas New York."
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -40,6 +40,7 @@
     "8 x 6 (48)",
     "surnom Roi-Soleil (Louis XIV)",
     "racine carrée de 81 (9)",
-    "organe de la respiration (poumons)"
+    "organe de la respiration (poumons)",
+    "capitale des États-Unis (Washington)"
   ]
 }
