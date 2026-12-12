@@ -23203,7 +23203,8 @@
   "question_n": 1,
   "sujet": "12 déc. 1901, Marconi reçoit le 1er signal radio transatlantique (lettre S, Poldhu → Signal Hill) : qui = Marconi, 27 ans",
   "posty_post_id": "p0mxkdz5onh432h24wi",
-  "posty_media_id": "med0mxkdypuzueofnmy9o"
+  "posty_media_id": "med0mxkdypuzueofnmy9o",
+  "controle": "2026-12-12 17:19 (routine Défi) : toujours programmé pour 17h32, livraison pending IG/TikTok"
  },
  {
   "date": "2026-12-12T13:15+01:00",
@@ -23247,7 +23248,8 @@
   "question_n": 2,
   "sujet": "12 déc. 1901, Marconi reçoit le 1er signal radio transatlantique (lettre S, Poldhu → Signal Hill) : où = Terre-Neuve",
   "posty_post_id": "p0mxkdz5onh432h24wi",
-  "posty_media_id": "med0mxkdypuzueofnmy9o"
+  "posty_media_id": "med0mxkdypuzueofnmy9o",
+  "controle": "2026-12-12 17:19 (routine Défi) : toujours programmé pour 17h32, livraison pending IG/TikTok"
  },
  {
   "date": "2026-12-12T13:15+01:00",
@@ -23291,7 +23293,8 @@
   "question_n": 3,
   "sujet": "12 déc. 1901, Marconi reçoit le 1er signal radio transatlantique (lettre S, Poldhu → Signal Hill) : le message = la lettre S",
   "posty_post_id": "p0mxkdz5onh432h24wi",
-  "posty_media_id": "med0mxkdypuzueofnmy9o"
+  "posty_media_id": "med0mxkdypuzueofnmy9o",
+  "controle": "2026-12-12 17:19 (routine Défi) : toujours programmé pour 17h32, livraison pending IG/TikTok"
  },
  {
   "date": "2026-12-12T13:15+01:00",
@@ -23335,7 +23338,8 @@
   "question_n": 4,
   "sujet": "12 déc. 1901, Marconi reçoit le 1er signal radio transatlantique (lettre S, Poldhu → Signal Hill) : l'antenne = un cerf-volant",
   "posty_post_id": "p0mxkdz5onh432h24wi",
-  "posty_media_id": "med0mxkdypuzueofnmy9o"
+  "posty_media_id": "med0mxkdypuzueofnmy9o",
+  "controle": "2026-12-12 17:19 (routine Défi) : toujours programmé pour 17h32, livraison pending IG/TikTok"
  },
  {
   "date": "2026-12-12T13:15+01:00",
@@ -23379,7 +23383,8 @@
   "question_n": 5,
   "sujet": "12 déc. 1901, Marconi reçoit le 1er signal radio transatlantique (lettre S, Poldhu → Signal Hill) : la distance = plus de 3 000 km",
   "posty_post_id": "p0mxkdz5onh432h24wi",
-  "posty_media_id": "med0mxkdypuzueofnmy9o"
+  "posty_media_id": "med0mxkdypuzueofnmy9o",
+  "controle": "2026-12-12 17:19 (routine Défi) : toujours programmé pour 17h32, livraison pending IG/TikTok"
  },
  {
   "date": "2026-12-12T13:15+01:00",
@@ -23423,6 +23428,123 @@
   "question_n": 6,
   "sujet": "12 déc. 1901, Marconi reçoit le 1er signal radio transatlantique (lettre S, Poldhu → Signal Hill) : aujourd'hui = radio, wifi, GPS",
   "posty_post_id": "p0mxkdz5onh432h24wi",
-  "posty_media_id": "med0mxkdypuzueofnmy9o"
+  "posty_media_id": "med0mxkdypuzueofnmy9o",
+  "controle": "2026-12-12 17:19 (routine Défi) : toujours programmé pour 17h32, livraison pending IG/TikTok"
+ },
+ {
+  "date": "2026-12-12T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "serie",
+  "format": "Défi de la Ligue",
+  "hook": "Le défi n°4 vient du bac.\nTu le trouves ?",
+  "fichier": "reels/2026-12-12-defi.mp4",
+  "couverture": "reels/2026-12-12-defi-cover.jpg",
+  "heure_publication": "22",
+  "publie_a": "2026-12-12T22:59:00+01:00",
+  "statut": "a_programmer",
+  "cover_banque": "stopwatch",
+  "duree_s": 74.7,
+  "voix_off": true,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "conformite": "OK",
+  "remarque": "Openverse en 429 : toutes les images viennent de la banque maison (lungs, uk-flag, quill-ink, graph-paper). 1er rendu refait : la flèche du badge s'affichait en carré.",
+  "question_n": 1,
+  "niveau": "3e",
+  "matiere": "SVT",
+  "sujet": "échanges gazeux dans les poumons : au niveau des alvéoles pulmonaires (O2 → sang, CO2 → air)",
+  "question": "Où se font les échanges\nde gaz dans les poumons ?",
+  "source": "programme de SVT cycle 4 (respiration, échanges gazeux) ; vérifié : alvéoles pulmonaires",
+  "banque": "lungs"
+ },
+ {
+  "date": "2026-12-12T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "serie",
+  "format": "Défi de la Ligue",
+  "hook": "Le défi n°4 vient du bac.\nTu le trouves ?",
+  "fichier": "reels/2026-12-12-defi.mp4",
+  "couverture": "reels/2026-12-12-defi-cover.jpg",
+  "heure_publication": "22",
+  "publie_a": "2026-12-12T22:59:00+01:00",
+  "statut": "a_programmer",
+  "cover_banque": "stopwatch",
+  "duree_s": 74.7,
+  "voix_off": true,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "conformite": "OK",
+  "remarque": "Openverse en 429 : toutes les images viennent de la banque maison (lungs, uk-flag, quill-ink, graph-paper). 1er rendu refait : la flèche du badge s'affichait en carré.",
+  "question_n": 2,
+  "niveau": "2de",
+  "matiere": "anglais",
+  "sujet": "prétérit de to catch : caught (catch, caught, caught)",
+  "question": "Prétérit\nde « to catch » ?",
+  "source": "liste des verbes irréguliers anglais (Cambridge Dictionary : catch, caught, caught)",
+  "banque": "uk-flag"
+ },
+ {
+  "date": "2026-12-12T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "serie",
+  "format": "Défi de la Ligue",
+  "hook": "Le défi n°4 vient du bac.\nTu le trouves ?",
+  "fichier": "reels/2026-12-12-defi.mp4",
+  "couverture": "reels/2026-12-12-defi-cover.jpg",
+  "heure_publication": "22",
+  "publie_a": "2026-12-12T22:59:00+01:00",
+  "statut": "a_programmer",
+  "cover_banque": "stopwatch",
+  "duree_s": 74.7,
+  "voix_off": true,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "conformite": "OK",
+  "remarque": "Openverse en 429 : toutes les images viennent de la banque maison (lungs, uk-flag, quill-ink, graph-paper). 1er rendu refait : la flèche du badge s'affichait en carré.",
+  "question_n": 3,
+  "niveau": "1re",
+  "matiere": "français",
+  "sujet": "Alcools (1913) : recueil de Guillaume Apollinaire (« Zone », « Le Pont Mirabeau »)",
+  "question": "Qui a écrit le recueil\n« Alcools » (1913) ?",
+  "source": "BnF / Larousse : Alcools, Guillaume Apollinaire, Mercure de France, 1913",
+  "banque": "quill-ink"
+ },
+ {
+  "date": "2026-12-12T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "serie",
+  "format": "Défi de la Ligue",
+  "hook": "Le défi n°4 vient du bac.\nTu le trouves ?",
+  "fichier": "reels/2026-12-12-defi.mp4",
+  "couverture": "reels/2026-12-12-defi-cover.jpg",
+  "heure_publication": "22",
+  "publie_a": "2026-12-12T22:59:00+01:00",
+  "statut": "a_programmer",
+  "cover_banque": "stopwatch",
+  "duree_s": 74.7,
+  "voix_off": true,
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "conformite": "OK",
+  "remarque": "Openverse en 429 : toutes les images viennent de la banque maison (lungs, uk-flag, quill-ink, graph-paper). 1er rendu refait : la flèche du badge s'affichait en carré.",
+  "question_n": 4,
+  "niveau": "Terminale",
+  "matiere": "maths",
+  "sujet": "intégrale de 0 à π de sin(x) dx = 2 ([-cos x] de 0 à π = 1 + 1)",
+  "question": "Intégrale de 0 à π\nde sin(x) dx ?",
+  "source": "programme de Terminale spé maths (calcul intégral) ; vérif : -cos(π) + cos(0) = 1 + 1 = 2",
+  "banque": "graph-paper"
  }
 ]
