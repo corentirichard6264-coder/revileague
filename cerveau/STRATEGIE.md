@@ -168,3 +168,10 @@ _(propositions de Léo : nouvelles entrées de FAQ, sujets demandés, changement
 - Quiz et « ce jour-là » : 200 à 400 impressions, 0 commentaire. Commentaires sur 7 jours : 5 le 6/12, 0 ensuite.
 - Aujourd'hui (12/12) : 372 impressions en cours, 0 commentaire. Rien à traiter.
 - Idée : les posts ciblant une classe avec une date officielle « garde-la » restent le seul format qui sort du lot.
+
+## Analyse du 13/12/2026 à 20h (7 derniers jours, Instagram)
+- Compte : 37 abonnés (31 la semaine d'avant), 10 806 impressions (3 442), 9 270 comptes touchés, 388 engagements, 122 enregistrements, 0 clic, 48 posts.
+- « J-190 bac de français » (6/12) reste n°1 : 5 610 impressions, 115 likes, 50 partages, 86 enregistrements, 3 commentaires. Ensuite J-187 Parcoursup 1 081, recensement J-185 365, J-186 maths anticipées 250, défi n°4 226.
+- Impressions par jour : 3 123, 3 041, 423, 904, 1 245, 799, 530 (12/12), 741 aujourd'hui (en cours). Plateau 400-800 hors pic.
+- 1 commentaire aujourd'hui (@bk.nn02, 7/8 sur le quiz du matin), réponse publiée à 11h. Aucun autre : 8 fils récents relus, dont le défi PILE de 18h (0 commentaire à ce stade).
+- Constat inchangé : seules les dates officielles ciblant une classe sont partagées/enregistrées ; les CTA mot-clé engagent peu.
