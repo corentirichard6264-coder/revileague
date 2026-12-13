@@ -23593,7 +23593,7 @@
   "couverture": "reels/2026-12-13-quiz-cover.jpg",
   "heure_publication": "7",
   "publie_a": "2026-12-13T07:30:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "books-stack",
   "duree_s": 102.7,
   "voix_off": true,
@@ -23613,7 +23613,27 @@
   "question": "Combien de zéros\ndans un million ?",
   "source": "1 million = 10 puissance 6",
   "banque": "abacus",
-  "image_query": "abacus"
+  "image_query": "abacus",
+  "reseaux": {
+   "instagram": {
+    "statut": "delivered",
+    "lien": "https://www.instagram.com/reel/Dg4OJ9yB5k-/"
+   },
+   "tiktok": {
+    "statut": "delivered",
+    "id": "v_pub_url~v2-1.7718672382721820674"
+   },
+   "youtube": {
+    "statut": "delivered",
+    "lien": "https://www.youtube.com/watch?v=ifiICKe1qCA"
+   }
+  },
+  "controle": {
+   "verifie_a": "2026-12-13T09:16+01:00",
+   "instagram": "delivered",
+   "tiktok": "delivered",
+   "youtube": "delivered (public, ifiICKe1qCA)"
+  }
  },
  {
   "date": "2026-12-13T06:13+01:00",
@@ -23625,7 +23645,7 @@
   "couverture": "reels/2026-12-13-quiz-cover.jpg",
   "heure_publication": "7",
   "publie_a": "2026-12-13T07:30:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "books-stack",
   "duree_s": 102.7,
   "voix_off": true,
@@ -23645,7 +23665,27 @@
   "question": "En grandissant,\nle têtard devient…",
   "source": "programme SVT cycle 3 (développement des animaux)",
   "banque": "frog",
-  "image_query": "frog pond"
+  "image_query": "frog pond",
+  "reseaux": {
+   "instagram": {
+    "statut": "delivered",
+    "lien": "https://www.instagram.com/reel/Dg4OJ9yB5k-/"
+   },
+   "tiktok": {
+    "statut": "delivered",
+    "id": "v_pub_url~v2-1.7718672382721820674"
+   },
+   "youtube": {
+    "statut": "delivered",
+    "lien": "https://www.youtube.com/watch?v=ifiICKe1qCA"
+   }
+  },
+  "controle": {
+   "verifie_a": "2026-12-13T09:16+01:00",
+   "instagram": "delivered",
+   "tiktok": "delivered",
+   "youtube": "delivered (public, ifiICKe1qCA)"
+  }
  },
  {
   "date": "2026-12-13T06:13+01:00",
@@ -23657,7 +23697,7 @@
   "couverture": "reels/2026-12-13-quiz-cover.jpg",
   "heure_publication": "7",
   "publie_a": "2026-12-13T07:30:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "books-stack",
   "duree_s": 102.7,
   "voix_off": true,
@@ -23677,7 +23717,27 @@
   "question": "Qui a écrit\n« Le Malade imaginaire » ?",
   "source": "Larousse / Comédie-Française : Le Malade imaginaire, 1673, dernière pièce de Molière",
   "banque": "masks-theater",
-  "image_query": "theater masks"
+  "image_query": "theater masks",
+  "reseaux": {
+   "instagram": {
+    "statut": "delivered",
+    "lien": "https://www.instagram.com/reel/Dg4OJ9yB5k-/"
+   },
+   "tiktok": {
+    "statut": "delivered",
+    "id": "v_pub_url~v2-1.7718672382721820674"
+   },
+   "youtube": {
+    "statut": "delivered",
+    "lien": "https://www.youtube.com/watch?v=ifiICKe1qCA"
+   }
+  },
+  "controle": {
+   "verifie_a": "2026-12-13T09:16+01:00",
+   "instagram": "delivered",
+   "tiktok": "delivered",
+   "youtube": "delivered (public, ifiICKe1qCA)"
+  }
  },
  {
   "date": "2026-12-13T06:13+01:00",
@@ -23689,7 +23749,7 @@
   "couverture": "reels/2026-12-13-quiz-cover.jpg",
   "heure_publication": "7",
   "publie_a": "2026-12-13T07:30:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "books-stack",
   "duree_s": 102.7,
   "voix_off": true,
@@ -23709,7 +23769,27 @@
   "question": "Qui naviguait\nsur des drakkars ?",
   "source": "Larousse : Vikings, navires dits drakkars",
   "banque": "viking-ship",
-  "image_query": "viking ship"
+  "image_query": "viking ship",
+  "reseaux": {
+   "instagram": {
+    "statut": "delivered",
+    "lien": "https://www.instagram.com/reel/Dg4OJ9yB5k-/"
+   },
+   "tiktok": {
+    "statut": "delivered",
+    "id": "v_pub_url~v2-1.7718672382721820674"
+   },
+   "youtube": {
+    "statut": "delivered",
+    "lien": "https://www.youtube.com/watch?v=ifiICKe1qCA"
+   }
+  },
+  "controle": {
+   "verifie_a": "2026-12-13T09:16+01:00",
+   "instagram": "delivered",
+   "tiktok": "delivered",
+   "youtube": "delivered (public, ifiICKe1qCA)"
+  }
  },
  {
   "date": "2026-12-13T06:13+01:00",
@@ -23721,7 +23801,7 @@
   "couverture": "reels/2026-12-13-quiz-cover.jpg",
   "heure_publication": "7",
   "publie_a": "2026-12-13T07:30:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "books-stack",
   "duree_s": 102.7,
   "voix_off": true,
@@ -23741,7 +23821,27 @@
   "question": "« Bibliothèque »\nen anglais ?",
   "source": "dictionnaire Larousse/Collins",
   "banque": "library",
-  "image_query": "library bookshelves"
+  "image_query": "library bookshelves",
+  "reseaux": {
+   "instagram": {
+    "statut": "delivered",
+    "lien": "https://www.instagram.com/reel/Dg4OJ9yB5k-/"
+   },
+   "tiktok": {
+    "statut": "delivered",
+    "id": "v_pub_url~v2-1.7718672382721820674"
+   },
+   "youtube": {
+    "statut": "delivered",
+    "lien": "https://www.youtube.com/watch?v=ifiICKe1qCA"
+   }
+  },
+  "controle": {
+   "verifie_a": "2026-12-13T09:16+01:00",
+   "instagram": "delivered",
+   "tiktok": "delivered",
+   "youtube": "delivered (public, ifiICKe1qCA)"
+  }
  },
  {
   "date": "2026-12-13T06:13+01:00",
@@ -23753,7 +23853,7 @@
   "couverture": "reels/2026-12-13-quiz-cover.jpg",
   "heure_publication": "7",
   "publie_a": "2026-12-13T07:30:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "books-stack",
   "duree_s": 102.7,
   "voix_off": true,
@@ -23773,7 +23873,27 @@
   "question": "Quel appareil mesure\nune tension électrique ?",
   "source": "programme de physique cycle 4 (électricité)",
   "image": "Openverse CC0 (rawpixel) via image_query « electric circuit »",
-  "image_query": "electric circuit"
+  "image_query": "electric circuit",
+  "reseaux": {
+   "instagram": {
+    "statut": "delivered",
+    "lien": "https://www.instagram.com/reel/Dg4OJ9yB5k-/"
+   },
+   "tiktok": {
+    "statut": "delivered",
+    "id": "v_pub_url~v2-1.7718672382721820674"
+   },
+   "youtube": {
+    "statut": "delivered",
+    "lien": "https://www.youtube.com/watch?v=ifiICKe1qCA"
+   }
+  },
+  "controle": {
+   "verifie_a": "2026-12-13T09:16+01:00",
+   "instagram": "delivered",
+   "tiktok": "delivered",
+   "youtube": "delivered (public, ifiICKe1qCA)"
+  }
  },
  {
   "date": "2026-12-13T06:13+01:00",
@@ -23785,7 +23905,7 @@
   "couverture": "reels/2026-12-13-quiz-cover.jpg",
   "heure_publication": "7",
   "publie_a": "2026-12-13T07:30:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "books-stack",
   "duree_s": 102.7,
   "voix_off": true,
@@ -23805,7 +23925,27 @@
   "question": "Quelles cellules\nfabriquent les anticorps ?",
   "source": "programme SVT cycle 4 (immunité)",
   "banque": "blood-cells",
-  "image_query": "blood cells microscope"
+  "image_query": "blood cells microscope",
+  "reseaux": {
+   "instagram": {
+    "statut": "delivered",
+    "lien": "https://www.instagram.com/reel/Dg4OJ9yB5k-/"
+   },
+   "tiktok": {
+    "statut": "delivered",
+    "id": "v_pub_url~v2-1.7718672382721820674"
+   },
+   "youtube": {
+    "statut": "delivered",
+    "lien": "https://www.youtube.com/watch?v=ifiICKe1qCA"
+   }
+  },
+  "controle": {
+   "verifie_a": "2026-12-13T09:16+01:00",
+   "instagram": "delivered",
+   "tiktok": "delivered",
+   "youtube": "delivered (public, ifiICKe1qCA)"
+  }
  },
  {
   "date": "2026-12-13T06:13+01:00",
@@ -23817,7 +23957,7 @@
   "couverture": "reels/2026-12-13-quiz-cover.jpg",
   "heure_publication": "7",
   "publie_a": "2026-12-13T07:30:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "cover_banque": "books-stack",
   "duree_s": 102.7,
   "voix_off": true,
@@ -23837,7 +23977,27 @@
   "question": "On double le côté\nd'un carré. Son aire est…",
   "source": "calcul : (2c)² = 4c²",
   "banque": "geometry-tools",
-  "image_query": "geometry ruler compass"
+  "image_query": "geometry ruler compass",
+  "reseaux": {
+   "instagram": {
+    "statut": "delivered",
+    "lien": "https://www.instagram.com/reel/Dg4OJ9yB5k-/"
+   },
+   "tiktok": {
+    "statut": "delivered",
+    "id": "v_pub_url~v2-1.7718672382721820674"
+   },
+   "youtube": {
+    "statut": "delivered",
+    "lien": "https://www.youtube.com/watch?v=ifiICKe1qCA"
+   }
+  },
+  "controle": {
+   "verifie_a": "2026-12-13T09:16+01:00",
+   "instagram": "delivered",
+   "tiktok": "delivered",
+   "youtube": "delivered (public, ifiICKe1qCA)"
+  }
  },
  {
   "date": "2026-12-13T09:15+01:00",
@@ -23871,7 +24031,13 @@
   "compte_a_rebours": "J-193 avant le brevet",
   "conformite": "OK",
   "question_n": 1,
-  "sujet": "Calendrier de 3e 2026-2027 (Noël 19 déc., rentrée 4 janv., hiver C 6 févr./A 13/B 20, printemps C 3 avr./A 10/B 17, brevet 24-25-28 juin, été 3 juil.) : Noël = sam. 19 décembre"
+  "sujet": "Calendrier de 3e 2026-2027 (Noël 19 déc., rentrée 4 janv., hiver C 6 févr./A 13/B 20, printemps C 3 avr./A 10/B 17, brevet 24-25-28 juin, été 3 juil.) : Noël = sam. 19 décembre",
+  "posty_post_id": "p0mxlkwv26dvg1qc8bb",
+  "posty_media_id": "med0mxlkwamf2ldy7f170",
+  "controle": {
+   "verifie_a": "2026-12-13T09:26+01:00",
+   "statut": "scheduled (10h01, livraison pending)"
+  }
  },
  {
   "date": "2026-12-13T09:15+01:00",
@@ -23905,7 +24071,13 @@
   "compte_a_rebours": "J-193 avant le brevet",
   "conformite": "OK",
   "question_n": 2,
-  "sujet": "Calendrier de 3e 2026-2027 (Noël 19 déc., rentrée 4 janv., hiver C 6 févr./A 13/B 20, printemps C 3 avr./A 10/B 17, brevet 24-25-28 juin, été 3 juil.) : rentrée = lun. 4 janvier"
+  "sujet": "Calendrier de 3e 2026-2027 (Noël 19 déc., rentrée 4 janv., hiver C 6 févr./A 13/B 20, printemps C 3 avr./A 10/B 17, brevet 24-25-28 juin, été 3 juil.) : rentrée = lun. 4 janvier",
+  "posty_post_id": "p0mxlkwv26dvg1qc8bb",
+  "posty_media_id": "med0mxlkwamf2ldy7f170",
+  "controle": {
+   "verifie_a": "2026-12-13T09:26+01:00",
+   "statut": "scheduled (10h01, livraison pending)"
+  }
  },
  {
   "date": "2026-12-13T09:15+01:00",
@@ -23939,7 +24111,13 @@
   "compte_a_rebours": "J-193 avant le brevet",
   "conformite": "OK",
   "question_n": 3,
-  "sujet": "Calendrier de 3e 2026-2027 (Noël 19 déc., rentrée 4 janv., hiver C 6 févr./A 13/B 20, printemps C 3 avr./A 10/B 17, brevet 24-25-28 juin, été 3 juil.) : hiver = dès le 6 février"
+  "sujet": "Calendrier de 3e 2026-2027 (Noël 19 déc., rentrée 4 janv., hiver C 6 févr./A 13/B 20, printemps C 3 avr./A 10/B 17, brevet 24-25-28 juin, été 3 juil.) : hiver = dès le 6 février",
+  "posty_post_id": "p0mxlkwv26dvg1qc8bb",
+  "posty_media_id": "med0mxlkwamf2ldy7f170",
+  "controle": {
+   "verifie_a": "2026-12-13T09:26+01:00",
+   "statut": "scheduled (10h01, livraison pending)"
+  }
  },
  {
   "date": "2026-12-13T09:15+01:00",
@@ -23973,7 +24151,13 @@
   "compte_a_rebours": "J-193 avant le brevet",
   "conformite": "OK",
   "question_n": 4,
-  "sujet": "Calendrier de 3e 2026-2027 (Noël 19 déc., rentrée 4 janv., hiver C 6 févr./A 13/B 20, printemps C 3 avr./A 10/B 17, brevet 24-25-28 juin, été 3 juil.) : printemps = dès le 3 avril"
+  "sujet": "Calendrier de 3e 2026-2027 (Noël 19 déc., rentrée 4 janv., hiver C 6 févr./A 13/B 20, printemps C 3 avr./A 10/B 17, brevet 24-25-28 juin, été 3 juil.) : printemps = dès le 3 avril",
+  "posty_post_id": "p0mxlkwv26dvg1qc8bb",
+  "posty_media_id": "med0mxlkwamf2ldy7f170",
+  "controle": {
+   "verifie_a": "2026-12-13T09:26+01:00",
+   "statut": "scheduled (10h01, livraison pending)"
+  }
  },
  {
   "date": "2026-12-13T09:15+01:00",
@@ -24007,7 +24191,13 @@
   "compte_a_rebours": "J-193 avant le brevet",
   "conformite": "OK",
   "question_n": 5,
-  "sujet": "Calendrier de 3e 2026-2027 (Noël 19 déc., rentrée 4 janv., hiver C 6 févr./A 13/B 20, printemps C 3 avr./A 10/B 17, brevet 24-25-28 juin, été 3 juil.) : brevet = 24, 25 et 28 juin"
+  "sujet": "Calendrier de 3e 2026-2027 (Noël 19 déc., rentrée 4 janv., hiver C 6 févr./A 13/B 20, printemps C 3 avr./A 10/B 17, brevet 24-25-28 juin, été 3 juil.) : brevet = 24, 25 et 28 juin",
+  "posty_post_id": "p0mxlkwv26dvg1qc8bb",
+  "posty_media_id": "med0mxlkwamf2ldy7f170",
+  "controle": {
+   "verifie_a": "2026-12-13T09:26+01:00",
+   "statut": "scheduled (10h01, livraison pending)"
+  }
  },
  {
   "date": "2026-12-13T09:15+01:00",
@@ -24041,6 +24231,12 @@
   "compte_a_rebours": "J-193 avant le brevet",
   "conformite": "OK",
   "question_n": 6,
-  "sujet": "Calendrier de 3e 2026-2027 (Noël 19 déc., rentrée 4 janv., hiver C 6 févr./A 13/B 20, printemps C 3 avr./A 10/B 17, brevet 24-25-28 juin, été 3 juil.) : été = sam. 3 juillet"
+  "sujet": "Calendrier de 3e 2026-2027 (Noël 19 déc., rentrée 4 janv., hiver C 6 févr./A 13/B 20, printemps C 3 avr./A 10/B 17, brevet 24-25-28 juin, été 3 juil.) : été = sam. 3 juillet",
+  "posty_post_id": "p0mxlkwv26dvg1qc8bb",
+  "posty_media_id": "med0mxlkwamf2ldy7f170",
+  "controle": {
+   "verifie_a": "2026-12-13T09:26+01:00",
+   "statut": "scheduled (10h01, livraison pending)"
+  }
  }
 ]
