@@ -6,19 +6,20 @@
     "17959282623323296",
     "18127287430913508",
     "17929886271202067",
-    "18661231180052961"
+    "18661231180052961",
+    "18028358510714514"
   ],
   "story_en_attente": {
-    "date": "2026-12-12",
-    "badge": "5e • Géographie",
-    "question": "Quelle est la capitale\ndes États-Unis ?",
+    "date": "2026-12-13",
+    "badge": "6e • Physique-chimie",
+    "question": "Quelle est la formule\nchimique de l'eau ?",
     "options": [
-      "Miami",
-      "Washington",
-      "Boston"
+      "CO2",
+      "H2O",
+      "O2"
     ],
-    "reponse": "Washington",
-    "explication": "Washington D.C. est la capitale\nfédérale des États-Unis,\npas New York."
+    "reponse": "H2O",
+    "explication": "L'eau contient 2 atomes d'hydrogène\net 1 atome d'oxygène : H2O."
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -41,6 +42,7 @@
     "surnom Roi-Soleil (Louis XIV)",
     "racine carrée de 81 (9)",
     "organe de la respiration (poumons)",
-    "capitale des États-Unis (Washington)"
+    "capitale des États-Unis (Washington)",
+    "formule chimique de l'eau (H2O)"
   ]
 }
