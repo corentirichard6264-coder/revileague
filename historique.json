@@ -25606,7 +25606,7 @@
   "cover_banque": "exam-hall",
   "heure_publication": "21",
   "publie_a": "2026-12-14T21:59:00+01:00",
-  "statut": "programmé",
+  "statut": "scheduled",
   "duree_s": 87.5,
   "voix_off": true,
   "reseaux_programmes": [
@@ -25621,7 +25621,9 @@
   "sujet": "prétérit de to choose : chose (choose, chose, chosen)",
   "question": "Prétérit de « to choose » ?",
   "source": "verbes irréguliers anglais (choose, chose, chosen)",
-  "image": "banque uk-flag"
+  "image": "banque uk-flag",
+  "posty_post_id": "p0mxnhd8l9bim5j72jt",
+  "posty_media_id": "med0mxnhcrs02bj99lwsk"
  },
  {
   "date": "2026-12-14T17:15+01:00",
@@ -25636,7 +25638,7 @@
   "cover_banque": "exam-hall",
   "heure_publication": "21",
   "publie_a": "2026-12-14T21:59:00+01:00",
-  "statut": "programmé",
+  "statut": "scheduled",
   "duree_s": 87.5,
   "voix_off": true,
   "reseaux_programmes": [
@@ -25651,7 +25653,9 @@
   "sujet": "auteur du roman Bel-Ami (Guy de Maupassant, 1885)",
   "question": "Qui a écrit le roman « Bel-Ami » (1885) ?",
   "source": "Maupassant, Bel-Ami, 1885 (BnF / Larousse)",
-  "image": "banque manuscript"
+  "image": "banque manuscript",
+  "posty_post_id": "p0mxnhd8l9bim5j72jt",
+  "posty_media_id": "med0mxnhcrs02bj99lwsk"
  },
  {
   "date": "2026-12-14T17:15+01:00",
@@ -25666,7 +25670,7 @@
   "cover_banque": "exam-hall",
   "heure_publication": "21",
   "publie_a": "2026-12-14T21:59:00+01:00",
-  "statut": "programmé",
+  "statut": "scheduled",
   "duree_s": 87.5,
   "voix_off": true,
   "reseaux_programmes": [
@@ -25681,7 +25685,9 @@
   "sujet": "traité de Rome : création de la CEE le 25 mars 1957 (CECA 1951, Maastricht 1992)",
   "question": "Le traité de Rome crée la CEE en…",
   "source": "traités de Rome signés le 25/03/1957 (CEE + Euratom) ; CECA : traité de Paris 1951 ; Maastricht 1992",
-  "image": "Openverse/rawpixel gravure du Capitole de Rome (domaine public)"
+  "image": "Openverse/rawpixel gravure du Capitole de Rome (domaine public)",
+  "posty_post_id": "p0mxnhd8l9bim5j72jt",
+  "posty_media_id": "med0mxnhcrs02bj99lwsk"
  },
  {
   "date": "2026-12-14T17:15+01:00",
@@ -25696,7 +25702,7 @@
   "cover_banque": "exam-hall",
   "heure_publication": "21",
   "publie_a": "2026-12-14T21:59:00+01:00",
-  "statut": "programmé",
+  "statut": "scheduled",
   "duree_s": 87.5,
   "voix_off": true,
   "reseaux_programmes": [
@@ -25711,6 +25717,8 @@
   "sujet": "primitive de 1/x² pour x > 0 : -1/x (-2/x³ = dérivée)",
   "question": "Une primitive de 1/x² pour x > 0 ?",
   "source": "programme Tle spé maths ; vérif : (-1/x)' = 1/x²",
-  "image": "banque graph-paper"
+  "image": "banque graph-paper",
+  "posty_post_id": "p0mxnhd8l9bim5j72jt",
+  "posty_media_id": "med0mxnhcrs02bj99lwsk"
  }
 ]
