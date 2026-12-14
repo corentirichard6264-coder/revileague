@@ -175,3 +175,10 @@ _(propositions de Léo : nouvelles entrées de FAQ, sujets demandés, changement
 - Impressions par jour : 3 123, 3 041, 423, 904, 1 245, 799, 530 (12/12), 741 aujourd'hui (en cours). Plateau 400-800 hors pic.
 - 1 commentaire aujourd'hui (@bk.nn02, 7/8 sur le quiz du matin), réponse publiée à 11h. Aucun autre : 8 fils récents relus, dont le défi PILE de 18h (0 commentaire à ce stade).
 - Constat inchangé : seules les dates officielles ciblant une classe sont partagées/enregistrées ; les CTA mot-clé engagent peu.
+
+## Analyse du 14/12/2026 à 20h (7 derniers jours, Instagram)
+- Compte : 37 abonnés (31 la semaine d'avant), 8 906 impressions (5 995), 7 671 comptes touchés, 283 engagements, 89 enregistrements, 0 clic, 47 posts.
+- Top : J-190 bac de français (6/12) 2 887 impressions sur la fenêtre, 26 partages, 51 enregistrements ; J-187 Parcoursup 1 085 ; le défi « PILE » du 13/12 à 18h : 971 impressions mais 0 enregistrement et 0 commentaire ; recensement J-185 : 365.
+- Impressions par jour : 3 041, 423, 904, 1 245, 799, 530, 874 (13/12), 1 090 aujourd'hui (en cours). Plateau 500-1 200 hors pic du 6-7/12.
+- Commentaires : 2 sur 7 jours (dont le 7/8 de @bk.nn02, réponse publiée le 13/12). Aucun nouveau aujourd'hui : 12 fils relus.
+- Constat inchangé : seules les dates officielles ciblant une classe sont enregistrées/partagées ; les quiz à mot-clé engagent peu.
