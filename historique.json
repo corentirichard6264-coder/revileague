@@ -24764,7 +24764,8 @@
   "sujet": "minutes dans 1 h 30 : 90",
   "question": "Combien de minutes\ndans 1 h 30 ?",
   "source": "1 h = 60 min",
-  "image": "banque clock"
+  "image": "banque clock",
+  "controle": "2026-12-14 09:26 (routine Info actu) : programmé pour 09:54, envoi en attente sur Instagram, TikTok et YouTube (pas encore l'heure)"
  },
  {
   "date": "2026-12-14T06:13+01:00",
@@ -24797,7 +24798,8 @@
   "sujet": "« chaise » en anglais : chair (bed = lit)",
   "question": "« Chaise »\nen anglais ?",
   "source": "vocabulaire anglais cycle 3",
-  "image": "https://commons.wikimedia.org/wiki/File:Antique_Wooden_Chair_from_Bharat.jpg (CC0)"
+  "image": "https://commons.wikimedia.org/wiki/File:Antique_Wooden_Chair_from_Bharat.jpg (CC0)",
+  "controle": "2026-12-14 09:26 (routine Info actu) : programmé pour 09:54, envoi en attente sur Instagram, TikTok et YouTube (pas encore l'heure)"
  },
  {
   "date": "2026-12-14T06:13+01:00",
@@ -24830,7 +24832,8 @@
   "sujet": "mammifère parmi pigeon, chauve-souris, papillon : la chauve-souris (allaite ses petits)",
   "question": "Lequel est\nun mammifère ?",
   "source": "programme SVT cycle 3 (classification du vivant)",
-  "image": "banque lion"
+  "image": "banque lion",
+  "controle": "2026-12-14 09:26 (routine Info actu) : programmé pour 09:54, envoi en attente sur Instagram, TikTok et YouTube (pas encore l'heure)"
  },
  {
   "date": "2026-12-14T06:13+01:00",
@@ -24863,7 +24866,8 @@
   "sujet": "capitale de la Suisse : Berne (ville fédérale ; pas Genève ni Zurich)",
   "question": "Quelle est la capitale\nde la Suisse ?",
   "source": "admin.ch (Berne, ville fédérale)",
-  "image": "https://commons.wikimedia.org/wiki/File:Federal_Palace_of_Switzerland_Bundeshaus_im_Bern_by_Robbie_Conceptuel.png (CC0)"
+  "image": "https://commons.wikimedia.org/wiki/File:Federal_Palace_of_Switzerland_Bundeshaus_im_Bern_by_Robbie_Conceptuel.png (CC0)",
+  "controle": "2026-12-14 09:26 (routine Info actu) : programmé pour 09:54, envoi en attente sur Instagram, TikTok et YouTube (pas encore l'heure)"
  },
  {
   "date": "2026-12-14T06:13+01:00",
@@ -24896,7 +24900,8 @@
   "sujet": "passé simple de voir : il vit",
   "question": "Passé simple de voir :\nil…",
   "source": "conjugaison (Bescherelle)",
-  "image": "banque open-book"
+  "image": "banque open-book",
+  "controle": "2026-12-14 09:26 (routine Info actu) : programmé pour 09:54, envoi en attente sur Instagram, TikTok et YouTube (pas encore l'heure)"
  },
  {
   "date": "2026-12-14T06:13+01:00",
@@ -24929,7 +24934,8 @@
   "sujet": "Jeanne d'Arc fait sacrer Charles VII à Reims (17 juillet 1429)",
   "question": "Quel roi Jeanne d'Arc\nfait-elle sacrer à Reims ?",
   "source": "programme d'histoire de 5e ; sacre de Charles VII, Reims, 17 juillet 1429",
-  "image": "https://commons.wikimedia.org/wiki/File:Reims-_West_Facade_of_the_Cathedral_I_(SM_stf64).png (PDM, recadré)"
+  "image": "https://commons.wikimedia.org/wiki/File:Reims-_West_Facade_of_the_Cathedral_I_(SM_stf64).png (PDM, recadré)",
+  "controle": "2026-12-14 09:26 (routine Info actu) : programmé pour 09:54, envoi en attente sur Instagram, TikTok et YouTube (pas encore l'heure)"
  },
  {
   "date": "2026-12-14T06:13+01:00",
@@ -24962,7 +24968,8 @@
   "sujet": "unité de la pression : le pascal (Pa ; hectopascal en météo)",
   "question": "Unité de mesure\nd'une pression ?",
   "source": "Système international d'unités (pascal)",
-  "image": "https://live.staticflickr.com/189/454150754_e7a4560629_b.jpg (Openverse CC0/PDM, baromètre ancien)"
+  "image": "https://live.staticflickr.com/189/454150754_e7a4560629_b.jpg (Openverse CC0/PDM, baromètre ancien)",
+  "controle": "2026-12-14 09:26 (routine Info actu) : programmé pour 09:54, envoi en attente sur Instagram, TikTok et YouTube (pas encore l'heure)"
  },
  {
   "date": "2026-12-14T06:13+01:00",
@@ -24995,6 +25002,247 @@
   "sujet": "nombre de diagonales d'un hexagone : 9 (n(n-3)/2 = 6 × 3 ÷ 2)",
   "question": "Combien de diagonales\na un hexagone ?",
   "source": "formule n(n-3)/2",
-  "image": "banque honeycomb"
+  "image": "banque honeycomb",
+  "controle": "2026-12-14 09:26 (routine Info actu) : programmé pour 09:54, envoi en attente sur Instagram, TikTok et YouTube (pas encore l'heure)"
+ },
+ {
+  "date": "2026-12-14T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "Tle",
+  "matiere": "orientation / Parcoursup",
+  "hook": "Terminales, J-3 :\nParcoursup ouvre\nla carte des formations",
+  "stamp": "À VENIR",
+  "source": "parcoursup.gouv.fr, « Calendrier de Terminale 2026-2027 » (MEN, septembre 2026, PDF relu le 14/12/2026) ; service-public.gouv.fr actualité A17923 du 02/11/2026 (relue le 14/12/2026)",
+  "sources": [
+   "https://www.parcoursup.gouv.fr/sites/default/files/database/documents/2026-11/calendrier-terminale-2026-2027-1189.pdf",
+   "https://www.service-public.gouv.fr/particuliers/actualites/A17923"
+  ],
+  "fichier": "reels/2026-12-14-actu.mp4",
+  "couverture": "reels/2026-12-14-actu-cover.jpg",
+  "cover_text": "Parcoursup 2027 :\nça ouvre jeudi",
+  "cover_banque": "study-desk",
+  "duree_s": 61.3,
+  "voix_off": true,
+  "idee": "I01",
+  "remarque": "Idée I01 de IDEES.md (score 10, fenêtre 14-17/12), sources relues le 14/12 et concordantes (17 déc. ouverture de la carte des formations 2027). Angle différent du post Terminale du 09/12 : tout le calendrier Parcoursup, de l'ouverture à la phase complémentaire (10 nouveaux vœux max). parcoursup.gouv.fr/calendrier en 403, PDF du calendrier lu. Openverse en 429 par moments ; photos Openverse (Flickr) : bibliothèque ancienne (personnages minuscules non reconnaissables), réveil + cahiers, amphithéâtre vide. Couverture : banque study-desk. Ligne source raccourcie (coupée au 1er rendu).",
+  "heure_publication": "11",
+  "publie_a": "2026-12-14T11:43:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote de Terminale",
+  "compte_a_rebours": "J-182 avant le bac",
+  "conformite": "OK",
+  "posty_post_id": "p0mxn0ddjushrio4avg",
+  "posty_media_id": "med0mxn0cu2t1j5zq7yto",
+  "question_n": 1,
+  "sujet": "Parcoursup 2027, carte des formations le 17 déc. et calendrier (vœux 18 janv.-11 mars, confirmation 1er avril, réponses 1er juin, complémentaire 10 juin) : jeudi 17 déc = carte des formations",
+  "question": "jeudi 17 déc",
+  "dit": "Jeudi 17 décembre, la carte des formations 2027 ouvre sur Parcoursup. Tu peux enfin découvrir l'offre de formations pour l'an prochain, bien avant de t'inscrire. C'est le moment de fouiller."
+ },
+ {
+  "date": "2026-12-14T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "Tle",
+  "matiere": "orientation / Parcoursup",
+  "hook": "Terminales, J-3 :\nParcoursup ouvre\nla carte des formations",
+  "stamp": "À VENIR",
+  "source": "parcoursup.gouv.fr, « Calendrier de Terminale 2026-2027 » (MEN, septembre 2026, PDF relu le 14/12/2026) ; service-public.gouv.fr actualité A17923 du 02/11/2026 (relue le 14/12/2026)",
+  "sources": [
+   "https://www.parcoursup.gouv.fr/sites/default/files/database/documents/2026-11/calendrier-terminale-2026-2027-1189.pdf",
+   "https://www.service-public.gouv.fr/particuliers/actualites/A17923"
+  ],
+  "fichier": "reels/2026-12-14-actu.mp4",
+  "couverture": "reels/2026-12-14-actu-cover.jpg",
+  "cover_text": "Parcoursup 2027 :\nça ouvre jeudi",
+  "cover_banque": "study-desk",
+  "duree_s": 61.3,
+  "voix_off": true,
+  "idee": "I01",
+  "remarque": "Idée I01 de IDEES.md (score 10, fenêtre 14-17/12), sources relues le 14/12 et concordantes (17 déc. ouverture de la carte des formations 2027). Angle différent du post Terminale du 09/12 : tout le calendrier Parcoursup, de l'ouverture à la phase complémentaire (10 nouveaux vœux max). parcoursup.gouv.fr/calendrier en 403, PDF du calendrier lu. Openverse en 429 par moments ; photos Openverse (Flickr) : bibliothèque ancienne (personnages minuscules non reconnaissables), réveil + cahiers, amphithéâtre vide. Couverture : banque study-desk. Ligne source raccourcie (coupée au 1er rendu).",
+  "heure_publication": "11",
+  "publie_a": "2026-12-14T11:43:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote de Terminale",
+  "compte_a_rebours": "J-182 avant le bac",
+  "conformite": "OK",
+  "posty_post_id": "p0mxn0ddjushrio4avg",
+  "posty_media_id": "med0mxn0cu2t1j5zq7yto",
+  "question_n": 2,
+  "sujet": "Parcoursup 2027, carte des formations le 17 déc. et calendrier (vœux 18 janv.-11 mars, confirmation 1er avril, réponses 1er juin, complémentaire 10 juin) : 18 janvier = inscription + vœux",
+  "question": "18 janvier",
+  "dit": "Le 18 janvier, c'est le début des inscriptions et de la formulation des vœux. Tu crées ton dossier et tu ajoutes tes vœux petit à petit."
+ },
+ {
+  "date": "2026-12-14T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "Tle",
+  "matiere": "orientation / Parcoursup",
+  "hook": "Terminales, J-3 :\nParcoursup ouvre\nla carte des formations",
+  "stamp": "À VENIR",
+  "source": "parcoursup.gouv.fr, « Calendrier de Terminale 2026-2027 » (MEN, septembre 2026, PDF relu le 14/12/2026) ; service-public.gouv.fr actualité A17923 du 02/11/2026 (relue le 14/12/2026)",
+  "sources": [
+   "https://www.parcoursup.gouv.fr/sites/default/files/database/documents/2026-11/calendrier-terminale-2026-2027-1189.pdf",
+   "https://www.service-public.gouv.fr/particuliers/actualites/A17923"
+  ],
+  "fichier": "reels/2026-12-14-actu.mp4",
+  "couverture": "reels/2026-12-14-actu-cover.jpg",
+  "cover_text": "Parcoursup 2027 :\nça ouvre jeudi",
+  "cover_banque": "study-desk",
+  "duree_s": 61.3,
+  "voix_off": true,
+  "idee": "I01",
+  "remarque": "Idée I01 de IDEES.md (score 10, fenêtre 14-17/12), sources relues le 14/12 et concordantes (17 déc. ouverture de la carte des formations 2027). Angle différent du post Terminale du 09/12 : tout le calendrier Parcoursup, de l'ouverture à la phase complémentaire (10 nouveaux vœux max). parcoursup.gouv.fr/calendrier en 403, PDF du calendrier lu. Openverse en 429 par moments ; photos Openverse (Flickr) : bibliothèque ancienne (personnages minuscules non reconnaissables), réveil + cahiers, amphithéâtre vide. Couverture : banque study-desk. Ligne source raccourcie (coupée au 1er rendu).",
+  "heure_publication": "11",
+  "publie_a": "2026-12-14T11:43:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote de Terminale",
+  "compte_a_rebours": "J-182 avant le bac",
+  "conformite": "OK",
+  "posty_post_id": "p0mxn0ddjushrio4avg",
+  "posty_media_id": "med0mxn0cu2t1j5zq7yto",
+  "question_n": 3,
+  "sujet": "Parcoursup 2027, carte des formations le 17 déc. et calendrier (vœux 18 janv.-11 mars, confirmation 1er avril, réponses 1er juin, complémentaire 10 juin) : 11 mars = fin des vœux",
+  "question": "11 mars",
+  "dit": "Le 11 mars, c'est la date limite pour formuler tes vœux. Après cette date, tu ne peux plus en ajouter."
+ },
+ {
+  "date": "2026-12-14T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "Tle",
+  "matiere": "orientation / Parcoursup",
+  "hook": "Terminales, J-3 :\nParcoursup ouvre\nla carte des formations",
+  "stamp": "À VENIR",
+  "source": "parcoursup.gouv.fr, « Calendrier de Terminale 2026-2027 » (MEN, septembre 2026, PDF relu le 14/12/2026) ; service-public.gouv.fr actualité A17923 du 02/11/2026 (relue le 14/12/2026)",
+  "sources": [
+   "https://www.parcoursup.gouv.fr/sites/default/files/database/documents/2026-11/calendrier-terminale-2026-2027-1189.pdf",
+   "https://www.service-public.gouv.fr/particuliers/actualites/A17923"
+  ],
+  "fichier": "reels/2026-12-14-actu.mp4",
+  "couverture": "reels/2026-12-14-actu-cover.jpg",
+  "cover_text": "Parcoursup 2027 :\nça ouvre jeudi",
+  "cover_banque": "study-desk",
+  "duree_s": 61.3,
+  "voix_off": true,
+  "idee": "I01",
+  "remarque": "Idée I01 de IDEES.md (score 10, fenêtre 14-17/12), sources relues le 14/12 et concordantes (17 déc. ouverture de la carte des formations 2027). Angle différent du post Terminale du 09/12 : tout le calendrier Parcoursup, de l'ouverture à la phase complémentaire (10 nouveaux vœux max). parcoursup.gouv.fr/calendrier en 403, PDF du calendrier lu. Openverse en 429 par moments ; photos Openverse (Flickr) : bibliothèque ancienne (personnages minuscules non reconnaissables), réveil + cahiers, amphithéâtre vide. Couverture : banque study-desk. Ligne source raccourcie (coupée au 1er rendu).",
+  "heure_publication": "11",
+  "publie_a": "2026-12-14T11:43:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote de Terminale",
+  "compte_a_rebours": "J-182 avant le bac",
+  "conformite": "OK",
+  "posty_post_id": "p0mxn0ddjushrio4avg",
+  "posty_media_id": "med0mxn0cu2t1j5zq7yto",
+  "question_n": 4,
+  "sujet": "Parcoursup 2027, carte des formations le 17 déc. et calendrier (vœux 18 janv.-11 mars, confirmation 1er avril, réponses 1er juin, complémentaire 10 juin) : 1er avril = confirmer ses vœux",
+  "question": "1er avril",
+  "dit": "Le 1er avril, c'est le dernier jour pour compléter ton dossier et confirmer tes vœux. Ne garde surtout pas ça pour la dernière minute."
+ },
+ {
+  "date": "2026-12-14T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "Tle",
+  "matiere": "orientation / Parcoursup",
+  "hook": "Terminales, J-3 :\nParcoursup ouvre\nla carte des formations",
+  "stamp": "À VENIR",
+  "source": "parcoursup.gouv.fr, « Calendrier de Terminale 2026-2027 » (MEN, septembre 2026, PDF relu le 14/12/2026) ; service-public.gouv.fr actualité A17923 du 02/11/2026 (relue le 14/12/2026)",
+  "sources": [
+   "https://www.parcoursup.gouv.fr/sites/default/files/database/documents/2026-11/calendrier-terminale-2026-2027-1189.pdf",
+   "https://www.service-public.gouv.fr/particuliers/actualites/A17923"
+  ],
+  "fichier": "reels/2026-12-14-actu.mp4",
+  "couverture": "reels/2026-12-14-actu-cover.jpg",
+  "cover_text": "Parcoursup 2027 :\nça ouvre jeudi",
+  "cover_banque": "study-desk",
+  "duree_s": 61.3,
+  "voix_off": true,
+  "idee": "I01",
+  "remarque": "Idée I01 de IDEES.md (score 10, fenêtre 14-17/12), sources relues le 14/12 et concordantes (17 déc. ouverture de la carte des formations 2027). Angle différent du post Terminale du 09/12 : tout le calendrier Parcoursup, de l'ouverture à la phase complémentaire (10 nouveaux vœux max). parcoursup.gouv.fr/calendrier en 403, PDF du calendrier lu. Openverse en 429 par moments ; photos Openverse (Flickr) : bibliothèque ancienne (personnages minuscules non reconnaissables), réveil + cahiers, amphithéâtre vide. Couverture : banque study-desk. Ligne source raccourcie (coupée au 1er rendu).",
+  "heure_publication": "11",
+  "publie_a": "2026-12-14T11:43:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote de Terminale",
+  "compte_a_rebours": "J-182 avant le bac",
+  "conformite": "OK",
+  "posty_post_id": "p0mxn0ddjushrio4avg",
+  "posty_media_id": "med0mxn0cu2t1j5zq7yto",
+  "question_n": 5,
+  "sujet": "Parcoursup 2027, carte des formations le 17 déc. et calendrier (vœux 18 janv.-11 mars, confirmation 1er avril, réponses 1er juin, complémentaire 10 juin) : 1er juin = les réponses",
+  "question": "1er juin",
+  "dit": "Le 1er juin, début de la phase d'admission principale : les formations commencent à te répondre. Il faudra alors surveiller ton dossier chaque jour."
+ },
+ {
+  "date": "2026-12-14T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "Tle",
+  "matiere": "orientation / Parcoursup",
+  "hook": "Terminales, J-3 :\nParcoursup ouvre\nla carte des formations",
+  "stamp": "À VENIR",
+  "source": "parcoursup.gouv.fr, « Calendrier de Terminale 2026-2027 » (MEN, septembre 2026, PDF relu le 14/12/2026) ; service-public.gouv.fr actualité A17923 du 02/11/2026 (relue le 14/12/2026)",
+  "sources": [
+   "https://www.parcoursup.gouv.fr/sites/default/files/database/documents/2026-11/calendrier-terminale-2026-2027-1189.pdf",
+   "https://www.service-public.gouv.fr/particuliers/actualites/A17923"
+  ],
+  "fichier": "reels/2026-12-14-actu.mp4",
+  "couverture": "reels/2026-12-14-actu-cover.jpg",
+  "cover_text": "Parcoursup 2027 :\nça ouvre jeudi",
+  "cover_banque": "study-desk",
+  "duree_s": 61.3,
+  "voix_off": true,
+  "idee": "I01",
+  "remarque": "Idée I01 de IDEES.md (score 10, fenêtre 14-17/12), sources relues le 14/12 et concordantes (17 déc. ouverture de la carte des formations 2027). Angle différent du post Terminale du 09/12 : tout le calendrier Parcoursup, de l'ouverture à la phase complémentaire (10 nouveaux vœux max). parcoursup.gouv.fr/calendrier en 403, PDF du calendrier lu. Openverse en 429 par moments ; photos Openverse (Flickr) : bibliothèque ancienne (personnages minuscules non reconnaissables), réveil + cahiers, amphithéâtre vide. Couverture : banque study-desk. Ligne source raccourcie (coupée au 1er rendu).",
+  "heure_publication": "11",
+  "publie_a": "2026-12-14T11:43:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote de Terminale",
+  "compte_a_rebours": "J-182 avant le bac",
+  "conformite": "OK",
+  "posty_post_id": "p0mxn0ddjushrio4avg",
+  "posty_media_id": "med0mxn0cu2t1j5zq7yto",
+  "question_n": 6,
+  "sujet": "Parcoursup 2027, carte des formations le 17 déc. et calendrier (vœux 18 janv.-11 mars, confirmation 1er avril, réponses 1er juin, complémentaire 10 juin) : 10 juin = phase complémentaire",
+  "question": "10 juin",
+  "dit": "Le 10 juin, début de la phase complémentaire : tu peux formuler jusqu'à 10 nouveaux vœux, dans les formations qui ont encore des places. Une deuxième chance à connaître."
  }
 ]
