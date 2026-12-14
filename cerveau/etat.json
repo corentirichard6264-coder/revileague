@@ -10,16 +10,16 @@
     "18028358510714514"
   ],
   "story_en_attente": {
-    "date": "2026-12-13",
-    "badge": "6e • Physique-chimie",
-    "question": "Quelle est la formule\nchimique de l'eau ?",
+    "date": "2026-12-14",
+    "badge": "6e • Français",
+    "question": "Quel est le pluriel\ndu mot « cheval » ?",
     "options": [
-      "CO2",
-      "H2O",
-      "O2"
+      "Chevals",
+      "Chevaux",
+      "Cheveaux"
     ],
-    "reponse": "H2O",
-    "explication": "L'eau contient 2 atomes d'hydrogène\net 1 atome d'oxygène : H2O."
+    "reponse": "Chevaux",
+    "explication": "Les mots en -al font leur pluriel\nen -aux : un cheval, des chevaux."
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -43,6 +43,7 @@
     "racine carrée de 81 (9)",
     "organe de la respiration (poumons)",
     "capitale des États-Unis (Washington)",
-    "formule chimique de l'eau (H2O)"
+    "formule chimique de l'eau (H2O)",
+    "pluriel de « cheval » (chevaux)"
   ]
 }
