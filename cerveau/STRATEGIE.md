@@ -182,3 +182,9 @@ _(propositions de Léo : nouvelles entrées de FAQ, sujets demandés, changement
 - Impressions par jour : 3 041, 423, 904, 1 245, 799, 530, 874 (13/12), 1 090 aujourd'hui (en cours). Plateau 500-1 200 hors pic du 6-7/12.
 - Commentaires : 2 sur 7 jours (dont le 7/8 de @bk.nn02, réponse publiée le 13/12). Aucun nouveau aujourd'hui : 12 fils relus.
 - Constat inchangé : seules les dates officielles ciblant une classe sont enregistrées/partagées ; les quiz à mot-clé engagent peu.
+
+## Analyse du 15/12/2026 à 20h (30 derniers jours, Instagram)
+- Compte : 37 abonnés Instagram (stable depuis le 9/12), 105 abonnés tous réseaux. Impressions Instagram par jour : 1 229 (14/12), 640 aujourd'hui (journée en cours). 0 clic.
+- Top Instagram : J-190 bac de français (6/12) 5 614 impressions, 50 partages, 86 enregistrements ; Bac 2027 dates (21/11) 3 979 impressions, 83 partages ; J-187 Parcoursup 1 091.
+- Commentaires : 0 aujourd'hui (20 fils de reels relus). Seul commentaire récent : le 7/8 de @bk.nn02 (réponse publiée le 13/12).
+- Constat inchangé : les dates officielles ciblant une classe (1re/Tle) sont les seuls posts enregistrés/partagés ; les quiz à mot-clé et les « Oui ou non ? » n'engagent pas.
