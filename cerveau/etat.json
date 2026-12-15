@@ -10,16 +10,16 @@
     "18028358510714514"
   ],
   "story_en_attente": {
-    "date": "2026-12-14",
-    "badge": "6e • Français",
-    "question": "Quel est le pluriel\ndu mot « cheval » ?",
+    "date": "2026-12-15",
+    "badge": "6e • Géographie",
+    "question": "Quel fleuve traverse\nla ville de Paris ?",
     "options": [
-      "Chevals",
-      "Chevaux",
-      "Cheveaux"
+      "La Loire",
+      "La Seine",
+      "Le Rhône"
     ],
-    "reponse": "Chevaux",
-    "explication": "Les mots en -al font leur pluriel\nen -aux : un cheval, des chevaux."
+    "reponse": "La Seine",
+    "explication": "La Seine traverse Paris\net se jette dans la Manche."
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -44,6 +44,7 @@
     "organe de la respiration (poumons)",
     "capitale des États-Unis (Washington)",
     "formule chimique de l'eau (H2O)",
-    "pluriel de « cheval » (chevaux)"
+    "pluriel de « cheval » (chevaux)",
+    "fleuve de Paris (Seine)"
   ]
 }
