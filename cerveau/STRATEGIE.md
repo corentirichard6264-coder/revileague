@@ -132,6 +132,13 @@
 - Aucun nouveau commentaire à traiter (6 fils du 08-09/12 relus : Engelbart, J-187 Tle, quiz 8 Réveillé, défi n°4 x2, Méliès). Les CTA mot-clé et oui/non n'ont aucune réponse.
 - Le J-187 « 6 dates de Terminale » (10h50) est le candidat pour décoller comme le J-190 : à re-vérifier demain.
 
+## Analyse du 16/12/2026 à 20h (7 derniers jours, Instagram)
+- Compte : 40 abonnés (+3 aujourd'hui, 36 la semaine d'avant), 7 689 impressions (8 396), 6 724 comptes touchés, 224 engagements, 58 enregistrements (87), 0 clic, 48 posts (stories comprises).
+- Impressions par jour : 904, 1 245, 799, 530, 874, 1 229, 1 017 puis 1 091 aujourd'hui (en cours) : plateau 800-1 200, plus élevé qu'en début de mois. 12 enregistrements et 8 partages aujourd'hui.
+- Top de la semaine : « J-181 Grand oral coef 8 » (15/12) 1 262 impressions, 28 likes, 20 partages, 18 enregistrements ; J-187 Parcoursup 1 094 (20 enregistrements) ; défi PILE 977 (0 enregistrement) ; recensement J-185 366.
+- Commentaires : 1 seul nouveau en 24 h (@mimi_lm13 sur le Grand oral, signalé 🚩, pas de réponse). Rien d'autre sur les 12 fils relus.
+- Constat inchangé : les dates officielles ciblant une classe sont partagées/enregistrées ; les quiz à score engagent peu en commentaires.
+
 ## Commentaires fréquents
 - 3 commentaires d'élèves au total, tous sous « Bac 2027 » : une élève en Première (« Moi prémiére »), un élève qui passe les anticipées, un emoji ❤️.
   Les gens répondent à la question « Tu passes quoi en 2027 ? » : les questions ouvertes sur la classe fonctionnent mieux que les CTA de score.
