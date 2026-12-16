@@ -11,16 +11,16 @@
     "18251932576312447"
   ],
   "story_en_attente": {
-    "date": "2026-12-15",
-    "badge": "6e • Géographie",
-    "question": "Quel fleuve traverse\nla ville de Paris ?",
+    "date": "2026-12-16",
+    "badge": "6e • Arts",
+    "question": "Qui a peint\nla Joconde ?",
     "options": [
-      "La Loire",
-      "La Seine",
-      "Le Rhône"
+      "Monet",
+      "Léonard de Vinci",
+      "Dalí"
     ],
-    "reponse": "La Seine",
-    "explication": "La Seine traverse Paris\net se jette dans la Manche."
+    "reponse": "Léonard de Vinci",
+    "explication": "Léonard de Vinci a peint la Joconde\nvers 1503. Elle est au Louvre, à Paris."
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -46,6 +46,7 @@
     "capitale des États-Unis (Washington)",
     "formule chimique de l'eau (H2O)",
     "pluriel de « cheval » (chevaux)",
-    "fleuve de Paris (Seine)"
+    "fleuve de Paris (Seine)",
+    "peintre de la Joconde (Léonard de Vinci)"
   ]
 }
