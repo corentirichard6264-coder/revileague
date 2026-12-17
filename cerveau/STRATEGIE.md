@@ -139,6 +139,13 @@
 - Commentaires : 1 seul nouveau en 24 h (@mimi_lm13 sur le Grand oral, signalé 🚩, pas de réponse). Rien d'autre sur les 12 fils relus.
 - Constat inchangé : les dates officielles ciblant une classe sont partagées/enregistrées ; les quiz à score engagent peu en commentaires.
 
+## Analyse du 17/12/2026 à 20h (7 derniers jours, Instagram)
+- Compte : 43 abonnés (+3 aujourd'hui, 37 la semaine d'avant), 7 367 impressions (8 697), 6 491 comptes touchés, 210 engagements, 52 enregistrements (94), 0 clic, 48 posts (stories comprises).
+- Impressions par jour : 1 245, 799, 530, 874, 1 229, 1 017, 1 225 puis 448 aujourd'hui (en cours) : plateau 800-1 200. Abonnés en hausse régulière (37 → 43 en 3 jours).
+- Top : « J-181 Grand oral coef 8 » (15/12) 1 266 impressions, 28 likes, 20 partages, 18 enregistrements ; défi PILE 977 (0 enregistrement) ; J-187 Parcoursup 668 (14 enregistrements) ; recensement J-185 367.
+- Commentaires : 0 aujourd'hui (10 fils relus du 15 au 17/12, dont J-179 « zone A, B ou C ? » et les quiz 8 questions / défi n°4 : aucune réponse).
+- Constat inchangé : les dates officielles ciblant une classe sont partagées/enregistrées ; les CTA de score et les questions de zone/oui-non n'engagent pas.
+
 ## Commentaires fréquents
 - 3 commentaires d'élèves au total, tous sous « Bac 2027 » : une élève en Première (« Moi prémiére »), un élève qui passe les anticipées, un emoji ❤️.
   Les gens répondent à la question « Tu passes quoi en 2027 ? » : les questions ouvertes sur la classe fonctionnent mieux que les CTA de score.
