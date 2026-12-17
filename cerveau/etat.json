@@ -11,16 +11,16 @@
     "18251932576312447"
   ],
   "story_en_attente": {
-    "date": "2026-12-16",
-    "badge": "6e • Arts",
-    "question": "Qui a peint\nla Joconde ?",
+    "date": "2026-12-17",
+    "badge": "6e • SVT",
+    "question": "Quel est le plus\ngrand animal\ndu monde ?",
     "options": [
-      "Monet",
-      "Léonard de Vinci",
-      "Dalí"
+      "Ours",
+      "Baleine",
+      "Girafe"
     ],
-    "reponse": "Léonard de Vinci",
-    "explication": "Léonard de Vinci a peint la Joconde\nvers 1503. Elle est au Louvre, à Paris."
+    "reponse": "Baleine",
+    "explication": "La baleine bleue est le plus grand\nanimal du monde : jusqu'à 30 m de long."
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -47,6 +47,7 @@
     "formule chimique de l'eau (H2O)",
     "pluriel de « cheval » (chevaux)",
     "fleuve de Paris (Seine)",
-    "peintre de la Joconde (Léonard de Vinci)"
+    "peintre de la Joconde (Léonard de Vinci)",
+    "plus grand animal du monde (baleine bleue)"
   ]
 }
