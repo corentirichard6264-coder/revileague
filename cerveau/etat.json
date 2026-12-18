@@ -12,16 +12,16 @@
     "17981348424161693"
   ],
   "story_en_attente": {
-    "date": "2026-12-17",
-    "badge": "6e • SVT",
-    "question": "Quel est le plus\ngrand animal\ndu monde ?",
+    "date": "2026-12-18",
+    "badge": "6e • Français",
+    "question": "Quel est le pluriel\nde « bijou » ?",
     "options": [
-      "Ours",
-      "Baleine",
-      "Girafe"
+      "Bijous",
+      "Bijoux",
+      "Bijoues"
     ],
-    "reponse": "Baleine",
-    "explication": "La baleine bleue est le plus grand\nanimal du monde : jusqu'à 30 m de long."
+    "reponse": "Bijoux",
+    "explication": "Bijou fait partie des 7 noms en -ou\nqui prennent un x au pluriel :\nbijou, caillou, chou, genou,\nhibou, joujou, pou."
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -49,6 +49,7 @@
     "pluriel de « cheval » (chevaux)",
     "fleuve de Paris (Seine)",
     "peintre de la Joconde (Léonard de Vinci)",
-    "plus grand animal du monde (baleine bleue)"
+    "plus grand animal du monde (baleine bleue)",
+    "pluriel de « bijou » (bijoux)"
   ]
 }
