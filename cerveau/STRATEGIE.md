@@ -208,3 +208,10 @@ _(propositions de Léo : nouvelles entrées de FAQ, sujets demandés, changement
 - Meilleur post : « Grand oral coef 10 → 8 » (15/12) = 1 268 impressions, 28 likes, 20 partages, 18 enregistrements. Les infos officielles « garde-la » qui touchent une classe restent le format n°1 ; les quiz font 200-980 (défi n°4 du 13/12 : 979 impressions mais 0 commentaire).
 - Impressions par jour : 799, 530, 874, 1 229, 1 017, 1 225, 657 puis 389 aujourd'hui (en cours).
 - Commentaires : 1 seul nouveau aujourd'hui (@m32_klc « Tt juste », déjà traité à 8h). Fils du 16-18/12 relus : 0 autre commentaire.
+
+## Analyse du 19/12/2026 à 20h (7 derniers jours, Instagram)
+- Compte : 48 abonnés (+11 vs 37 le 12/12), 0 clic. Sur 12-19/12 : 7 817 impressions (10 059 la semaine d'avant), 6 868 comptes touchés, 213 engagements (364), 37 enregistrements (120).
+- Aujourd'hui (19/12) : 1 411 impressions, 37 likes, 15 partages, 11 enregistrements : meilleure journée depuis le pic du 6/12, début des vacances.
+- Top : « Grand oral coef 10 → 8 » (15/12) 1 278 impressions, 21 partages, 19 enregistrements ; défi 4 questions du 18/12 au soir 1 175 impressions, 32 likes, 10 enregistrements (le meilleur quiz récent) ; défi PILE du 13/12 979 impressions mais 0 enregistrement.
+- Commentaires : 0 nouveau aujourd'hui (20 fils relus). Seuls 5 commentaires sur 7 jours, tous traités.
+- Constat : les infos officielles « garde-la » ciblant une classe restent n°1 ; les quiz « 4 défis brevet → bac » du soir commencent à bien marcher en likes. Les CTA à mot-clé (CERVEAU, PILE) n'engagent toujours pas.
