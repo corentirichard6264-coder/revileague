@@ -12,16 +12,16 @@
     "17981348424161693"
   ],
   "story_en_attente": {
-    "date": "2026-12-18",
-    "badge": "6e • Français",
-    "question": "Quel est le pluriel\nde « bijou » ?",
+    "date": "2026-12-19",
+    "badge": "6e • Géographie",
+    "question": "Quelle est la capitale\ndu Portugal ?",
     "options": [
-      "Bijous",
-      "Bijoux",
-      "Bijoues"
+      "Porto",
+      "Lisbonne",
+      "Madrid"
     ],
-    "reponse": "Bijoux",
-    "explication": "Bijou fait partie des 7 noms en -ou\nqui prennent un x au pluriel :\nbijou, caillou, chou, genou,\nhibou, joujou, pou."
+    "reponse": "Lisbonne",
+    "explication": "Lisbonne est la capitale du Portugal,\nsur le Tage, au bord de l'océan Atlantique.\nPorto est la 2e ville du pays."
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -50,6 +50,7 @@
     "fleuve de Paris (Seine)",
     "peintre de la Joconde (Léonard de Vinci)",
     "plus grand animal du monde (baleine bleue)",
-    "pluriel de « bijou » (bijoux)"
+    "pluriel de « bijou » (bijoux)",
+    "capitale du Portugal (Lisbonne)"
   ]
 }
