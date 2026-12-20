@@ -20,7 +20,7 @@ contenir des **dates précises** (« 14-17/12 », « 04/12 → 18/12 »), jamais
 3. **Nos signaux** : dernier bilan (`cerveau/bilans/`, meilleurs posts à décliner sous un autre angle),
    `cerveau/STRATEGIE.md` et `cerveau/brouillons/` (questions posées par les élèves = sujets).
 4. **Google Trends France** : `https://trends.google.com/trending/rss?geo=FR` (surtout de l'actu grand public :
-   ne garder que l'école, les examens, l'orientation ou la culture générale utile à « Ce jour-là » et aux quiz).
+   ne garder que l'école, les examens et l'orientation ; les faits du monde sont choisis chaque jour par la routine Actu monde).
 5. **vidIQ, s'il est connecté et s'il reste des crédits** (`vidiq_balance` d'abord, gratuit). Budget par samedi :
    - 1 × `vidiq_instagram_tiktok_outlier_search` (5 crédits), `descriptionLanguage: ["fr"]`, `resultsPerPlatform: 10`,
      `excludeCreatorHandles: ["revileague"]`, `audienceQuery: "Culture/Region: France/French; Global: false;
@@ -54,7 +54,7 @@ Malus : −1 production difficile (nouveau format, images rares) ; −3 source o
 3. **Idées existantes** : passer en ⌛ périmée celles dont la fenêtre est finie ; re-noter les autres (l'urgence
    change avec le temps) ; ne pas toucher aux ✅.
 4. **Nouvelles idées** : sources 1 à 5, chaque piste notée. Une idée ≥ 6 entre dans la liste (ID suivant), avec
-   l'angle (accroche envisagée), le format (Info actu, Ce jour-là, quiz, défi), la fenêtre en dates précises, le
+   l'angle (accroche envisagée), le format (Info actu ou Conseil école ; quiz, défi et Ce jour-là sont arrêtés depuis le 20/12/2026), la fenêtre en dates précises, le
    score détaillé et la source. Les idées ≤ 5 notables vont en ❌ avec la raison (pour ne pas les reproposer).
    Ne pas proposer un sujet traité dans les 14 derniers jours, sauf mise à jour réelle.
 5. **Concurrents** : compléter la section si de nouveaux comptes pertinents apparaissent (date du relevé).

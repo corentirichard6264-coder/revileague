@@ -5,29 +5,35 @@ workspace `w0mwi8k5c9wzwfn7nbm` — Instagram `ch0mwi8pwc9tsrb5hu57`, TikTok `ch
 Secours Instagram : Windsor.ai for Social Media (connecteur `instagram`, compte `17841445183468796`).
 Hébergement / archive des vidéos : GitHub Pages de ce dépôt → `https://corentirichard6264-coder.github.io/revileague/reels/<fichier>.mp4`.
 
-RéviLeague est une plateforme de révision gamifiée (6e → Terminale) : cours interactifs, exercices adaptés au niveau,
-corrections détaillées, XP, récompenses, rangs, classements entre joueurs. Ton : motivant, jeune, jamais condescendant.
+**Nouvelle ligne (20/12/2026, décision de l'utilisateur)** : le site RéviLeague est abandonné, **on garde le nom**.
+@revileague devient un **média d'actu pour collégiens et lycéens** : environ **60 % éducation** (news de l'école, dates,
+examens, orientation, conseils) et **40 % actu du monde et faits divers** (ce qui étonne, ce dont les médias français
+parlent peu). Plus de quiz ni de défis. **Aucune mention du site, de « lien en bio », d'XP ou de « Rejoins la Ligue »**
+(le générateur finit désormais sur « Abonne-toi »). Ton : jeune, clair, factuel, jamais sensationnaliste.
 
-## Les 4 publications du jour (heure de Paris)
+## Les publications du jour (heure de Paris) — 2 à 3 vidéos par jour depuis le 21/12/2026
 
-| Fenêtre | Routine lancée à | Format | Fichier | Spec `type` | Contenu |
-|---|---|---|---|---|---|
-| 7h – 9h59 | 6h00 | Quiz du jour | `reels/AAAA-MM-JJ-quiz.mp4` | `serie` | **8 questions** (6e à 3e), matières variées, countdown 4 s, xp 400. Durée ≈ 1 min 45 |
-| 10h – 13h59 | 9h15 | **Info actu** (news éducation, dates, événements) | `reels/AAAA-MM-JJ-actu.mp4` | `info` | **Une actu ou une date à venir** utile aux élèves, en tableau de 5-6 lignes + conseil + source officielle (voir « Format Info actu »). xp 100. ≥ 61 s |
-| 14h – 17h59 | 13h15 | **Ce jour-là** (éphéméride + saint du jour) | `reels/AAAA-MM-JJ-jour.mp4` | `info` | **Ce qui s'est passé à cette date dans l'histoire** (n'importe quelle année), raconté simplement, + **le saint du jour**. Même rendu que l'Info actu (voir « Format Ce jour-là »). xp 100. ≥ 61 s. Instagram + TikTok (pas YouTube) |
-| 18h – 22h59 | 17h15 | Défi de la Ligue | `reels/AAAA-MM-JJ-defi.mp4` | `serie` | **4 défis** plus durs (brevet, lycée, bac), badge de série « DÉFI • … », countdown 6 s, xp 400. Durée ≈ 1 min 10 |
+| Fenêtre | Routine lancée à | Jours | Format | Fichier | Spec `type` | Contenu |
+|---|---|---|---|---|---|---|
+| 10h – 13h59 | 9h15 | tous les jours | **Info école** (news éducation, dates, événements) | `reels/AAAA-MM-JJ-actu.mp4` | `info` | **Une actu ou une date à venir** utile aux élèves, en tableau de 5-6 lignes + conseil + source officielle (voir « Format Info actu »). ≥ 61 s |
+| 14h – 17h59 | 13h15 | lundi, mercredi, vendredi, dimanche | **Conseil école** | `reels/AAAA-MM-JJ-conseil.mp4` | `info` | **Un conseil concret et sourcé** : méthode, orientation, examens, erreurs à éviter (voir « Format Conseil école »). ≥ 61 s |
+| 18h – 22h59 | 17h15 | tous les jours | **Actu monde / fait divers** | `reels/AAAA-MM-JJ-monde.mp4` | `info` | **Un fait du monde qui étonne**, vérifié par 2 médias reconnus, souvent peu repris en France (voir « Format Actu monde »). ≥ 61 s |
+
+Par semaine : 7 Info école + 4 Conseils + 7 Actu monde = **18 vidéos, dont 11 éducation (61 %)**. Les 3 vidéos vont sur
+Instagram, TikTok et YouTube. Les anciens formats Quiz du jour, Défi de la Ligue et Ce jour-là sont **arrêtés**
+(20/12/2026) ; leurs sections plus bas restent pour mémoire.
 
 **Heure de publication variable (demande de l'utilisateur, 20/11/2026) : jamais la même heure d'un jour à l'autre,
 pour mesurer quel créneau donne le plus de vues.** Chaque routine tourne au début de sa fenêtre, prépare la vidéo,
 puis la **programme** dans Posty (pas de publication immédiate) à une heure choisie ainsi :
-1. Heures possibles = les heures pleines de la fenêtre (quiz 7–9, actu 10–13, jour 14–17, défi 18–22).
+1. Heures possibles = les heures pleines de la fenêtre (actu 10–13, conseil 14–17, monde 18–22).
 2. Dans `historique.json`, compte combien de fois chaque heure a déjà servi pour ce format (champ `heure_publication`).
    Garde les heures les moins utilisées, **exclus l'heure utilisée la veille** pour ce format, et tires-en une au hasard.
 3. Minutes au hasard (00–59). L'heure finale doit être au moins 30 min après maintenant (sinon prends l'heure suivante).
 4. Note dans `historique.json`, pour chaque entrée de la vidéo : `heure_publication` (ex. « 9 ») et
    `publie_a` (ex. « 2026-11-21T09:37:00+01:00 »). C'est ce qui servira à l'analyse des créneaux.
 
-**Les 4 vidéos du jour durent plus d'une minute (61 s minimum, monétisation TikTok), avec voix off et musique de fond.**
+**Les vidéos du jour durent plus d'une minute (61 s minimum, monétisation TikTok), avec voix off et musique de fond.**
 Les séries peuvent dépasser 70 s si le format le demande (accord de l'utilisateur le 20/11/2026).
 
 **Accroche (hook) — c'est elle qui décide si on reste sur TikTok.** Elle s'affiche en gros dès la 1re seconde
@@ -89,7 +95,7 @@ ne lâche rien dès maintenant","dit_conseil":"...","source":"education.gouv.fr 
   - **Durée ≥ 61 s** : la voix lit l'accroche, chaque ligne puis le conseil. Donne à chaque ligne un `dit` de 1-2 phrases
     qui explique (ex. « Les épreuves finales, c'est 60 % de ta note : français, maths, sciences, histoire-géo et l'oral. »)
     et un `dit_conseil` de 2-3 phrases. Si le script dit « trop courte », allonge les `dit`.
-- Légende : 1 phrase choc + **« (garde-la) »** + « Révise comme dans un jeu sur RéviLeague 🏆 (lien en bio) » +
+- Légende : 1 phrase choc + **« (garde-la) »** + « 🔔 Abonne-toi pour l'actu du jour » +
   hashtags dont **l'année de naissance du public** (#2012 pour les 3e de 2026-2027, #2010 pour les 1re, #2009 pour les
   Terminales) + #brevet2027 / #bac2027 + #3eme / #lycee.
 
@@ -120,7 +126,7 @@ le générateur). Règles pour les deux Info actu :
    `{"examen": "bac", "date": "2027-06-14"}` (philosophie, 1re épreuve écrite du bac 2027). Légende : commence par
    « J-207 avant le brevet ⏳ » (ou le bac). C'est le rendez-vous du matin.
 
-**Format « Ce jour-là » (`type: "info"`, routine de 13h15, demandé par l'utilisateur le 29/11/2026, remplace l'Info actu n°2)**
+**Format « Ce jour-là » (ARRÊTÉ le 20/12/2026, pour mémoire) (`type: "info"`, routine de 13h15, demandé par l'utilisateur le 29/11/2026, remplace l'Info actu n°2)**
 - **Le sujet** : un événement qui s'est passé **à la date du jour** (même jour et même mois, n'importe quelle année), choisi
   pour intéresser des collégiens et lycéens et, si possible, en lien avec le programme (histoire, sciences, littérature,
   inventions, explorations, sport, arts). On le **raconte** comme une petite histoire : le contexte, ce qui s'est passé, et
@@ -145,7 +151,7 @@ le générateur). Règles pour les deux Info actu :
   reconnaissable. Vérifie chaque photo sur une image extraite (ffmpeg à l'instant de la ligne) et change-la si elle est hors
   sujet ; sans bonne photo, laisse la ligne sans image. Ça marche aussi pour l'Info actu.
 - **Légende** : la date et l'événement en 1re phrase + « (garde-la) » + une vraie question (« Tu connaissais cette histoire ?
-  Oui ou non ? ») + « Bonne fête aux <prénom> ! 🎉 » + « Révise comme dans un jeu sur RéviLeague 🏆 (lien en bio) » +
+  Oui ou non ? ») + « Bonne fête aux <prénom> ! 🎉 » + « 🔔 Abonne-toi pour l'actu du jour » +
   hashtags (#cejourla #histoire #onthisday #culturegenerale + matière + prénom fêté).
 
 **Format « Info actu » (`type: "info"`, routine de 9h15, publication 10h–14h, ajouté le 22/11/2026)** — même rendu que l'Info
@@ -198,6 +204,65 @@ x14 la portée habituelle avec 57 partages et 40 enregistrements sur Instagram).
 - Légende : « (garde-la) » + l'appel à commenter + hashtags avec l'année de naissance du public concerné + #actu #education.
 - Si aucune actu ni date ne passe ces règles, fais une Info brevet / bac classique sur un autre sujet que celle du matin.
 
+**Format « Conseil école » (`type: "info"`, routine de 13h15 les lundi, mercredi, vendredi et dimanche, publication
+14h–17h59, ajouté le 20/12/2026)**
+- Sujet : **un conseil concret et utile tout de suite** : méthode de révision (auto-test, répétition espacée, fiches),
+  organisation, préparer un brevet ou un bac blanc, réussir un oral, erreurs fréquentes aux examens (rapports de jury,
+  eduscol), orientation (Onisep, Parcoursup, Affelnet, métiers), droits et démarches des élèves (service-public.fr).
+  Le relier au calendrier quand c'est possible (bacs blancs en janvier, vœux Parcoursup, conseils de classe…).
+- Exactitude : chaque affirmation chiffrée ou « officielle » vient d'une source sérieuse lue pendant la routine
+  (eduscol, education.gouv.fr, onisep.fr, service-public.fr, réseau Canopé, ou une étude reprise par deux médias
+  reconnus). Pas d'avis médical : sommeil, stress ou alimentation → rester général et citer une source officielle
+  (santé.fr, ameli.fr). Sans source, changer de conseil.
+- Spec : `badge` « 3e • MÉTHODE », « LYCÉE • ORIENTATION »… ; `stamp` « CONSEIL », « MÉTHODE » ou « ORIENTATION » ; `hook`
+  avec un chiffre ou une erreur (« 5 erreurs qui coûtent\ndes points au brevet ») ; 5-6 `rows` avec `dit` ; `conseil` =
+  l'action à faire ce soir ; `partage` ; `compte_a_rebours` brevet ou bac selon le public visé ; `source`.
+- Légende : 1 phrase choc + « (garde-la) » + une vraie question + partage + « 🔔 Abonne-toi pour l'actu du jour » +
+  hashtags dont l'année de naissance du public (5 maximum).
+
+**Format « Actu monde » (`type: "info"`, routine de 17h15 tous les jours, publication 18h–22h59, demandé par
+l'utilisateur le 20/12/2026 : « du fait divers, de l'info actu sur le monde en général et des choses dont on ne parle
+pas forcément dans les médias français »)**
+- Sujet : **un fait du monde qui étonne et fait parler** : insolite, découverte scientifique, espace, animaux, record,
+  environnement, technologie, sport, société, une règle ou une école d'un autre pays qui surprend (« Au Japon, les élèves
+  nettoient leur classe »). Priorité aux faits de **moins de 72 h**. Un sujet sur deux environ touche les **jeunes ou
+  l'école ailleurs dans le monde**. Angle : « pourquoi c'est fou » et « ce que ça change », compréhensible à 13 ans.
+  Jamais le même sujet ni le même pays deux jours de suite (historique.json, champ `sujet`).
+- **Où chercher** (WebSearch / WebFetch, en anglais et en français) : AP, Reuters, AFP, BBC, The Guardian, NPR, DW, NHK
+  World, ABC (Australie), CBC, Al Jazeera English, Le Monde, franceinfo, et les sources primaires (NASA, ESA, CNRS,
+  universités, revues scientifiques, autorités). « Peu repris en France » = rapporté par au moins 2 médias étrangers
+  reconnus et absent ou presque des grands sites français (le vérifier par une recherche en français) : le dire dans la
+  légende (« Presque personne n'en parle en France »).
+- **Vérification (BLOQUANT si une condition manque)** : 2 médias reconnus et indépendants (ou 1 source primaire officielle
+  + 1 média) rapportent le fait, datés de moins de 7 jours ; chiffres et noms de lieux recopiés exactement ; jamais une
+  vidéo virale seule, une capture, un compte X / TikTok / Instagram, un forum, un tabloïd seul (Daily Mail, The Sun, New
+  York Post, Daily Star…) ni un site satirique (The Onion, Le Gorafi, Babylon Bee) ; sources qui divergent → autre sujet ;
+  « selon la police », « présumé » quand c'est le cas. URL exactes dans `historique.json` (champ `sources`).
+- **Sujets interdits (public mineur, BLOQUANT)** : meurtre, viol ou violence sexuelle, suicide ou automutilation,
+  torture, maltraitance d'enfant, attentat, guerre en cours, bilan morbide ou détail macabre ; nom, visage ou photo d'une
+  victime, d'un suspect ou d'un mineur ; défi dangereux expliqué de façon imitable ; politique partisane, élections,
+  religion ; rumeur sur une personne ; théorie du complot ; moquerie d'une personne réelle. Permis **avec sobriété** :
+  accident ou catastrophe naturelle sans détail macabre, seulement avec un angle utile (sauvetage, prévention, science,
+  solidarité). Un sujet sur le harcèlement ou les réseaux cite 3018 / 3114 / 119 dans la carte conseil.
+- **Ton** : factuel et neutre, on étonne sans faire peur ; jamais « terrible drame », « choc », « horreur » en accroche.
+- **Images** : seulement `image_query` / `image` domaine public ou CC0 (pays, paysage, drapeau, carte, animal, objet). Jamais
+  la photo de presse de l'événement (droits), jamais d'image IA réaliste (conformité, point 1), jamais de personne réelle
+  reconnaissable. La couverture montre le lieu ou l'objet.
+- Spec : `badge` « ACTU MONDE » ; `stamp` « INSOLITE », « MONDE », « SCIENCE », « RECORD » ou « ÉCOLE AILLEURS » ; `hook` de
+  2-3 lignes, la 1re en or = le lieu (« Japon : », « Au Canada, »), puis le fait étonnant ; `table_title` « l'histoire » ;
+  5-6 `rows` narratifs (où, quand, quoi, pourquoi, et maintenant, le détail fou) avec `dit` ; `conseil` = ce qu'il faut
+  retenir, `conseil_titre` « À RETENIR » ; `partage` (« Envoie-la à ton pote qui… ») ; `question` = une question d'avis
+  (« Tu trouves ça normal ? ») ; `source` = les 2 médias ; pas de `compte_a_rebours`.
+- Légende : le fait en 1re phrase + une question d'avis (oui / non) + « 📤 Envoie-la à… » + « 🔔 Abonne-toi pour l'actu du
+  jour » + 5 hashtags maximum (#actu #info #monde + pays + thème). YouTube : titre = le fait en ≤ 100 caractères.
+
+**Ce qui marche dans l'actu sur TikTok FR (audit vidIQ du 20/12/2026, vidéos à 30 à 930 fois la médiane de leur compte)** :
+accroche **texte en gros dès la 1re seconde qui raconte le fait** (« Une épreuve sans maquillage pour ce concours »),
+voix off qui démarre immédiatement, musique de fond tendue, sous-titres dynamiques, beaucoup de changements d'image,
+45 à 70 s. Les faits qui concernent **des jeunes ou l'école** font les plus gros scores (3,6 M de vues pour un élève
+harcelé pendant un spectacle de Noël). Notre rendu (tableau + photos posées + voix) coche l'accroche, la voix et la
+musique ; pour le rythme, mettre une photo sur **au moins 4 lignes** et garder des `dit` courts.
+
 **Design commun (22/11/2026, demande de l'utilisateur : « on se base sur ce modèle maintenant »)** : toutes les vidéos
 (quiz, défi, info actu) et le carrousel ont le look de la vidéo « Brevet 2027 » : fond cahier à carreaux, logo et
 bandeau bleu nuit, 1re ligne de l'accroche en or, cartes blanches bordées de bleu nuit. Le générateur le fait seul. La
@@ -233,8 +298,7 @@ et mets un `dit` dès qu'un mot risque d'être mal lu (sigle rare, nom étranger
   width 1080, height 1350), puis `create_post` avec les 5 `mediaIds` **dans l'ordre**. Réseaux : Instagram (carrousel) ;
   TikTok en mode photo si Posty l'accepte (metadata `{"privacyLevel": "PUBLIC_TO_EVERYONE", "allowComment": true, "allowDuet": true, "allowStitch": true}`) — si le submit refuse TikTok,
   retire le contenu TikTok (`delete_post_content`) et publie sur Instagram seul, en le signalant. **Pas de YouTube.**
-- Légende : accroche + « (garde-le 📌) » + « Glisse pour voir les 3 infos 👉 » + appel à commenter + « Révise comme
-  dans un jeu sur RéviLeague 🏆 (lien en bio) » + hashtags.
+- Légende : accroche + « (garde-le 📌) » + « Glisse pour voir les 3 infos 👉 » + appel à commenter + « 🔔 Abonne-toi pour l'actu du jour » + hashtags.
 
 Le générateur refuse une `serie` ou une `astuce` de moins de 61 s (il faut dépasser 1 min pour la monétisation TikTok) : ajouter une question / une info dans ce cas.
 La musique de fond est une boucle originale synthétisée par le générateur (libre de droits, aucun son à ajouter
@@ -261,12 +325,13 @@ et on le dit dans la notification. **À SIGNALER** = on publie, mais on le dit d
    jamais un son tendance incrusté dans le fichier.
 4. **Exactitude** : chaque chiffre et chaque date affichés ont leur source notée dans `historique.json` (règle
    « Vraie info ou fake news ? »). Source manquante ou doute : BLOQUANT.
-5. **Protection des mineurs dans la légende et la vidéo** : aucun lien (seulement « lien en bio »), aucun prix ni
+5. **Protection des mineurs dans la légende et la vidéo** : aucun lien, aucun prix ni
    « gratuit », aucun code promo, aucun jeu-concours, aucune invitation en message privé. L'appel à commenter ne
    demande **jamais** d'info personnelle (âge exact, ville, école, nom, photo, autre réseau) : « Tu es en quelle
    classe ? » ou « zone A, B ou C ? » sont permis, « Tu es dans quel collège ? » ne l'est pas. Sinon : BLOQUANT.
-6. **Sujets sensibles** : pas de détail violent ou choquant, pas de politique actuelle, pas d'avis religieux,
-   médical ou juridique. Un sujet de harcèlement ou de mal-être cite les numéros officiels (**3018** harcèlement
+6. **Sujets sensibles** : pas de détail violent ou choquant, pas de politique partisane, pas d'avis religieux,
+   médical ou juridique. Pour l'Actu monde, la liste des sujets interdits de la section « Format Actu monde » s'applique
+   en entier. Un sujet de harcèlement ou de mal-être cite les numéros officiels (**3018** harcèlement
    et violences numériques, **3114** prévention du suicide, **119** enfance en danger). Sinon : BLOQUANT.
 7. **Publicité** : aucun partenariat ni produit offert sans accord de l'utilisateur ; s'il y en a un, mention
    « Publicité » obligatoire. Toute nouveauté de ce type : À SIGNALER.
@@ -300,11 +365,11 @@ Règles complètes : skill local `conformite-contenu` de l'utilisateur (pour tou
    **Ne jamais oublier `allowComment: true`** : sans lui, Posty envoie `false` par défaut et la vidéo sort avec les
    commentaires désactivés (constaté le 22/11/2026 sur toutes les vidéos TikTok publiées jusque-là).
    YouTube : metadata `{"title": ≤ 100 caractères, "privacyStatus": "public", "visibility": "public"}`, description
-   avec le lien du site et #shorts. (Le 20/11/2026, toutes les vidéos YouTube étaient arrivées en **privé** : sans ces
+   = la légende sans lien + #shorts (plus de lien vers le site depuis le 20/12/2026). (Le 20/11/2026, toutes les vidéos YouTube étaient arrivées en **privé** : sans ces
    deux champs, Posty les envoie peut-être en privé. Au contrôle de l'étape 8, ouvre le lien YouTube : si la page dit
    « Vidéo privée », signale-le dans la notification.)
-7. Légende Instagram / TikTok : 1 phrase d'accroche + appel à commenter (« Ton score ? ») + « Révise comme dans un jeu
-   sur RéviLeague 🏆 (lien en bio) » + 5 à 8 hashtags pertinents (#revisions #brevet #bac #college #lycee + matières).
+7. Légende Instagram / TikTok : 1 phrase d'accroche + appel à commenter (une vraie question) + appel au partage +
+   « 🔔 Abonne-toi pour l'actu du jour » + **5 hashtags maximum** (limite Instagram depuis décembre 2025). Jamais de lien.
 8. **Contrôle de la publication précédente** : chaque routine relit avec `get_post` le post programmé par la routine
    d'avant (dernier `posty_post_id` de `historique.json`) et note dans l'historique le statut par réseau. Si Instagram a
    échoué : publier en secours avec Windsor `execute_action` (`create_video_post`, params

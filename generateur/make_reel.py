@@ -155,12 +155,12 @@ def xp_block(im, t, t0, t_end, xp, y=1665):
 def cta(im, t, t0):
     p = prog(t, t0, 0.5)
     def c(dr):
-        ctext(dr, 640 + 40 * (1 - p), "Révise comme\ndans un jeu.", F("Bold", 100), WHITE + (255,), 6)
-        ctext(dr, 940 + 40 * (1 - p), "XP  •  Rangs  •  Classements\nde la 6e à la Terminale", F("Medium", 50), GREY + (255,), 16)
+        # site abandonné le 20/12/2026 (demande de l'utilisateur) : la fin invite à s'abonner, sans lien
+        ctext(dr, 640 + 40 * (1 - p), "L'actu de l'école\net du monde", F("Bold", 100), WHITE + (255,), 6)
+        ctext(dr, 940 + 40 * (1 - p), "chaque jour sur @revileague", F("Medium", 50), GREY + (255,), 16)
         bw = 760; x0 = (W - bw) / 2
         dr.rounded_rectangle([x0, 1200, x0 + bw, 1350], 75, fill=GOLD + (255,))
-        dr.text((W / 2, 1275), "Rejoins la Ligue", font=F("Bold", 64), fill=NAVY + (255,), anchor="mm")
-        ctext(dr, 1400, "Lien en bio", F("Medium", 48), CYAN + (255,))
+        dr.text((W / 2, 1275), "Abonne-toi", font=F("Bold", 64), fill=NAVY + (255,), anchor="mm")
     im.alpha_composite(layer(c, p))
 
 # ---------------------------------------------------------------- QUESTION (pièces communes quiz / série)
@@ -415,7 +415,7 @@ def serie(spec):
     v_e = [tts((q.get("dit_explication") or say(f"Réponse {'ABCD'[q['answer']]} : {q['options'][q['answer']]}. {q['explain']}"))
                + (" " + BAIT[k] if k in BAIT else "")) for k, q in enumerate(qs)]
     v_score = tts(f"Alors, ton score sur {n} ? Dis-le en commentaire !")
-    v_cta = tts("Révise comme dans un jeu. Rejoins la Ligue, lien en bio !")
+    v_cta = tts("Abonne-toi pour ne rien rater de l'actu !")
     print("Voix off :", "oui" if v_intro else "non (FISH_API_KEY absente)")
     imgs = [q_image(q) for q in qs]
 
@@ -550,7 +550,7 @@ def astuce(spec):
             l = say(l); txt += " " + l + ("" if l[-1:] in ".?!" else ".")
         return txt + " Exemple : " + say(info["example"]) + "."
     v_i = [tts(i.get("dit") or lire(i)) for i in infos]
-    v_end = tts(f"Tu en connaissais combien sur {n} ? Dis-le en commentaire ! Révise comme dans un jeu, rejoins la Ligue, lien en bio !")
+    v_end = tts(f"Tu en connaissais combien sur {n} ? Dis-le en commentaire ! Abonne-toi pour ne rien rater !")
     print("Voix off :", "oui" if v_intro else "non (FISH_API_KEY absente)")
 
     T_INTRO = max(1.8, 0.2 + dur(v_intro) + 0.3)
@@ -665,7 +665,7 @@ def info(spec):
     # appel au partage au MILIEU de la vidéo (demande de l'utilisateur, 29/11) : même ceux qui ne vont pas au bout le voient
     v_p = tts(spec["partage"]) if spec.get("partage") else None
     v_q = tts(say(spec.get("question", "Tu le savais ?")) + " Dis-le en commentaire !")
-    v_cta = tts("Révise comme dans un jeu. Rejoins la Ligue, lien en bio !")
+    v_cta = tts("Abonne-toi pour ne rien rater de l'actu !")
     print("Voix off :", "oui" if v_hook else "non (FISH_API_KEY absente)")
 
     T0 = max(2.6, 0.3 + dur(v_hook) + 0.3)            # 1re ligne dévoilée après l'accroche
@@ -715,7 +715,7 @@ def info(spec):
                 im.alpha_composite(layer(lambda dr: ctext(dr, 640 + 40 * (1 - prog(t, T_Q, 0.5)),
                     spec.get("question", "Tu le savais ?"), fit(spec.get("question", "Tu le savais ?"), "Bold", 96, W - 160), GOLD + (255,)), a))
                 im.alpha_composite(layer(lambda dr: ctext(dr, 840, "Dis-le en commentaire !", F("Medium", 56), WHITE + (255,)), a))
-                if t >= T_XP: xp_block(im, t, T_XP, T_CTA, spec.get("xp", 100))
+                pass  # plus de bloc XP dans les infos (site abandonné le 20/12/2026)
             else:
                 cta(im, t, T_CTA)
             return im.convert("RGB")
