@@ -12,16 +12,16 @@
     "17981348424161693"
   ],
   "story_en_attente": {
-    "date": "2026-12-19",
-    "badge": "6e • Géographie",
-    "question": "Quelle est la capitale\ndu Portugal ?",
+    "date": "2026-12-20",
+    "badge": "6e • Maths",
+    "question": "Combien font\n7 x 8 ?",
     "options": [
-      "Porto",
-      "Lisbonne",
-      "Madrid"
+      "54",
+      "56",
+      "64"
     ],
-    "reponse": "Lisbonne",
-    "explication": "Lisbonne est la capitale du Portugal,\nsur le Tage, au bord de l'océan Atlantique.\nPorto est la 2e ville du pays."
+    "reponse": "56",
+    "explication": "7 x 8 = 56.\nAstuce : 5, 6, 7, 8 -> 56 = 7 x 8 !"
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -51,6 +51,7 @@
     "peintre de la Joconde (Léonard de Vinci)",
     "plus grand animal du monde (baleine bleue)",
     "pluriel de « bijou » (bijoux)",
-    "capitale du Portugal (Lisbonne)"
+    "capitale du Portugal (Lisbonne)",
+    "7 x 8 (56)"
   ]
 }
