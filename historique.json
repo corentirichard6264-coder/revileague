@@ -30935,7 +30935,8 @@
   "question": "« Bleu » en anglais ?",
   "source": "vocabulaire anglais 6e (Larousse bilingue)",
   "image": "banque clouds",
-  "image_query": "blue sky clouds"
+  "image_query": "blue sky clouds",
+  "controle": "2026-12-20 09:21 (routine Info actu) : delivered Instagram (reel DhKQ-o6hYJE) + TikTok + YouTube (xDtbcar--W0, privacyStatus public) à 7h41"
  },
  {
   "date": "2026-12-20T06:03+01:00",
@@ -30969,7 +30970,8 @@
   "question": "6 × 7 = ?",
   "source": "table de multiplication de 6",
   "image": "banque abacus",
-  "image_query": "wooden abacus"
+  "image_query": "wooden abacus",
+  "controle": "2026-12-20 09:21 (routine Info actu) : delivered Instagram (reel DhKQ-o6hYJE) + TikTok + YouTube (xDtbcar--W0, privacyStatus public) à 7h41"
  },
  {
   "date": "2026-12-20T06:03+01:00",
@@ -31003,7 +31005,8 @@
   "question": "Lequel est un oiseau ?",
   "source": "classification du vivant 6e (plumes, bec : oiseaux)",
   "image": "aucune (Openverse 429)",
-  "image_query": "penguin"
+  "image_query": "penguin",
+  "controle": "2026-12-20 09:21 (routine Info actu) : delivered Instagram (reel DhKQ-o6hYJE) + TikTok + YouTube (xDtbcar--W0, privacyStatus public) à 7h41"
  },
  {
   "date": "2026-12-20T06:03+01:00",
@@ -31037,7 +31040,8 @@
   "question": "Quel roi était surnommé\nle Roi-Soleil ?",
   "source": "programme d'histoire 4e (monarchie absolue, Louis XIV)",
   "image": "banque quill-ink",
-  "image_query": "palace of versailles"
+  "image_query": "palace of versailles",
+  "controle": "2026-12-20 09:21 (routine Info actu) : delivered Instagram (reel DhKQ-o6hYJE) + TikTok + YouTube (xDtbcar--W0, privacyStatus public) à 7h41"
  },
  {
   "date": "2026-12-20T06:03+01:00",
@@ -31071,7 +31075,8 @@
   "question": "Planète la plus éloignée\ndu Soleil ?",
   "source": "Union astronomique internationale, résolution B5 (2006)",
   "image": "openverse flickr 291707648",
-  "image_query": "neptune planet voyager"
+  "image_query": "neptune planet voyager",
+  "controle": "2026-12-20 09:21 (routine Info actu) : delivered Instagram (reel DhKQ-o6hYJE) + TikTok + YouTube (xDtbcar--W0, privacyStatus public) à 7h41"
  },
  {
   "date": "2026-12-20T06:03+01:00",
@@ -31105,7 +31110,8 @@
   "question": "Capitale du Brésil ?",
   "source": "Brasília inaugurée capitale le 21 avril 1960 (Larousse)",
   "image": "banque world-globe-desk",
-  "image_query": "brasilia cathedral"
+  "image_query": "brasilia cathedral",
+  "controle": "2026-12-20 09:21 (routine Info actu) : delivered Instagram (reel DhKQ-o6hYJE) + TikTok + YouTube (xDtbcar--W0, privacyStatus public) à 7h41"
  },
  {
   "date": "2026-12-20T06:03+01:00",
@@ -31139,7 +31145,8 @@
   "question": "« J'avais mangé » :\nquel temps ?",
   "source": "conjugaison 4e (Bescherelle)",
   "image": "banque pencil-writing",
-  "image_query": "pencil notebook"
+  "image_query": "pencil notebook",
+  "controle": "2026-12-20 09:21 (routine Info actu) : delivered Instagram (reel DhKQ-o6hYJE) + TikTok + YouTube (xDtbcar--W0, privacyStatus public) à 7h41"
  },
  {
   "date": "2026-12-20T06:03+01:00",
@@ -31173,6 +31180,247 @@
   "question": "1/2 + 1/3 = ?",
   "source": "calcul de fractions, même dénominateur (programme cycle 4)",
   "image": "banque pizza-fractions",
-  "image_query": "pizza slices"
+  "image_query": "pizza slices",
+  "controle": "2026-12-20 09:21 (routine Info actu) : delivered Instagram (reel DhKQ-o6hYJE) + TikTok + YouTube (xDtbcar--W0, privacyStatus public) à 7h41"
+ },
+ {
+  "date": "2026-12-20T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "2de-1re-Tle",
+  "matiere": "orientation",
+  "hook": "Spécialités :\n23,9 % des 1re\nont choisi ce trio",
+  "stamp": "OFFICIEL",
+  "source": "onisep.fr, actualité « Lycée général : les trois combinaisons de spécialités les plus choisies » (publiée le 18/02/2026, relue le 20/12/2026) ; règle 3 spécialités en 1re / 2 en Tle et choix définitif en mai : pages Onisep relues le 20/12/2026",
+  "sources": [
+   "https://www.onisep.fr/actualites/lycee-general-les-trois-combinaisons-de-specialites-les-plus-choisies",
+   "https://www.onisep.fr/formation/apres-la-2-les-poursuites-d-etudes/les-enseignements-de-specialite-en-voie-generale",
+   "https://www.onisep.fr/orientation/le-role-des-parents-dans-l-orientation-de-leurs-enfants/comment-aider-son-enfant-a-choisir-ses-enseignements-de-specialite-au-lycee-general-et-technologique"
+  ],
+  "fichier": "reels/2026-12-20-actu.mp4",
+  "couverture": "reels/2026-12-20-actu-cover.jpg",
+  "cover_text": "Spécialités :\nle top 3 des élèves",
+  "cover_banque": "science-lab",
+  "duree_s": 69.3,
+  "voix_off": true,
+  "remarque": "Aucune idée IDEES.md éligible aujourd'hui (I18 fenêtre 02/01, I14 05/01, I05/I08 = 8, I13 = 7). Recherche : service-public « Ce qui change en janvier 2027 » (A18706, 16/12) sans sujet élève nouveau (concours général collège et Erasmus+ déjà traités, Mon Master hors cible) ; annonces lycée du 07/12 écartées (politique, cf. I15) ; education.gouv.fr, eduscol, parcoursup et legifrance en 403 depuis le cloud. Sujet onisep.fr jamais traité, utile aux 2de avant le choix de mai. Chiffres recopiés exactement (pas d'arrondi « 1 sur 4 ») ; coefficients de la page Onisep volontairement omis (bac 2027 modifié). Heure : 10, 12, 13 à égalité (7 fois chacune), 11 exclue (veille) ; tirage 10h53.",
+  "heure_publication": "10",
+  "publie_a": "2026-12-20T10:53:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote de 2de",
+  "compte_a_rebours": "J-176 avant le bac",
+  "conformite": "OK",
+  "posty_post_id": "p0mxvkustqpk8mh38ol",
+  "posty_media_id": "med0mxvkuadecgd2tffxh",
+  "question_n": 1,
+  "sujet": "Spécialités du lycée général, les 3 combinaisons les plus choisies en 1re (Onisep, 18/02/2026 : maths-PC-SVT 23,9 % ; HGGSP-LLCER-SES 7,6 % ; maths-HGGSP-SES 6,5 % ; en Tle maths-PC 21,1 %, HGGSP-SES 12,9 % ; 3 spécialités en 1re, 2 en Tle, choix définitif en mai) : en 1re = 3 spécialités",
+  "question": "3 spécialités",
+  "dit": "En première générale, tu choisis trois spécialités parmi treize. Et en terminale, tu n'en gardes que deux."
+ },
+ {
+  "date": "2026-12-20T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "2de-1re-Tle",
+  "matiere": "orientation",
+  "hook": "Spécialités :\n23,9 % des 1re\nont choisi ce trio",
+  "stamp": "OFFICIEL",
+  "source": "onisep.fr, actualité « Lycée général : les trois combinaisons de spécialités les plus choisies » (publiée le 18/02/2026, relue le 20/12/2026) ; règle 3 spécialités en 1re / 2 en Tle et choix définitif en mai : pages Onisep relues le 20/12/2026",
+  "sources": [
+   "https://www.onisep.fr/actualites/lycee-general-les-trois-combinaisons-de-specialites-les-plus-choisies",
+   "https://www.onisep.fr/formation/apres-la-2-les-poursuites-d-etudes/les-enseignements-de-specialite-en-voie-generale",
+   "https://www.onisep.fr/orientation/le-role-des-parents-dans-l-orientation-de-leurs-enfants/comment-aider-son-enfant-a-choisir-ses-enseignements-de-specialite-au-lycee-general-et-technologique"
+  ],
+  "fichier": "reels/2026-12-20-actu.mp4",
+  "couverture": "reels/2026-12-20-actu-cover.jpg",
+  "cover_text": "Spécialités :\nle top 3 des élèves",
+  "cover_banque": "science-lab",
+  "duree_s": 69.3,
+  "voix_off": true,
+  "remarque": "Aucune idée IDEES.md éligible aujourd'hui (I18 fenêtre 02/01, I14 05/01, I05/I08 = 8, I13 = 7). Recherche : service-public « Ce qui change en janvier 2027 » (A18706, 16/12) sans sujet élève nouveau (concours général collège et Erasmus+ déjà traités, Mon Master hors cible) ; annonces lycée du 07/12 écartées (politique, cf. I15) ; education.gouv.fr, eduscol, parcoursup et legifrance en 403 depuis le cloud. Sujet onisep.fr jamais traité, utile aux 2de avant le choix de mai. Chiffres recopiés exactement (pas d'arrondi « 1 sur 4 ») ; coefficients de la page Onisep volontairement omis (bac 2027 modifié). Heure : 10, 12, 13 à égalité (7 fois chacune), 11 exclue (veille) ; tirage 10h53.",
+  "heure_publication": "10",
+  "publie_a": "2026-12-20T10:53:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote de 2de",
+  "compte_a_rebours": "J-176 avant le bac",
+  "conformite": "OK",
+  "posty_post_id": "p0mxvkustqpk8mh38ol",
+  "posty_media_id": "med0mxvkuadecgd2tffxh",
+  "question_n": 2,
+  "sujet": "Spécialités du lycée général, les 3 combinaisons les plus choisies en 1re (Onisep, 18/02/2026 : maths-PC-SVT 23,9 % ; HGGSP-LLCER-SES 7,6 % ; maths-HGGSP-SES 6,5 % ; en Tle maths-PC 21,1 %, HGGSP-SES 12,9 % ; 3 spécialités en 1re, 2 en Tle, choix définitif en mai) : n°1 : 23,9 % = maths PC SVT",
+  "question": "maths PC SVT",
+  "dit": "Numéro un, et de très loin : maths, physique-chimie et SVT. 23,9 % des élèves de première la choisissent, souvent pour viser la santé, les prépas ou les écoles d'ingénieurs."
+ },
+ {
+  "date": "2026-12-20T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "2de-1re-Tle",
+  "matiere": "orientation",
+  "hook": "Spécialités :\n23,9 % des 1re\nont choisi ce trio",
+  "stamp": "OFFICIEL",
+  "source": "onisep.fr, actualité « Lycée général : les trois combinaisons de spécialités les plus choisies » (publiée le 18/02/2026, relue le 20/12/2026) ; règle 3 spécialités en 1re / 2 en Tle et choix définitif en mai : pages Onisep relues le 20/12/2026",
+  "sources": [
+   "https://www.onisep.fr/actualites/lycee-general-les-trois-combinaisons-de-specialites-les-plus-choisies",
+   "https://www.onisep.fr/formation/apres-la-2-les-poursuites-d-etudes/les-enseignements-de-specialite-en-voie-generale",
+   "https://www.onisep.fr/orientation/le-role-des-parents-dans-l-orientation-de-leurs-enfants/comment-aider-son-enfant-a-choisir-ses-enseignements-de-specialite-au-lycee-general-et-technologique"
+  ],
+  "fichier": "reels/2026-12-20-actu.mp4",
+  "couverture": "reels/2026-12-20-actu-cover.jpg",
+  "cover_text": "Spécialités :\nle top 3 des élèves",
+  "cover_banque": "science-lab",
+  "duree_s": 69.3,
+  "voix_off": true,
+  "remarque": "Aucune idée IDEES.md éligible aujourd'hui (I18 fenêtre 02/01, I14 05/01, I05/I08 = 8, I13 = 7). Recherche : service-public « Ce qui change en janvier 2027 » (A18706, 16/12) sans sujet élève nouveau (concours général collège et Erasmus+ déjà traités, Mon Master hors cible) ; annonces lycée du 07/12 écartées (politique, cf. I15) ; education.gouv.fr, eduscol, parcoursup et legifrance en 403 depuis le cloud. Sujet onisep.fr jamais traité, utile aux 2de avant le choix de mai. Chiffres recopiés exactement (pas d'arrondi « 1 sur 4 ») ; coefficients de la page Onisep volontairement omis (bac 2027 modifié). Heure : 10, 12, 13 à égalité (7 fois chacune), 11 exclue (veille) ; tirage 10h53.",
+  "heure_publication": "10",
+  "publie_a": "2026-12-20T10:53:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote de 2de",
+  "compte_a_rebours": "J-176 avant le bac",
+  "conformite": "OK",
+  "posty_post_id": "p0mxvkustqpk8mh38ol",
+  "posty_media_id": "med0mxvkuadecgd2tffxh",
+  "question_n": 3,
+  "sujet": "Spécialités du lycée général, les 3 combinaisons les plus choisies en 1re (Onisep, 18/02/2026 : maths-PC-SVT 23,9 % ; HGGSP-LLCER-SES 7,6 % ; maths-HGGSP-SES 6,5 % ; en Tle maths-PC 21,1 %, HGGSP-SES 12,9 % ; 3 spécialités en 1re, 2 en Tle, choix définitif en mai) : n°2 : 7,6 % = HGGSP LLCER SES",
+  "question": "HGGSP LLCER SES",
+  "dit": "Numéro deux : histoire-géo géopolitique, langues étrangères et sciences économiques et sociales. 7,6 % des élèves, souvent attirés par le droit, la com ou le journalisme."
+ },
+ {
+  "date": "2026-12-20T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "2de-1re-Tle",
+  "matiere": "orientation",
+  "hook": "Spécialités :\n23,9 % des 1re\nont choisi ce trio",
+  "stamp": "OFFICIEL",
+  "source": "onisep.fr, actualité « Lycée général : les trois combinaisons de spécialités les plus choisies » (publiée le 18/02/2026, relue le 20/12/2026) ; règle 3 spécialités en 1re / 2 en Tle et choix définitif en mai : pages Onisep relues le 20/12/2026",
+  "sources": [
+   "https://www.onisep.fr/actualites/lycee-general-les-trois-combinaisons-de-specialites-les-plus-choisies",
+   "https://www.onisep.fr/formation/apres-la-2-les-poursuites-d-etudes/les-enseignements-de-specialite-en-voie-generale",
+   "https://www.onisep.fr/orientation/le-role-des-parents-dans-l-orientation-de-leurs-enfants/comment-aider-son-enfant-a-choisir-ses-enseignements-de-specialite-au-lycee-general-et-technologique"
+  ],
+  "fichier": "reels/2026-12-20-actu.mp4",
+  "couverture": "reels/2026-12-20-actu-cover.jpg",
+  "cover_text": "Spécialités :\nle top 3 des élèves",
+  "cover_banque": "science-lab",
+  "duree_s": 69.3,
+  "voix_off": true,
+  "remarque": "Aucune idée IDEES.md éligible aujourd'hui (I18 fenêtre 02/01, I14 05/01, I05/I08 = 8, I13 = 7). Recherche : service-public « Ce qui change en janvier 2027 » (A18706, 16/12) sans sujet élève nouveau (concours général collège et Erasmus+ déjà traités, Mon Master hors cible) ; annonces lycée du 07/12 écartées (politique, cf. I15) ; education.gouv.fr, eduscol, parcoursup et legifrance en 403 depuis le cloud. Sujet onisep.fr jamais traité, utile aux 2de avant le choix de mai. Chiffres recopiés exactement (pas d'arrondi « 1 sur 4 ») ; coefficients de la page Onisep volontairement omis (bac 2027 modifié). Heure : 10, 12, 13 à égalité (7 fois chacune), 11 exclue (veille) ; tirage 10h53.",
+  "heure_publication": "10",
+  "publie_a": "2026-12-20T10:53:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote de 2de",
+  "compte_a_rebours": "J-176 avant le bac",
+  "conformite": "OK",
+  "posty_post_id": "p0mxvkustqpk8mh38ol",
+  "posty_media_id": "med0mxvkuadecgd2tffxh",
+  "question_n": 4,
+  "sujet": "Spécialités du lycée général, les 3 combinaisons les plus choisies en 1re (Onisep, 18/02/2026 : maths-PC-SVT 23,9 % ; HGGSP-LLCER-SES 7,6 % ; maths-HGGSP-SES 6,5 % ; en Tle maths-PC 21,1 %, HGGSP-SES 12,9 % ; 3 spécialités en 1re, 2 en Tle, choix définitif en mai) : n°3 : 6,5 % = maths HGGSP SES",
+  "question": "maths HGGSP SES",
+  "dit": "Numéro trois : maths, histoire-géo géopolitique et sciences économiques et sociales. 6,5 % des élèves, pour garder les maths et viser l'économie, la gestion ou une école de commerce."
+ },
+ {
+  "date": "2026-12-20T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "2de-1re-Tle",
+  "matiere": "orientation",
+  "hook": "Spécialités :\n23,9 % des 1re\nont choisi ce trio",
+  "stamp": "OFFICIEL",
+  "source": "onisep.fr, actualité « Lycée général : les trois combinaisons de spécialités les plus choisies » (publiée le 18/02/2026, relue le 20/12/2026) ; règle 3 spécialités en 1re / 2 en Tle et choix définitif en mai : pages Onisep relues le 20/12/2026",
+  "sources": [
+   "https://www.onisep.fr/actualites/lycee-general-les-trois-combinaisons-de-specialites-les-plus-choisies",
+   "https://www.onisep.fr/formation/apres-la-2-les-poursuites-d-etudes/les-enseignements-de-specialite-en-voie-generale",
+   "https://www.onisep.fr/orientation/le-role-des-parents-dans-l-orientation-de-leurs-enfants/comment-aider-son-enfant-a-choisir-ses-enseignements-de-specialite-au-lycee-general-et-technologique"
+  ],
+  "fichier": "reels/2026-12-20-actu.mp4",
+  "couverture": "reels/2026-12-20-actu-cover.jpg",
+  "cover_text": "Spécialités :\nle top 3 des élèves",
+  "cover_banque": "science-lab",
+  "duree_s": 69.3,
+  "voix_off": true,
+  "remarque": "Aucune idée IDEES.md éligible aujourd'hui (I18 fenêtre 02/01, I14 05/01, I05/I08 = 8, I13 = 7). Recherche : service-public « Ce qui change en janvier 2027 » (A18706, 16/12) sans sujet élève nouveau (concours général collège et Erasmus+ déjà traités, Mon Master hors cible) ; annonces lycée du 07/12 écartées (politique, cf. I15) ; education.gouv.fr, eduscol, parcoursup et legifrance en 403 depuis le cloud. Sujet onisep.fr jamais traité, utile aux 2de avant le choix de mai. Chiffres recopiés exactement (pas d'arrondi « 1 sur 4 ») ; coefficients de la page Onisep volontairement omis (bac 2027 modifié). Heure : 10, 12, 13 à égalité (7 fois chacune), 11 exclue (veille) ; tirage 10h53.",
+  "heure_publication": "10",
+  "publie_a": "2026-12-20T10:53:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote de 2de",
+  "compte_a_rebours": "J-176 avant le bac",
+  "conformite": "OK",
+  "posty_post_id": "p0mxvkustqpk8mh38ol",
+  "posty_media_id": "med0mxvkuadecgd2tffxh",
+  "question_n": 5,
+  "sujet": "Spécialités du lycée général, les 3 combinaisons les plus choisies en 1re (Onisep, 18/02/2026 : maths-PC-SVT 23,9 % ; HGGSP-LLCER-SES 7,6 % ; maths-HGGSP-SES 6,5 % ; en Tle maths-PC 21,1 %, HGGSP-SES 12,9 % ; 3 spécialités en 1re, 2 en Tle, choix définitif en mai) : Tle n°1 = maths PC : 21,1 %",
+  "question": "maths PC : 21,1 %",
+  "dit": "En terminale, il faut abandonner une spécialité. Le duo le plus gardé : maths et physique-chimie, pour 21,1 % des élèves."
+ },
+ {
+  "date": "2026-12-20T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "info",
+  "format": "Info actu",
+  "niveau": "2de-1re-Tle",
+  "matiere": "orientation",
+  "hook": "Spécialités :\n23,9 % des 1re\nont choisi ce trio",
+  "stamp": "OFFICIEL",
+  "source": "onisep.fr, actualité « Lycée général : les trois combinaisons de spécialités les plus choisies » (publiée le 18/02/2026, relue le 20/12/2026) ; règle 3 spécialités en 1re / 2 en Tle et choix définitif en mai : pages Onisep relues le 20/12/2026",
+  "sources": [
+   "https://www.onisep.fr/actualites/lycee-general-les-trois-combinaisons-de-specialites-les-plus-choisies",
+   "https://www.onisep.fr/formation/apres-la-2-les-poursuites-d-etudes/les-enseignements-de-specialite-en-voie-generale",
+   "https://www.onisep.fr/orientation/le-role-des-parents-dans-l-orientation-de-leurs-enfants/comment-aider-son-enfant-a-choisir-ses-enseignements-de-specialite-au-lycee-general-et-technologique"
+  ],
+  "fichier": "reels/2026-12-20-actu.mp4",
+  "couverture": "reels/2026-12-20-actu-cover.jpg",
+  "cover_text": "Spécialités :\nle top 3 des élèves",
+  "cover_banque": "science-lab",
+  "duree_s": 69.3,
+  "voix_off": true,
+  "remarque": "Aucune idée IDEES.md éligible aujourd'hui (I18 fenêtre 02/01, I14 05/01, I05/I08 = 8, I13 = 7). Recherche : service-public « Ce qui change en janvier 2027 » (A18706, 16/12) sans sujet élève nouveau (concours général collège et Erasmus+ déjà traités, Mon Master hors cible) ; annonces lycée du 07/12 écartées (politique, cf. I15) ; education.gouv.fr, eduscol, parcoursup et legifrance en 403 depuis le cloud. Sujet onisep.fr jamais traité, utile aux 2de avant le choix de mai. Chiffres recopiés exactement (pas d'arrondi « 1 sur 4 ») ; coefficients de la page Onisep volontairement omis (bac 2027 modifié). Heure : 10, 12, 13 à égalité (7 fois chacune), 11 exclue (veille) ; tirage 10h53.",
+  "heure_publication": "10",
+  "publie_a": "2026-12-20T10:53:00+01:00",
+  "statut": "scheduled",
+  "reseaux_programmes": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "partage": "Envoie-la à ton pote de 2de",
+  "compte_a_rebours": "J-176 avant le bac",
+  "conformite": "OK",
+  "posty_post_id": "p0mxvkustqpk8mh38ol",
+  "posty_media_id": "med0mxvkuadecgd2tffxh",
+  "question_n": 6,
+  "sujet": "Spécialités du lycée général, les 3 combinaisons les plus choisies en 1re (Onisep, 18/02/2026 : maths-PC-SVT 23,9 % ; HGGSP-LLCER-SES 7,6 % ; maths-HGGSP-SES 6,5 % ; en Tle maths-PC 21,1 %, HGGSP-SES 12,9 % ; 3 spécialités en 1re, 2 en Tle, choix définitif en mai) : Tle n°2 = HGGSP SES : 12,9 %",
+  "question": "HGGSP SES : 12,9 %",
+  "dit": "Juste derrière, 12,9 % des élèves de terminale gardent histoire-géo géopolitique et sciences économiques et sociales."
  }
 ]
