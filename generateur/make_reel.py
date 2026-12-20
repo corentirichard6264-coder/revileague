@@ -367,10 +367,13 @@ def quiz_bg():
         bg = bg.convert("RGBA"); bg.alpha_composite(pat); _qbg.append(bg.convert("RGB"))
     return _qbg[0]
 
+CREDITS = {}  # url -> crédit des photos CC BY / CC BY-SA utilisées (à recopier dans la légende, licence oblige)
+USED_CREDITS = []
+
 def q_image(q, size=None, radius=30):
     """Image d'illustration : q["image"] (URL) ou q["image_query"] (recherche Openverse, domaine public / CC0
     uniquement, donc sans droits ni crédit). None si rien ne se charge : la carte se passe d'image."""
-    import io, urllib.parse, urllib.request
+    import io, urllib.error, urllib.parse, urllib.request
     urls = [q["image"]] if q.get("image") else []
     if q.get("banque"):  # banque d'images maison (banque/<slug>.jpg ou banque/covers/<slug>.jpg), prioritaire
         root = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "banque")
@@ -378,14 +381,60 @@ def q_image(q, size=None, radius=30):
         if found: urls = ["file:" + urllib.request.pathname2url(found[0])] + urls
         else: print("Image : banque introuvable :", q["banque"], "-> Openverse")
     if len(urls) <= (1 if q.get("image") else 0) and q.get("image_query"):
-        api = ("https://api.openverse.org/v1/images/?license=cc0,pdm&mature=false&page_size=8&q="
-               + urllib.parse.quote(q["image_query"]))
-        try:
-            req = urllib.request.Request(api, headers={"User-Agent": "revileague-reels/1.0"})
-            res = json.load(urllib.request.urlopen(req, timeout=20))["results"]
-            urls = [r["url"] for r in res if (r.get("width") or 0) >= 500]
-        except Exception as e:
-            print("Image : recherche échouée :", e)
+        big = (size or (0, 0))[1] >= 1000  # image plein écran : il faut une grande photo
+        if os.environ.get("PEXELS_API_KEY"):  # Pexels : photos pro, licence libre sans crédit obligatoire
+            try:
+                req = urllib.request.Request("https://api.pexels.com/v1/search?per_page=6&orientation="
+                                             + ("portrait" if big else "landscape") + "&query=" + urllib.parse.quote(q["image_query"]),
+                                             headers={"Authorization": os.environ["PEXELS_API_KEY"], "User-Agent": "revileague-reels/1.0"})
+                urls += [r["src"]["large2x"] for r in json.load(urllib.request.urlopen(req, timeout=20))["photos"]]
+            except Exception as e:
+                print("Image : Pexels échoué :", e)
+        # Wikimedia Commons (sans clé, pas de limite serrée) : domaine public, CC0, CC BY et CC BY-SA (crédit noté,
+        # recopié dans la légende) ; jamais NC (pas d'usage commercial) ni ND (pas de recadrage). Grandes photos.
+        if len(urls) <= (1 if q.get("image") else 0):
+            api = ("https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6"
+                   "&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&gsrsearch="
+                   + urllib.parse.quote(q["image_query"] + " filetype:bitmap"))
+            try:
+                req = urllib.request.Request(api, headers={"User-Agent": "revileague-reels/1.0 (educational shorts)"})
+                for essai in range(4):  # « Search is currently too busy » arrive par moments : on réessaie
+                    rep = json.load(urllib.request.urlopen(req, timeout=20))
+                    if "error" not in rep: break
+                    import time; time.sleep(4 * (essai + 1))
+                pages = rep.get("query", {}).get("pages", {}).values()
+                ok = []
+                for pg in sorted(pages, key=lambda x: x.get("index", 99)):
+                    ii = (pg.get("imageinfo") or [{}])[0]; lic = ii.get("extmetadata", {}).get("LicenseShortName", {}).get("value", "").lower()
+                    libre = "public domain" in lic or lic in ("cc0", "pd") or lic.startswith("cc0")
+                    by = lic.startswith("cc by") and "nc" not in lic and "nd" not in lic
+                    if (libre or by) and (ii.get("width") or 0) >= (1200 if big else 600) \
+                            and not pg.get("title", "").lower().endswith((".svg", ".gif", ".tif", ".tiff")):
+                        u = ii.get("thumburl") or ii["url"]; ok.append(u)
+                        if by:
+                            import re
+                            art = re.sub(r"<[^>]+>", "", ii.get("extmetadata", {}).get("Artist", {}).get("value", "")).strip() or "auteur inconnu"
+                            CREDITS[u] = f"{art[:60]} ({ii['extmetadata']['LicenseShortName']['value']}, Wikimedia Commons)"
+                urls += ok
+            except Exception as e:
+                print("Image : Commons échoué :", e)
+        # Openverse domaine public / CC0, PHOTOS seulement (les dessins et cliparts sortaient trop souvent), grandes d'abord
+        for cat in ("&category=photograph", ""):
+            if len(urls) > (1 if q.get("image") else 0): break
+            api = ("https://api.openverse.org/v1/images/?license=cc0,pdm&mature=false&page_size=20" + cat + "&q="
+                   + urllib.parse.quote(q["image_query"]))
+            try:
+                req = urllib.request.Request(api, headers={"User-Agent": "revileague-reels/1.0"})
+                for essai in range(3):  # Openverse limite les recherches anonymes à la minute (HTTP 429) : on patiente
+                    try:
+                        res = json.load(urllib.request.urlopen(req, timeout=20))["results"]; break
+                    except urllib.error.HTTPError as e:
+                        if e.code != 429 or essai == 2: raise
+                        import time; time.sleep(20 * (essai + 1))
+                res = [r for r in res if (r.get("width") or 0) >= (900 if big else 500)] or [r for r in res if (r.get("width") or 0) >= 500]
+                urls += [r["url"] for r in sorted(res, key=lambda r: -(r.get("width") or 0) * (r.get("height") or 0))]
+            except Exception as e:
+                print("Image : recherche échouée :", e)
     for u in urls[:4]:
         try:
             req = urllib.request.Request(u, headers={"User-Agent": "revileague-reels/1.0"})
@@ -399,6 +448,7 @@ def q_image(q, size=None, radius=30):
         im = im.crop((x, y, x + tw, y + th)).convert("RGBA")
         if radius:
             m = Image.new("L", (tw, th), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, tw, th], radius, fill=255); im.putalpha(m)
+        if u in CREDITS and CREDITS[u] not in USED_CREDITS: USED_CREDITS.append(CREDITS[u])
         print("Image :", u); return im
     if q.get("image") or q.get("image_query") or q.get("banque"): print("Image : aucune image chargée pour", repr(q.get("question", "la couverture")))
     return None
@@ -799,11 +849,217 @@ def info(spec):
     if spec.get("partage"): sounds.append((T_P - 0.1, 0.3, 1320, 0.3, 10))  # petit « ding » à l'apparition
     return frame, sounds, T_END, [(s, c) for s, c in voices if c]
 
+# ---------------------------------------------------------------- RÉCIT (actu en plein écran, >= 61 s)
+# Demande de l'utilisateur (20/12/2026) : « images plus belles, vidéos moins fades, plus joviales, qu'on ait envie
+# d'aller jusqu'au bout ». Même spec que « info » (hook, rows label/value/dit/image_query, partage, conseil, question)
+# + "teaser" (promesse de fin dite dès l'accroche). Rendu inspiré des actus TikTok qui percent (audit vidIQ 20/12) :
+# photo plein écran qui zoome, une photo par info, flash + « pop » à chaque changement, barre de progression façon
+# story, étiquettes de couleurs vives, sous-titres mot à mot (mot prononcé en jaune), musique majeure à 120 BPM.
+JOY = [GOLD, (255, 99, 160), CYAN, GREEN, (255, 140, 60), (170, 120, 255)]
+
+def kb_base(pic):
+    """Photo plein écran agrandie de 18 % pour pouvoir zoomer / glisser dedans (effet Ken Burns)."""
+    if pic is None: return None
+    BW, BH = int(W * 1.18), int(H * 1.18)
+    s = max(BW / pic.width, BH / pic.height)
+    im = pic.convert("RGB").resize((math.ceil(pic.width * s), math.ceil(pic.height * s)), Image.LANCZOS)
+    x, y = (im.width - BW) // 2, (im.height - BH) // 2
+    return im.crop((x, y, x + BW, y + BH))
+
+def kb_frame(base, p, k):
+    """Image du fond à l'avancement p (0 → 1) de la scène k : zoom avant ou arrière, glissement gauche ou droite."""
+    BW, BH = base.size
+    z = 1 + 0.15 * (p if k % 2 == 0 else 1 - p)
+    cw, ch = BW / z, BH / z
+    cx = BW / 2 + (1 if k % 3 else -1) * (BW - cw) / 2 * 0.7 * (p - 0.5)
+    box = (cx - cw / 2, (BH - ch) / 2, cx + cw / 2, (BH + ch) / 2)
+    return base.resize((W, H), Image.BILINEAR, box=box)
+
+def outline_text(dr, xy, txt, font, fill, anchor="mm", sw=8):
+    dr.text(xy, txt, font=font, fill=fill, anchor=anchor, stroke_width=sw, stroke_fill=(10, 12, 20, 255))
+
+def word_times(text, t0, d):
+    """Heure d'apparition de chaque mot, proportionnelle à sa longueur, sur la durée d de la phrase dite."""
+    words = text.split(); wts = [len(w) + 2 for w in words]; tot = sum(wts) or 1; acc, out = 0, []
+    for w in wts: out.append(t0 + d * acc / tot); acc += w
+    return words, out
+
+def chunks(words, font, maxw, maxn=3):
+    """Groupes de 3 mots au plus qui tiennent sur une ligne (sous-titres façon CapCut)."""
+    out, cur = [], []
+    for i, w in enumerate(words):
+        if cur and (len(cur) >= maxn or font.getlength(" ".join(words[j] for j in cur + [i])) > maxw):
+            out.append(cur); cur = []
+        cur.append(i)
+    if cur: out.append(cur)
+    return out
+
+def recit(spec):
+    rows = spec["rows"]; n = len(rows)
+    est = lambda v, txt: dur(v) if v else len(say(txt)) / 15  # sans voix (test local), durée estimée de la phrase
+    hook_txt = spec["hook"].replace("\n", " ") + (" " + spec["teaser"] if spec.get("teaser") else "")
+    v_hook = tts(hook_txt)
+    print("Voix off :", "oui" if v_hook else "non (FISH_API_KEY absente)")
+    dits = [r.get("dit") or f"{r['label']} : {r['value']}." for r in rows]
+    v_r = [tts(d) for d in dits]
+    v_p = tts(spec["partage"]) if spec.get("partage") else None
+    c_txt = spec.get("dit_conseil") or "À retenir : " + spec["conseil"].replace("\n", " ")
+    v_c = tts(c_txt)
+    q_txt = spec.get("question", "Et toi, t'en penses quoi ?") + " Dis-le en commentaire !"
+    v_q = tts(q_txt)
+    cta_txt = "Abonne-toi pour ne rien rater de l'actu !"; v_cta = tts(cta_txt)
+
+    # scènes : (genre, ligne, voix, texte dit, durée)
+    MID = max(1, n // 2)
+    segs = [("hook", 0, v_hook, hook_txt, max(3.2, 0.3 + est(v_hook, hook_txt) + 0.4))]
+    for k in range(n):
+        if spec.get("partage") and k == MID:
+            segs.append(("partage", k - 1, v_p, spec["partage"], max(2.4, 0.2 + est(v_p, spec["partage"]) + 0.5)))
+        segs.append(("row", k, v_r[k], dits[k], max(3.0, 0.3 + est(v_r[k], dits[k]) + 0.4)))
+    segs.append(("conseil", n - 1, v_c, c_txt, max(4.0, 0.3 + est(v_c, c_txt) + 1.0)))
+    segs.append(("question", n - 1, v_q, q_txt, max(2.6, 0.2 + est(v_q, q_txt) + 0.4)))
+    segs.append(("cta", n - 1, v_cta, cta_txt, max(2.6, 0.3 + est(v_cta, cta_txt) + 0.4)))
+    ST = [sum(s[4] for s in segs[:i]) for i in range(len(segs))]; T_END = ST[-1] + segs[-1][4]
+    if v_hook and T_END < MIN_INFO:
+        sys.exit(f"Récit trop court ({T_END:.1f} s < {MIN_INFO:.0f} s) : allonge les « dit » ou ajoute une ligne.")
+
+    pics = [q_image({"image": r.get("image"), "image_query": r.get("image_query"), "banque": r.get("banque"),
+                     "question": r["label"]}, size=(W, H), radius=0) if (r.get("image") or r.get("image_query") or r.get("banque"))
+            else None for r in rows]
+    if not any(pics): sys.exit("Récit : aucune photo chargée (il en faut au moins une, idéalement une par ligne).")
+    BASE = [kb_base(p) for p in pics]
+    for k in range(n):  # une ligne sans photo reprend la précédente (ou la suivante)
+        if BASE[k] is None: BASE[k] = next((BASE[j] for j in list(range(k - 1, -1, -1)) + list(range(k + 1, n)) if BASE[j] is not None))
+    BLUR = BASE[-1].resize((W, H), Image.BILINEAR).filter(ImageFilter.GaussianBlur(28))
+    SHADE = Image.new("RGBA", (W, H), (0, 0, 0, 0)); sd = ImageDraw.Draw(SHADE)
+    for y in range(H):  # haut et bas assombris pour lire le texte, centre de la photo intact
+        a = max(0, 1 - y / 520) * 170 + max(0, (y - 1050) / 870) * 215
+        sd.line([(0, y), (W, y)], fill=(8, 10, 18, int(min(230, a))))
+    caps = [(lambda ws, ts: (ws, ts))(*word_times(s[3], ST[i] + 0.3, est(s[2], s[3]))) for i, s in enumerate(segs)]
+    CAPF = F("Bold", 76)
+    hookf = fit(spec["hook"], "Bold", 104, W - 140); hook_lines = spec["hook"].split("\n")
+    VF = [fit(r["value"], "Bold", 118, W - 140) for r in rows]
+    CF = fit(spec["conseil"], "Bold", 58, W - 260)
+
+    def progress(im, t, seg_i):
+        done = sum(1 for i, s in enumerate(segs[:seg_i]) if s[0] == "row")
+        cur = segs[seg_i][0] == "row"
+        u = (t - ST[seg_i]) / segs[seg_i][4] if cur else 0
+        def d(dr):
+            x0, gap, y = 60, 12, 196; bw = (W - 120 - gap * (n - 1)) / n
+            for k in range(n):
+                x = x0 + k * (bw + gap)
+                dr.rounded_rectangle([x, y, x + bw, y + 12], 6, fill=(255, 255, 255, 90))
+                f = 1 if k < done else (u if (cur and k == done) else 0)
+                if f > 0: dr.rounded_rectangle([x, y, x + max(12, bw * f), y + 12], 6, fill=WHITE + (255,))
+        im.alpha_composite(layer(d, 1))
+
+    def captions(im, t, i):
+        words, ts = caps[i]
+        if not words or t < ts[0]: return
+        cur = max(j for j in range(len(words)) if ts[j] <= t)
+        grp = next(g for g in chunks(words, CAPF, W - 160) if cur in g)
+        line = " ".join(words[j] for j in grp); x = (W - CAPF.getlength(line)) / 2
+        pop = back(t, ts[grp[0]], 0.25)
+        def d(dr):
+            xx = x; y = 1480 + 20 * (1 - pop)
+            for j in grp:
+                if j > cur: break
+                outline_text(dr, (xx, y), words[j], CAPF, (GOLD if j == cur else WHITE) + (255,), anchor="lm", sw=7)
+                xx += CAPF.getlength(words[j] + " ")
+        im.alpha_composite(layer(d, 1))
+
+    def frame(t, bg):
+        i = max(j for j in range(len(segs)) if ST[j] <= t); kind, k, v, txt, D = segs[i]; u = t - ST[i]
+        if kind in ("question", "cta"):  # fin identique aux autres formats (fond bleu nuit)
+            im = bg.copy().convert("RGBA"); header(im, spec["badge"])
+            if kind == "question":
+                a = prog(u, 0, 0.4)
+                im.alpha_composite(layer(lambda dr: ctext(dr, 640 + 40 * (1 - a), spec.get("question", "Et toi, t'en penses quoi ?"),
+                    fit(spec.get("question", "Et toi, t'en penses quoi ?"), "Bold", 96, W - 160), GOLD + (255,)), a))
+                im.alpha_composite(layer(lambda dr: ctext(dr, 840, "Dis-le en commentaire !", F("Medium", 56), WHITE + (255,)), a))
+            else:
+                cta(im, t, ST[i])
+            return im.convert("RGB")
+        if kind == "conseil":
+            im = BLUR.copy().convert("RGBA")
+        else:
+            im = kb_frame(BASE[k], min(1, (u + (segs[i - 1][4] if kind == "partage" else 0)) / (D + 1)), k).convert("RGBA")
+        im.alpha_composite(SHADE)
+        if kind == "hook": im.alpha_composite(Image.new("RGBA", (W, H), (8, 10, 18, 70)))
+        header(im, spec["badge"]); progress(im, t, i)
+        if kind == "hook":
+            pop = back(u, 0.05, 0.45)
+            def h(dr):
+                lh = hookf.size * 1.22; y = 820 - lh * len(hook_lines) / 2 + 50 * (1 - pop)
+                for j, l in enumerate(hook_lines):
+                    outline_text(dr, (W / 2, y + j * lh + lh / 2), l, hookf, (GOLD if j == 0 else WHITE) + (255,), sw=9)
+            im.alpha_composite(layer(h, prog(u, 0.05, 0.25)))
+            if spec.get("stamp"):
+                sp = back(u, 0.5, 0.4); sf = F("Bold", 46); sw = int(sf.getlength(spec["stamp"]) + 70)
+                S = Image.new("RGBA", (sw + 20, 110), (0, 0, 0, 0)); d2 = ImageDraw.Draw(S)
+                d2.rounded_rectangle([10, 10, sw + 10, 100], 16, fill=(255, 255, 255, 240), outline=RED + (255,), width=7)
+                d2.text((sw / 2 + 10, 55), spec["stamp"], font=sf, fill=RED + (255,), anchor="mm")
+                S = S.rotate(6, expand=True, resample=Image.BICUBIC)
+                if sp < 1: S.putalpha(S.getchannel("A").point(lambda q: int(q * max(0, min(1, sp)))))
+                im.alpha_composite(S, ((W - S.width) // 2, 450))
+            if spec.get("teaser") and u > 1.0:
+                tf = fit(spec["teaser"], "Bold", 52, W - 220); tw = tf.getlength(spec["teaser"]) + 80; tp = back(u, 1.0, 0.4)
+                def te(dr):
+                    y = 1180 + 30 * (1 - tp)
+                    dr.rounded_rectangle([(W - tw) / 2, y, (W + tw) / 2, y + 100], 50, fill=(255, 99, 160, 255))
+                    dr.text((W / 2, y + 50), spec["teaser"], font=tf, fill=WHITE + (255,), anchor="mm")
+                im.alpha_composite(layer(te, prog(u, 1.0, 0.25)))
+        elif kind == "row":
+            col = JOY[k % len(JOY)]; r = rows[k]; pop = back(u, 0.1, 0.4)
+            lab = f"{k + 1}/{n}  {r['label'].upper()}"; lf = F("Bold", 54); lw = lf.getlength(lab) + 80
+            def rw(dr):
+                y = 560 + 40 * (1 - pop)
+                dr.rounded_rectangle([(W - lw) / 2, y, (W + lw) / 2, y + 96], 48, fill=col + (255,))
+                dr.text((W / 2, y + 48), lab, font=lf, fill=NAVY + (255,), anchor="mm")
+            im.alpha_composite(layer(rw, prog(u, 0.05, 0.2)))
+            vp = back(u, 0.3, 0.45)
+            im.alpha_composite(layer(lambda dr: outline_text(dr, (W / 2, 790 + 50 * (1 - vp)), r["value"], VF[k], WHITE + (255,), sw=10),
+                                     prog(u, 0.3, 0.2)))
+        elif kind == "partage":
+            txt2 = spec["partage"].upper(); sf = fit(txt2, "Bold", 56, W - 220); sw = int(sf.getlength(txt2) + 90)
+            S = Image.new("RGBA", (sw + 30, 150), (0, 0, 0, 0)); d2 = ImageDraw.Draw(S)
+            d2.rounded_rectangle([15, 24, sw + 15, 142], 55, fill=(120, 20, 35, 170))
+            d2.rounded_rectangle([10, 10, sw + 10, 128], 55, fill=RED + (255,), outline=WHITE + (255,), width=7)
+            d2.text((sw / 2 + 10, 69), txt2, font=sf, fill=WHITE + (255,), anchor="mm")
+            S = S.rotate(-5, expand=True, resample=Image.BICUBIC); sc = 0.5 + 0.5 * back(u, 0, 0.4)
+            S = S.resize((max(1, int(S.width * sc)), max(1, int(S.height * sc))), Image.BICUBIC)
+            im.alpha_composite(S, ((W - S.width) // 2, 820 - S.height // 2))
+        elif kind == "conseil":
+            tp = back(u, 0.1, 0.45)
+            def tip(dr):
+                bb = dr.multiline_textbbox((0, 0), spec["conseil"], font=CF, spacing=12, align="center")
+                h = bb[3] - bb[1] + 170; y0 = 700 - h / 2 + 60 * (1 - tp)
+                dr.rounded_rectangle([70, y0 + 12, W - 70, y0 + h + 12], 36, fill=(200, 150, 30, 255))
+                dr.rounded_rectangle([70, y0, W - 70, y0 + h], 36, fill=GOLD + (255,))
+                ctext(dr, y0 + 28, spec.get("conseil_titre", "À RETENIR"), F("Bold", 46), NAVY + (255,))
+                ctext(dr, y0 + 110 - bb[1], spec["conseil"], CF, NAVY + (255,), 12)
+            im.alpha_composite(layer(tip, prog(u, 0.1, 0.25)))
+        if kind != "partage": captions(im, t, i)
+        if spec.get("source") and kind in ("row", "conseil"):
+            im.alpha_composite(layer(lambda dr: ctext(dr, 1850, "Source : " + spec["source"], F("Medium", 30), (225, 228, 240, 200)), 1))
+        if u < 0.18:  # flash blanc au changement de scène
+            im.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(150 * (1 - u / 0.18)))))
+        return im.convert("RGB")
+
+    sounds = [(0.05, 0.5, 70, 0.7, 6)]  # « boum » grave sous l'accroche
+    for i, s in enumerate(segs[1:], 1):
+        if s[0] in ("row", "conseil"): sounds += [(ST[i], 0.12, 1500, 0.35, 28), (ST[i] + 0.3, 0.1, 2000, 0.25, 30)]  # pop + tic
+        if s[0] == "partage": sounds.append((ST[i], 0.3, 1320, 0.3, 10))
+    voices = [(ST[i] + (0.2 if s[0] in ("partage", "question") else 0.3), s[2]) for i, s in enumerate(segs) if s[2]]
+    return frame, sounds, T_END, voices
+
 # ---------------------------------------------------------------- MUSIQUE DE FOND (synthétisée, libre de droits)
-def music(T_END, voice_spans):
-    """Boucle pop/lo-fi originale à 100 BPM (Am-F-C-G), baissée automatiquement sous la voix off."""
+def music(T_END, voice_spans, beat=0.6, chords=None):
+    """Boucle pop/lo-fi originale à 100 BPM (Am-F-C-G), baissée automatiquement sous la voix off.
+    beat / chords : le format « recit » passe une boucle majeure plus rapide (120 BPM, C-G-Am-F), plus joyeuse."""
     import random
-    rnd = random.Random(7); beat = 0.6; bar = 4 * beat; L = int(4 * bar * SR)
+    rnd = random.Random(7); bar = 4 * beat; L = int(4 * bar * SR)
     loop = [0.0] * L
     def add(t0, d, fn):
         i0 = int(t0 * SR)
@@ -811,7 +1067,7 @@ def music(T_END, voice_spans):
             if i0 + j >= L: break
             loop[i0 + j] += fn(j / SR)
     hz = lambda m: 440 * 2 ** ((m - 69) / 12)
-    chords = [(57, 60, 64), (53, 57, 60), (48, 52, 55), (55, 59, 62)]  # Am F C G
+    chords = chords or [(57, 60, 64), (53, 57, 60), (48, 52, 55), (55, 59, 62)]  # Am F C G
     for b, ch in enumerate(chords):
         t0 = b * bar
         for m in ch:  # nappe douce
@@ -847,7 +1103,7 @@ def cover(spec, bg):
     defi = spec.get("badge", "").upper().startswith("DÉFI")
     typ = spec["type"]
     kicker = spec.get("cover_title") or ("DÉFI DE LA LIGUE" if defi else
-                                         {"astuce": "LE SAVAIS-TU ?", "serie": "QUIZ DU JOUR"}.get(typ, "INFO BREVET / BAC"))
+                                         {"astuce": "LE SAVAIS-TU ?", "serie": "QUIZ DU JOUR", "recit": spec.get("badge", "ACTU")}.get(typ, "INFO BREVET / BAC"))
     stamp = spec.get("stamp") or ("DÉFI" if defi else {"serie": "QUIZ"}.get(typ, "À SAVOIR"))
     text = spec.get("cover_text") or spec.get("hook", "")
     src = ({"image": spec.get("cover_image"), "image_query": spec.get("cover_image_query"), "banque": spec.get("cover_banque")}
@@ -953,7 +1209,7 @@ def render(spec, out):
     check_glyphs(spec)
     if spec["type"] == "carrousel":
         return carrousel(spec, out)
-    frame, sounds, T_END, *voices = {"quiz": quiz, "serie": serie, "astuce": astuce, "info": info}[spec["type"]](spec)
+    frame, sounds, T_END, *voices = {"quiz": quiz, "serie": serie, "astuce": astuce, "info": info, "recit": recit}[spec["type"]](spec)
     N = int(SR * T_END); buf = [0.0] * N
     duck = 0.45 if voices and voices[0] else 1.0  # bips plus discrets sous la voix
     sounds = [(s, d, f, v * duck, dc) for s, d, f, v, dc in sounds]
@@ -966,7 +1222,8 @@ def render(spec, out):
             i = int(start * SR) + k
             if i >= N: break
             tt = k / SR; buf[i] += vol * math.sin(2 * math.pi * freq * tt) * math.exp(-decay * tt)
-    bed = music(T_END, [(s, dur(c)) for s, c in (voices[0] if voices else [])])
+    joy = {"beat": 0.5, "chords": [(48, 52, 55), (55, 59, 62), (57, 60, 64), (53, 57, 60)]} if spec["type"] == "recit" else {}  # C G Am F, 120 BPM
+    bed = music(T_END, [(s, dur(c)) for s, c in (voices[0] if voices else [])], **joy)
     for i in range(N): buf[i] += bed[i]
     wav = out + ".wav"
     with wave.open(wav, "w") as w:
@@ -982,6 +1239,9 @@ def render(spec, out):
         p.stdin.write((cov if n / FPS < COVER else frame(n / FPS, bg)).tobytes())
     p.stdin.close(); p.wait(); os.remove(wav)
     if p.returncode: sys.exit("ffmpeg a échoué")
+    if USED_CREDITS:  # licence CC BY : le crédit doit apparaître dans la légende (conformité, point 3)
+        open(os.path.splitext(out)[0] + "-credits.txt", "w", encoding="utf-8").write("Photos : " + " ; ".join(USED_CREDITS) + "\n")
+        print("CRÉDITS À METTRE DANS LA LÉGENDE : Photos : " + " ; ".join(USED_CREDITS))
     print("OK", out, f"{T_END:.1f}s")
 
 if __name__ == "__main__":

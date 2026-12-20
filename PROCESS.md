@@ -74,7 +74,25 @@ réponse en vert puis correction ; la voix annonce « Deuxième question… » e
   personne reconnaissable, une marque ou un logo, change `image_query` et relance ; si rien ne va, retire `image_query`
   (la carte s'affiche sans image).
 
-**Format « Info brevet / bac » (`type: "info"`, ajouté le 20/11/2026, inspiré des comptes d'infos brevet très enregistrés)**
+**Style « récit » : OBLIGATOIRE pour toutes les vidéos depuis le 21/12/2026** (validé par l'utilisateur le 20/12/2026 :
+« passe toutes les futures vidéos dans ce format, avec la voix off bien sûr »). Les formats Info école, Conseil école et
+Actu monde gardent leur sujet, leurs règles et leurs champs, mais la spec porte **`"type": "recit"`** (plus jamais `"info"`).
+Rendu : une photo plein écran par ligne qui zoome, flash + « pop » à chaque info, barre de progression, étiquette de couleur
+« 1/5 LABEL », valeur en très gros, sous-titres mot à mot, musique joyeuse, puis carte « À RETENIR », question, « Abonne-toi ».
+- **`teaser`** (nouveau, obligatoire) : la promesse de fin, ≤ 30 caractères, dite juste après l'accroche et affichée en
+  étiquette rose (« Le n°5 va te surprendre », « Attends la dernière… », « Le 5e détail est fou »). La **dernière ligne tient
+  la promesse** : c'est l'info la plus étonnante (`label` du genre « le détail fou », « le plus fort »).
+- **Une photo par ligne** : chaque ligne a un `image_query` (2-3 mots en anglais, concrets : lieu, paysage, objet, animal,
+  « empty classroom », « school hallway », « library books ») et `cover_image_query` est rempli. Sans aucune photo, le script
+  s'arrête. Les photos viennent de Wikimedia Commons (domaine public, CC0, CC BY, CC BY-SA ; jamais NC ni ND) puis Openverse.
+  Vérifie chaque image extraite : ni personne reconnaissable, ni marque ou logo, ni image hors sujet ; sinon change la requête.
+- **Crédits** : si le script affiche « CRÉDITS À METTRE DANS LA LÉGENDE » (fichier `…-credits.txt` à côté de la vidéo),
+  recopie cette ligne telle quelle à la fin de la légende Instagram / TikTok et de la description YouTube (licence CC BY).
+- `value` ≤ 20 caractères (affichée en très gros), `label` ≤ 14 caractères. `table_title`, `table_tag` et `xp` sont ignorés.
+- **Voix off obligatoire** : le script doit afficher « Voix off : oui ». Si c'est « non » ou si Fish Audio échoue, **ne publie
+  pas** et explique-le dans le message final. Avec la voix, la vidéo doit faire ≥ 61 s (sinon allonge les `dit`).
+
+**Format « Info brevet / bac » (`type: "recit"` depuis le 21/12/2026, style récit ci-dessus, ajouté le 20/11/2026, inspiré des comptes d'infos brevet très enregistrés)**
 - Sujet : une info **officielle et utile** pour les élèves : calcul des points et mentions du brevet, dates d'examen,
   épreuves et coefficients, oral, contrôle continu du bac, bac de français, Grand oral, Parcoursup / Affelnet (dates,
   étapes), passage en seconde, redoublement… Alterner brevet (3e) et lycée/bac. Jamais deux fois le même sujet de suite.
@@ -82,7 +100,7 @@ réponse en vert puis correction ; la voix annonce « Deuxième question… » e
   (education.gouv.fr, eduscol.education.gouv.fr, service-public.fr, parcoursup.fr, onisep.fr), pour la **session en
   cours** (2027 en 2026-2027). Si tu ne trouves pas de source officielle claire, **change de sujet**. Mets la source
   dans `source` (ex. « education.gouv.fr (BO 2026) »). Aucune rumeur, aucune réforme non publiée.
-- Spec : `{"type":"info","badge":"3e • BREVET","hook":"Brevet 2027 :
+- Spec : `{"type":"recit","teaser":"Le n°5 va te surprendre","badge":"3e • BREVET","hook":"Brevet 2027 :
 ta moyenne de 3e
 compte pour 40 %","stamp":"OFFICIEL",
   "table_title":"brevet 2027","table_tag":"ta note finale","rows":[{"label":"examens","value":"60 % de la note","dit":"..."}, ...],
@@ -154,7 +172,7 @@ le générateur). Règles pour les deux Info actu :
   Oui ou non ? ») + « Bonne fête aux <prénom> ! 🎉 » + « 🔔 Abonne-toi pour l'actu du jour » +
   hashtags (#cejourla #histoire #onthisday #culturegenerale + matière + prénom fêté).
 
-**Format « Info actu » (`type: "info"`, routine de 9h15, publication 10h–14h, ajouté le 22/11/2026)** — même rendu que l'Info
+**Format « Info actu » (`type: "recit"`, style récit ci-dessus, routine de 9h15, publication 10h–14h, ajouté le 22/11/2026)** — même rendu que l'Info
 brevet / bac, mais centré sur **l'actualité et le calendrier** (demande de l'utilisateur : « des news, des dates, des
 événements qui peuvent servir et intéresser les élèves », car la vidéo « Bac 2027 : toutes les dates » a fait
 x14 la portée habituelle avec 57 partages et 40 enregistrements sur Instagram).
@@ -204,7 +222,7 @@ x14 la portée habituelle avec 57 partages et 40 enregistrements sur Instagram).
 - Légende : « (garde-la) » + l'appel à commenter + hashtags avec l'année de naissance du public concerné + #actu #education.
 - Si aucune actu ni date ne passe ces règles, fais une Info brevet / bac classique sur un autre sujet que celle du matin.
 
-**Format « Conseil école » (`type: "info"`, routine de 13h15 les lundi, mercredi, vendredi et dimanche, publication
+**Format « Conseil école » (`type: "recit"`, style récit ci-dessus, routine de 13h15 les lundi, mercredi, vendredi et dimanche, publication
 14h–17h59, ajouté le 20/12/2026)**
 - Sujet : **un conseil concret et utile tout de suite** : méthode de révision (auto-test, répétition espacée, fiches),
   organisation, préparer un brevet ou un bac blanc, réussir un oral, erreurs fréquentes aux examens (rapports de jury,
@@ -220,7 +238,7 @@ x14 la portée habituelle avec 57 partages et 40 enregistrements sur Instagram).
 - Légende : 1 phrase choc + « (garde-la) » + une vraie question + partage + « 🔔 Abonne-toi pour l'actu du jour » +
   hashtags dont l'année de naissance du public (5 maximum).
 
-**Format « Actu monde » (`type: "info"`, routine de 17h15 tous les jours, publication 18h–22h59, demandé par
+**Format « Actu monde » (`type: "recit"`, style récit ci-dessus, routine de 17h15 tous les jours, publication 18h–22h59, demandé par
 l'utilisateur le 20/12/2026 : « du fait divers, de l'info actu sur le monde en général et des choses dont on ne parle
 pas forcément dans les médias français »)**
 - Sujet : **un fait du monde qui étonne et fait parler** : insolite, découverte scientifique, espace, animaux, record,
@@ -245,7 +263,7 @@ pas forcément dans les médias français »)**
   accident ou catastrophe naturelle sans détail macabre, seulement avec un angle utile (sauvetage, prévention, science,
   solidarité). Un sujet sur le harcèlement ou les réseaux cite 3018 / 3114 / 119 dans la carte conseil.
 - **Ton** : factuel et neutre, on étonne sans faire peur ; jamais « terrible drame », « choc », « horreur » en accroche.
-- **Images** : seulement `image_query` / `image` domaine public ou CC0 (pays, paysage, drapeau, carte, animal, objet). Jamais
+- **Images** : `image_query` sur chaque ligne (pays, paysage, drapeau, carte, animal, objet), licences du style récit. Jamais
   la photo de presse de l'événement (droits), jamais d'image IA réaliste (conformité, point 1), jamais de personne réelle
   reconnaissable. La couverture montre le lieu ou l'objet.
 - Spec : `badge` « ACTU MONDE » ; `stamp` « INSOLITE », « MONDE », « SCIENCE », « RECORD » ou « ÉCOLE AILLEURS » ; `hook` de
