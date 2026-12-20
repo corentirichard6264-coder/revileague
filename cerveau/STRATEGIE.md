@@ -146,6 +146,13 @@
 - Commentaires : 0 aujourd'hui (10 fils relus du 15 au 17/12, dont J-179 « zone A, B ou C ? » et les quiz 8 questions / défi n°4 : aucune réponse).
 - Constat inchangé : les dates officielles ciblant une classe sont partagées/enregistrées ; les CTA de score et les questions de zone/oui-non n'engagent pas.
 
+## Analyse du 20/12/2026 à 20h (7 derniers jours, Instagram)
+- Compte : 50 abonnés (+13 vs 37 le 13/12), 0 clic. Sur 13-20/12 : 9 355 impressions (10 065 la semaine d'avant), 8 254 comptes touchés, 236 engagements (371), 41 enregistrements (122).
+- Impressions par jour : 874, 1 229, 1 017, 1 225, 657, 874, 1 748 (19/12), 1 731 aujourd'hui (en cours) : les deux meilleures journées depuis le pic du 6/12 ; abonnés 44 → 50 en 3 jours.
+- Top : Grand oral coef 8 (15/12) 1 282 impressions, 21 partages, 19 enregistrements ; « J-176 spécialités Maths-PC-SVT » (ce matin) 1 274 impressions en 10 h ; défi n°4 du 18/12 1 197 impressions, 32 likes, 10 enregistrements ; Pix J-187 401.
+- Commentaires : 0 nouveau (10 fils de reels relus : défi 4 du soir, Louisiane, spécialités « écris tes 3 initiales », quiz 8 « RÉVEILLÉ », Dickens, Pix, Piltdown…). Les CTA de score et d'initiales n'engagent toujours pas.
+- Constat : infos officielles/chiffres Onisep ciblant une classe et défis « brevet → bac » du soir = les formats qui portent la hausse d'abonnés.
+
 ## Commentaires fréquents
 - 3 commentaires d'élèves au total, tous sous « Bac 2027 » : une élève en Première (« Moi prémiére »), un élève qui passe les anticipées, un emoji ❤️.
   Les gens répondent à la question « Tu passes quoi en 2027 ? » : les questions ouvertes sur la classe fonctionnent mieux que les CTA de score.
