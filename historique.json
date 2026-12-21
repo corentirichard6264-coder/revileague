@@ -31977,9 +31977,15 @@
   "voix_off": true,
   "heure_publication": "11",
   "publie_a": "2026-12-21T11:32:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0mxx1b81w83xthc3ns",
-  "posty_media_id": "med0mxx1ao6cg8jew93wn"
+  "posty_media_id": "med0mxx1ao6cg8jew93wn",
+  "statut_reseaux": {
+   "instagram": "delivered (https://www.instagram.com/reel/DhNQN07OFrz/)",
+   "tiktok": "delivered",
+   "youtube": "delivered, public (https://www.youtube.com/shorts/sMfTwvEpIjQ)",
+   "controle": "2026-12-21T13:25+01:00"
+  }
  },
  {
   "date": "2026-12-21T09:15+01:00",
@@ -32006,9 +32012,15 @@
   "voix_off": true,
   "heure_publication": "11",
   "publie_a": "2026-12-21T11:32:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0mxx1b81w83xthc3ns",
-  "posty_media_id": "med0mxx1ao6cg8jew93wn"
+  "posty_media_id": "med0mxx1ao6cg8jew93wn",
+  "statut_reseaux": {
+   "instagram": "delivered (https://www.instagram.com/reel/DhNQN07OFrz/)",
+   "tiktok": "delivered",
+   "youtube": "delivered, public (https://www.youtube.com/shorts/sMfTwvEpIjQ)",
+   "controle": "2026-12-21T13:25+01:00"
+  }
  },
  {
   "date": "2026-12-21T09:15+01:00",
@@ -32035,9 +32047,15 @@
   "voix_off": true,
   "heure_publication": "11",
   "publie_a": "2026-12-21T11:32:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0mxx1b81w83xthc3ns",
-  "posty_media_id": "med0mxx1ao6cg8jew93wn"
+  "posty_media_id": "med0mxx1ao6cg8jew93wn",
+  "statut_reseaux": {
+   "instagram": "delivered (https://www.instagram.com/reel/DhNQN07OFrz/)",
+   "tiktok": "delivered",
+   "youtube": "delivered, public (https://www.youtube.com/shorts/sMfTwvEpIjQ)",
+   "controle": "2026-12-21T13:25+01:00"
+  }
  },
  {
   "date": "2026-12-21T09:15+01:00",
@@ -32064,9 +32082,15 @@
   "voix_off": true,
   "heure_publication": "11",
   "publie_a": "2026-12-21T11:32:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0mxx1b81w83xthc3ns",
-  "posty_media_id": "med0mxx1ao6cg8jew93wn"
+  "posty_media_id": "med0mxx1ao6cg8jew93wn",
+  "statut_reseaux": {
+   "instagram": "delivered (https://www.instagram.com/reel/DhNQN07OFrz/)",
+   "tiktok": "delivered",
+   "youtube": "delivered, public (https://www.youtube.com/shorts/sMfTwvEpIjQ)",
+   "controle": "2026-12-21T13:25+01:00"
+  }
  },
  {
   "date": "2026-12-21T09:15+01:00",
@@ -32093,9 +32117,15 @@
   "voix_off": true,
   "heure_publication": "11",
   "publie_a": "2026-12-21T11:32:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0mxx1b81w83xthc3ns",
-  "posty_media_id": "med0mxx1ao6cg8jew93wn"
+  "posty_media_id": "med0mxx1ao6cg8jew93wn",
+  "statut_reseaux": {
+   "instagram": "delivered (https://www.instagram.com/reel/DhNQN07OFrz/)",
+   "tiktok": "delivered",
+   "youtube": "delivered, public (https://www.youtube.com/shorts/sMfTwvEpIjQ)",
+   "controle": "2026-12-21T13:25+01:00"
+  }
  },
  {
   "date": "2026-12-21T09:15+01:00",
@@ -32122,8 +32152,182 @@
   "voix_off": true,
   "heure_publication": "11",
   "publie_a": "2026-12-21T11:32:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0mxx1b81w83xthc3ns",
-  "posty_media_id": "med0mxx1ao6cg8jew93wn"
+  "posty_media_id": "med0mxx1ao6cg8jew93wn",
+  "statut_reseaux": {
+   "instagram": "delivered (https://www.instagram.com/reel/DhNQN07OFrz/)",
+   "tiktok": "delivered",
+   "youtube": "delivered, public (https://www.youtube.com/shorts/sMfTwvEpIjQ)",
+   "controle": "2026-12-21T13:25+01:00"
+  }
+ },
+ {
+  "date": "2026-12-21T13:15+01:00",
+  "creneau": "14h-17h59",
+  "type": "recit",
+  "format": "Conseil école",
+  "niveau": "3e / lycée",
+  "sujet": "Conseil école : se tester au lieu de relire (récupération en mémoire / effet test, correction des erreurs, révisions espacées type jours 1-3-9, exercices mélangés, un seul quiz suffit), avant les bacs et brevets blancs de janvier : le piège = Relire 5 fois",
+  "hook": "Tu relis tes cours ?\nTu perds ton temps",
+  "teaser": "Attends la dernière…",
+  "stamp": "MÉTHODE",
+  "source": "Fondation La main à la pâte • Collège de France",
+  "sources": [
+   "https://fondation-lamap.org/sites/default/files/pdf/La%20re%CC%81cupe%CC%81ration%20en%20me%CC%81moire.pdf (Fondation La main à la pâte, « Éclairage scientifique : la récupération en mémoire », lu le 21/12/2026 : se tester > se réexposer au même matériel (Rowland 2014), à temps égal la récupération active retient mieux que relire (Roediger & Karpicke 2006), s'autotester pendant le travail en autonomie (Perry et al. 2021), feedback ; McDaniel et al. 2011 : un seul quiz après le cours ou avant l'examen suffit à produire un effet positif significatif)",
+   "https://fondation-lamap.org/sites/default/files/pdf/Enseigner%20les%20sciences%20%C3%A0%20la%20lumi%C3%A8re%20des%20sciences%20cognitives_%20recommandation%202.pdf (Fondation La main à la pâte, recommandation 2, lu le 21/12/2026 : récupération espacée et répétée, feedback ; QCM sans feedback = risque de retenir les mauvaises réponses)",
+   "https://www.college-de-france.fr/media/stanislas-dehaene/UPL6651266307963835382_Cours_5_Fondements_cognitifs_des_apprentissages_scolaires.pdf (Collège de France, S. Dehaene, cours 2014 n°5 « La mémoire et son optimisation », lu le 21/12/2026 : se tester régulièrement maximise la performance à long terme ; espacement croissant jours 1, 3, 9, 28 (Kang et al. 2014) ; mélanger les exercices améliore la performance en maths (Rohrer & Taylor 2007))"
+  ],
+  "fichier": "reels/2026-12-21-conseil.mp4",
+  "couverture": "reels/2026-12-21-conseil-cover.jpg",
+  "cover_text": "Réviser :\narrête de relire",
+  "images": "banque : books-stack, study-desk, notebook, calendar-desk, calculator, brain ; couverture : library (illustrations d'objets)",
+  "duree_s": 63.4,
+  "voix_off": true,
+  "heure_publication": "14",
+  "publie_a": "2026-12-21T14:51:00+01:00",
+  "statut": "scheduled",
+  "posty_post_id": "p0mxx8v3075mwlnvv7i",
+  "posty_media_id": "med0mxx8uipj0t3v51z3y"
+ },
+ {
+  "date": "2026-12-21T13:15+01:00",
+  "creneau": "14h-17h59",
+  "type": "recit",
+  "format": "Conseil école",
+  "niveau": "3e / lycée",
+  "sujet": "Conseil école : se tester au lieu de relire (récupération en mémoire / effet test, correction des erreurs, révisions espacées type jours 1-3-9, exercices mélangés, un seul quiz suffit), avant les bacs et brevets blancs de janvier : la méthode = Cahier fermé",
+  "hook": "Tu relis tes cours ?\nTu perds ton temps",
+  "teaser": "Attends la dernière…",
+  "stamp": "MÉTHODE",
+  "source": "Fondation La main à la pâte • Collège de France",
+  "sources": [
+   "https://fondation-lamap.org/sites/default/files/pdf/La%20re%CC%81cupe%CC%81ration%20en%20me%CC%81moire.pdf (Fondation La main à la pâte, « Éclairage scientifique : la récupération en mémoire », lu le 21/12/2026 : se tester > se réexposer au même matériel (Rowland 2014), à temps égal la récupération active retient mieux que relire (Roediger & Karpicke 2006), s'autotester pendant le travail en autonomie (Perry et al. 2021), feedback ; McDaniel et al. 2011 : un seul quiz après le cours ou avant l'examen suffit à produire un effet positif significatif)",
+   "https://fondation-lamap.org/sites/default/files/pdf/Enseigner%20les%20sciences%20%C3%A0%20la%20lumi%C3%A8re%20des%20sciences%20cognitives_%20recommandation%202.pdf (Fondation La main à la pâte, recommandation 2, lu le 21/12/2026 : récupération espacée et répétée, feedback ; QCM sans feedback = risque de retenir les mauvaises réponses)",
+   "https://www.college-de-france.fr/media/stanislas-dehaene/UPL6651266307963835382_Cours_5_Fondements_cognitifs_des_apprentissages_scolaires.pdf (Collège de France, S. Dehaene, cours 2014 n°5 « La mémoire et son optimisation », lu le 21/12/2026 : se tester régulièrement maximise la performance à long terme ; espacement croissant jours 1, 3, 9, 28 (Kang et al. 2014) ; mélanger les exercices améliore la performance en maths (Rohrer & Taylor 2007))"
+  ],
+  "fichier": "reels/2026-12-21-conseil.mp4",
+  "couverture": "reels/2026-12-21-conseil-cover.jpg",
+  "cover_text": "Réviser :\narrête de relire",
+  "images": "banque : books-stack, study-desk, notebook, calendar-desk, calculator, brain ; couverture : library (illustrations d'objets)",
+  "duree_s": 63.4,
+  "voix_off": true,
+  "heure_publication": "14",
+  "publie_a": "2026-12-21T14:51:00+01:00",
+  "statut": "scheduled",
+  "posty_post_id": "p0mxx8v3075mwlnvv7i",
+  "posty_media_id": "med0mxx8uipj0t3v51z3y"
+ },
+ {
+  "date": "2026-12-21T13:15+01:00",
+  "creneau": "14h-17h59",
+  "type": "recit",
+  "format": "Conseil école",
+  "niveau": "3e / lycée",
+  "sujet": "Conseil école : se tester au lieu de relire (récupération en mémoire / effet test, correction des erreurs, révisions espacées type jours 1-3-9, exercices mélangés, un seul quiz suffit), avant les bacs et brevets blancs de janvier : corrige-toi = Stylo vert",
+  "hook": "Tu relis tes cours ?\nTu perds ton temps",
+  "teaser": "Attends la dernière…",
+  "stamp": "MÉTHODE",
+  "source": "Fondation La main à la pâte • Collège de France",
+  "sources": [
+   "https://fondation-lamap.org/sites/default/files/pdf/La%20re%CC%81cupe%CC%81ration%20en%20me%CC%81moire.pdf (Fondation La main à la pâte, « Éclairage scientifique : la récupération en mémoire », lu le 21/12/2026 : se tester > se réexposer au même matériel (Rowland 2014), à temps égal la récupération active retient mieux que relire (Roediger & Karpicke 2006), s'autotester pendant le travail en autonomie (Perry et al. 2021), feedback ; McDaniel et al. 2011 : un seul quiz après le cours ou avant l'examen suffit à produire un effet positif significatif)",
+   "https://fondation-lamap.org/sites/default/files/pdf/Enseigner%20les%20sciences%20%C3%A0%20la%20lumi%C3%A8re%20des%20sciences%20cognitives_%20recommandation%202.pdf (Fondation La main à la pâte, recommandation 2, lu le 21/12/2026 : récupération espacée et répétée, feedback ; QCM sans feedback = risque de retenir les mauvaises réponses)",
+   "https://www.college-de-france.fr/media/stanislas-dehaene/UPL6651266307963835382_Cours_5_Fondements_cognitifs_des_apprentissages_scolaires.pdf (Collège de France, S. Dehaene, cours 2014 n°5 « La mémoire et son optimisation », lu le 21/12/2026 : se tester régulièrement maximise la performance à long terme ; espacement croissant jours 1, 3, 9, 28 (Kang et al. 2014) ; mélanger les exercices améliore la performance en maths (Rohrer & Taylor 2007))"
+  ],
+  "fichier": "reels/2026-12-21-conseil.mp4",
+  "couverture": "reels/2026-12-21-conseil-cover.jpg",
+  "cover_text": "Réviser :\narrête de relire",
+  "images": "banque : books-stack, study-desk, notebook, calendar-desk, calculator, brain ; couverture : library (illustrations d'objets)",
+  "duree_s": 63.4,
+  "voix_off": true,
+  "heure_publication": "14",
+  "publie_a": "2026-12-21T14:51:00+01:00",
+  "statut": "scheduled",
+  "posty_post_id": "p0mxx8v3075mwlnvv7i",
+  "posty_media_id": "med0mxx8uipj0t3v51z3y"
+ },
+ {
+  "date": "2026-12-21T13:15+01:00",
+  "creneau": "14h-17h59",
+  "type": "recit",
+  "format": "Conseil école",
+  "niveau": "3e / lycée",
+  "sujet": "Conseil école : se tester au lieu de relire (récupération en mémoire / effet test, correction des erreurs, révisions espacées type jours 1-3-9, exercices mélangés, un seul quiz suffit), avant les bacs et brevets blancs de janvier : espace = Jour 1, 3, puis 9",
+  "hook": "Tu relis tes cours ?\nTu perds ton temps",
+  "teaser": "Attends la dernière…",
+  "stamp": "MÉTHODE",
+  "source": "Fondation La main à la pâte • Collège de France",
+  "sources": [
+   "https://fondation-lamap.org/sites/default/files/pdf/La%20re%CC%81cupe%CC%81ration%20en%20me%CC%81moire.pdf (Fondation La main à la pâte, « Éclairage scientifique : la récupération en mémoire », lu le 21/12/2026 : se tester > se réexposer au même matériel (Rowland 2014), à temps égal la récupération active retient mieux que relire (Roediger & Karpicke 2006), s'autotester pendant le travail en autonomie (Perry et al. 2021), feedback ; McDaniel et al. 2011 : un seul quiz après le cours ou avant l'examen suffit à produire un effet positif significatif)",
+   "https://fondation-lamap.org/sites/default/files/pdf/Enseigner%20les%20sciences%20%C3%A0%20la%20lumi%C3%A8re%20des%20sciences%20cognitives_%20recommandation%202.pdf (Fondation La main à la pâte, recommandation 2, lu le 21/12/2026 : récupération espacée et répétée, feedback ; QCM sans feedback = risque de retenir les mauvaises réponses)",
+   "https://www.college-de-france.fr/media/stanislas-dehaene/UPL6651266307963835382_Cours_5_Fondements_cognitifs_des_apprentissages_scolaires.pdf (Collège de France, S. Dehaene, cours 2014 n°5 « La mémoire et son optimisation », lu le 21/12/2026 : se tester régulièrement maximise la performance à long terme ; espacement croissant jours 1, 3, 9, 28 (Kang et al. 2014) ; mélanger les exercices améliore la performance en maths (Rohrer & Taylor 2007))"
+  ],
+  "fichier": "reels/2026-12-21-conseil.mp4",
+  "couverture": "reels/2026-12-21-conseil-cover.jpg",
+  "cover_text": "Réviser :\narrête de relire",
+  "images": "banque : books-stack, study-desk, notebook, calendar-desk, calculator, brain ; couverture : library (illustrations d'objets)",
+  "duree_s": 63.4,
+  "voix_off": true,
+  "heure_publication": "14",
+  "publie_a": "2026-12-21T14:51:00+01:00",
+  "statut": "scheduled",
+  "posty_post_id": "p0mxx8v3075mwlnvv7i",
+  "posty_media_id": "med0mxx8uipj0t3v51z3y"
+ },
+ {
+  "date": "2026-12-21T13:15+01:00",
+  "creneau": "14h-17h59",
+  "type": "recit",
+  "format": "Conseil école",
+  "niveau": "3e / lycée",
+  "sujet": "Conseil école : se tester au lieu de relire (récupération en mémoire / effet test, correction des erreurs, révisions espacées type jours 1-3-9, exercices mélangés, un seul quiz suffit), avant les bacs et brevets blancs de janvier : mélange = Mélange les exos",
+  "hook": "Tu relis tes cours ?\nTu perds ton temps",
+  "teaser": "Attends la dernière…",
+  "stamp": "MÉTHODE",
+  "source": "Fondation La main à la pâte • Collège de France",
+  "sources": [
+   "https://fondation-lamap.org/sites/default/files/pdf/La%20re%CC%81cupe%CC%81ration%20en%20me%CC%81moire.pdf (Fondation La main à la pâte, « Éclairage scientifique : la récupération en mémoire », lu le 21/12/2026 : se tester > se réexposer au même matériel (Rowland 2014), à temps égal la récupération active retient mieux que relire (Roediger & Karpicke 2006), s'autotester pendant le travail en autonomie (Perry et al. 2021), feedback ; McDaniel et al. 2011 : un seul quiz après le cours ou avant l'examen suffit à produire un effet positif significatif)",
+   "https://fondation-lamap.org/sites/default/files/pdf/Enseigner%20les%20sciences%20%C3%A0%20la%20lumi%C3%A8re%20des%20sciences%20cognitives_%20recommandation%202.pdf (Fondation La main à la pâte, recommandation 2, lu le 21/12/2026 : récupération espacée et répétée, feedback ; QCM sans feedback = risque de retenir les mauvaises réponses)",
+   "https://www.college-de-france.fr/media/stanislas-dehaene/UPL6651266307963835382_Cours_5_Fondements_cognitifs_des_apprentissages_scolaires.pdf (Collège de France, S. Dehaene, cours 2014 n°5 « La mémoire et son optimisation », lu le 21/12/2026 : se tester régulièrement maximise la performance à long terme ; espacement croissant jours 1, 3, 9, 28 (Kang et al. 2014) ; mélanger les exercices améliore la performance en maths (Rohrer & Taylor 2007))"
+  ],
+  "fichier": "reels/2026-12-21-conseil.mp4",
+  "couverture": "reels/2026-12-21-conseil-cover.jpg",
+  "cover_text": "Réviser :\narrête de relire",
+  "images": "banque : books-stack, study-desk, notebook, calendar-desk, calculator, brain ; couverture : library (illustrations d'objets)",
+  "duree_s": 63.4,
+  "voix_off": true,
+  "heure_publication": "14",
+  "publie_a": "2026-12-21T14:51:00+01:00",
+  "statut": "scheduled",
+  "posty_post_id": "p0mxx8v3075mwlnvv7i",
+  "posty_media_id": "med0mxx8uipj0t3v51z3y"
+ },
+ {
+  "date": "2026-12-21T13:15+01:00",
+  "creneau": "14h-17h59",
+  "type": "recit",
+  "format": "Conseil école",
+  "niveau": "3e / lycée",
+  "sujet": "Conseil école : se tester au lieu de relire (récupération en mémoire / effet test, correction des erreurs, révisions espacées type jours 1-3-9, exercices mélangés, un seul quiz suffit), avant les bacs et brevets blancs de janvier : le plus fort = 1 seul quiz suffit",
+  "hook": "Tu relis tes cours ?\nTu perds ton temps",
+  "teaser": "Attends la dernière…",
+  "stamp": "MÉTHODE",
+  "source": "Fondation La main à la pâte • Collège de France",
+  "sources": [
+   "https://fondation-lamap.org/sites/default/files/pdf/La%20re%CC%81cupe%CC%81ration%20en%20me%CC%81moire.pdf (Fondation La main à la pâte, « Éclairage scientifique : la récupération en mémoire », lu le 21/12/2026 : se tester > se réexposer au même matériel (Rowland 2014), à temps égal la récupération active retient mieux que relire (Roediger & Karpicke 2006), s'autotester pendant le travail en autonomie (Perry et al. 2021), feedback ; McDaniel et al. 2011 : un seul quiz après le cours ou avant l'examen suffit à produire un effet positif significatif)",
+   "https://fondation-lamap.org/sites/default/files/pdf/Enseigner%20les%20sciences%20%C3%A0%20la%20lumi%C3%A8re%20des%20sciences%20cognitives_%20recommandation%202.pdf (Fondation La main à la pâte, recommandation 2, lu le 21/12/2026 : récupération espacée et répétée, feedback ; QCM sans feedback = risque de retenir les mauvaises réponses)",
+   "https://www.college-de-france.fr/media/stanislas-dehaene/UPL6651266307963835382_Cours_5_Fondements_cognitifs_des_apprentissages_scolaires.pdf (Collège de France, S. Dehaene, cours 2014 n°5 « La mémoire et son optimisation », lu le 21/12/2026 : se tester régulièrement maximise la performance à long terme ; espacement croissant jours 1, 3, 9, 28 (Kang et al. 2014) ; mélanger les exercices améliore la performance en maths (Rohrer & Taylor 2007))"
+  ],
+  "fichier": "reels/2026-12-21-conseil.mp4",
+  "couverture": "reels/2026-12-21-conseil-cover.jpg",
+  "cover_text": "Réviser :\narrête de relire",
+  "images": "banque : books-stack, study-desk, notebook, calendar-desk, calculator, brain ; couverture : library (illustrations d'objets)",
+  "duree_s": 63.4,
+  "voix_off": true,
+  "heure_publication": "14",
+  "publie_a": "2026-12-21T14:51:00+01:00",
+  "statut": "scheduled",
+  "posty_post_id": "p0mxx8v3075mwlnvv7i",
+  "posty_media_id": "med0mxx8uipj0t3v51z3y"
  }
 ]
