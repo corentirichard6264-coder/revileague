@@ -222,3 +222,10 @@ _(propositions de Léo : nouvelles entrées de FAQ, sujets demandés, changement
 - Top : « Grand oral coef 10 → 8 » (15/12) 1 278 impressions, 21 partages, 19 enregistrements ; défi 4 questions du 18/12 au soir 1 175 impressions, 32 likes, 10 enregistrements (le meilleur quiz récent) ; défi PILE du 13/12 979 impressions mais 0 enregistrement.
 - Commentaires : 0 nouveau aujourd'hui (20 fils relus). Seuls 5 commentaires sur 7 jours, tous traités.
 - Constat : les infos officielles « garde-la » ciblant une classe restent n°1 ; les quiz « 4 défis brevet → bac » du soir commencent à bien marcher en likes. Les CTA à mot-clé (CERVEAU, PILE) n'engagent toujours pas.
+
+## Analyse du 21/12/2026 à 20h (7 derniers jours, Instagram)
+- Compte : 50 abonnés (+13 vs 37 la semaine d'avant), 0 clic. Sur 14-21/12 : 9 201 impressions (7 816), 8 121 comptes touchés, 234 engagements (266), 44 enregistrements (86).
+- Impressions par jour : 1 229, 1 017, 1 225, 657, 874, 1 748, 1 979 (20/12, meilleure journée depuis le pic du 6/12), 472 aujourd'hui (en cours).
+- Top : « J-176 spécialités Maths-PC-SVT » (20/12) 1 358 impressions, 15 likes ; « Grand oral coef 8 » (15/12) 1 291 impressions, 23 partages, 19 enregistrements (meilleur engagement) ; défi 4 questions du 18/12 : 1 199 impressions, 32 likes, 10 enregistrements ; défi PILE du 13/12 : 809 impressions, 0 enregistrement.
+- Commentaires : 3 sur 7 jours, 0 nouveau aujourd'hui (14 fils relus, dont les 3 reels du jour et 4 stories). Rien à traiter.
+- Constat : les infos officielles ciblant une classe restent n°1 en partages/enregistrements ; les quiz « 4 défis » du soir sont le meilleur format de likes ; les CTA à mot-clé n'engagent pas. Croissance régulière d'abonnés (+2 à +3/jour pendant les vacances).
