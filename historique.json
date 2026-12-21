@@ -31977,7 +31977,9 @@
   "voix_off": true,
   "heure_publication": "11",
   "publie_a": "2026-12-21T11:32:00+01:00",
-  "statut": "a_programmer"
+  "statut": "scheduled",
+  "posty_post_id": "p0mxx1b81w83xthc3ns",
+  "posty_media_id": "med0mxx1ao6cg8jew93wn"
  },
  {
   "date": "2026-12-21T09:15+01:00",
@@ -32004,7 +32006,9 @@
   "voix_off": true,
   "heure_publication": "11",
   "publie_a": "2026-12-21T11:32:00+01:00",
-  "statut": "a_programmer"
+  "statut": "scheduled",
+  "posty_post_id": "p0mxx1b81w83xthc3ns",
+  "posty_media_id": "med0mxx1ao6cg8jew93wn"
  },
  {
   "date": "2026-12-21T09:15+01:00",
@@ -32031,7 +32035,9 @@
   "voix_off": true,
   "heure_publication": "11",
   "publie_a": "2026-12-21T11:32:00+01:00",
-  "statut": "a_programmer"
+  "statut": "scheduled",
+  "posty_post_id": "p0mxx1b81w83xthc3ns",
+  "posty_media_id": "med0mxx1ao6cg8jew93wn"
  },
  {
   "date": "2026-12-21T09:15+01:00",
@@ -32058,7 +32064,9 @@
   "voix_off": true,
   "heure_publication": "11",
   "publie_a": "2026-12-21T11:32:00+01:00",
-  "statut": "a_programmer"
+  "statut": "scheduled",
+  "posty_post_id": "p0mxx1b81w83xthc3ns",
+  "posty_media_id": "med0mxx1ao6cg8jew93wn"
  },
  {
   "date": "2026-12-21T09:15+01:00",
@@ -32085,7 +32093,9 @@
   "voix_off": true,
   "heure_publication": "11",
   "publie_a": "2026-12-21T11:32:00+01:00",
-  "statut": "a_programmer"
+  "statut": "scheduled",
+  "posty_post_id": "p0mxx1b81w83xthc3ns",
+  "posty_media_id": "med0mxx1ao6cg8jew93wn"
  },
  {
   "date": "2026-12-21T09:15+01:00",
@@ -32112,6 +32122,8 @@
   "voix_off": true,
   "heure_publication": "11",
   "publie_a": "2026-12-21T11:32:00+01:00",
-  "statut": "a_programmer"
+  "statut": "scheduled",
+  "posty_post_id": "p0mxx1b81w83xthc3ns",
+  "posty_media_id": "med0mxx1ao6cg8jew93wn"
  }
 ]
