@@ -12,16 +12,16 @@
     "17981348424161693"
   ],
   "story_en_attente": {
-    "date": "2026-12-20",
-    "badge": "6e • Maths",
-    "question": "Combien font\n7 x 8 ?",
+    "date": "2026-12-21",
+    "badge": "4e • Chimie",
+    "question": "Quel est le symbole\nchimique de l'or ?",
     "options": [
-      "54",
-      "56",
-      "64"
+      "Or",
+      "Au",
+      "Ag"
     ],
-    "reponse": "56",
-    "explication": "7 x 8 = 56.\nAstuce : 5, 6, 7, 8 -> 56 = 7 x 8 !"
+    "reponse": "Au",
+    "explication": "Le symbole de l'or est Au,\nvenu du latin aurum.\nAg, c'est l'argent !"
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -52,6 +52,7 @@
     "plus grand animal du monde (baleine bleue)",
     "pluriel de « bijou » (bijoux)",
     "capitale du Portugal (Lisbonne)",
-    "7 x 8 (56)"
+    "7 x 8 (56)",
+    "symbole chimique de l'or (Au)"
   ]
 }
