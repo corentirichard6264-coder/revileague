@@ -31801,7 +31801,7 @@
   "cover_banque": "stopwatch",
   "heure_publication": "19",
   "publie_a": "2026-12-20T19:38:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "duree_s": 71.1,
   "voix_off": true,
   "reseaux_programmes": [
@@ -31826,7 +31826,8 @@
   "image": "banque quill-parchment",
   "image_query": "treaty signing 1919",
   "posty_post_id": "p0mxw1xi7k4tpfwivh9",
-  "posty_media_id": "med0mxw1x3smlfi38sf9i"
+  "posty_media_id": "med0mxw1x3smlfi38sf9i",
+  "controle_21_12": "delivered : Instagram https://www.instagram.com/reel/DhLjCSuvpcY/, TikTok ok, YouTube https://www.youtube.com/watch?v=S1c9e7ga2iE (public)"
  },
  {
   "date": "2026-12-20T17:15+01:00",
@@ -31841,7 +31842,7 @@
   "cover_banque": "stopwatch",
   "heure_publication": "19",
   "publie_a": "2026-12-20T19:38:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "duree_s": 71.1,
   "voix_off": true,
   "reseaux_programmes": [
@@ -31866,7 +31867,8 @@
   "image": "banque digestive-system",
   "image_query": "human anatomy model",
   "posty_post_id": "p0mxw1xi7k4tpfwivh9",
-  "posty_media_id": "med0mxw1x3smlfi38sf9i"
+  "posty_media_id": "med0mxw1x3smlfi38sf9i",
+  "controle_21_12": "delivered : Instagram https://www.instagram.com/reel/DhLjCSuvpcY/, TikTok ok, YouTube https://www.youtube.com/watch?v=S1c9e7ga2iE (public)"
  },
  {
   "date": "2026-12-20T17:15+01:00",
@@ -31881,7 +31883,7 @@
   "cover_banque": "stopwatch",
   "heure_publication": "19",
   "publie_a": "2026-12-20T19:38:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "duree_s": 71.1,
   "voix_off": true,
   "reseaux_programmes": [
@@ -31906,7 +31908,8 @@
   "image": "banque reading-cozy",
   "image_query": "old book",
   "posty_post_id": "p0mxw1xi7k4tpfwivh9",
-  "posty_media_id": "med0mxw1x3smlfi38sf9i"
+  "posty_media_id": "med0mxw1x3smlfi38sf9i",
+  "controle_21_12": "delivered : Instagram https://www.instagram.com/reel/DhLjCSuvpcY/, TikTok ok, YouTube https://www.youtube.com/watch?v=S1c9e7ga2iE (public)"
  },
  {
   "date": "2026-12-20T17:15+01:00",
@@ -31921,7 +31924,7 @@
   "cover_banque": "stopwatch",
   "heure_publication": "19",
   "publie_a": "2026-12-20T19:38:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "duree_s": 71.1,
   "voix_off": true,
   "reseaux_programmes": [
@@ -31946,6 +31949,169 @@
   "image": "banque stairs",
   "image_query": "spiral staircase",
   "posty_post_id": "p0mxw1xi7k4tpfwivh9",
-  "posty_media_id": "med0mxw1x3smlfi38sf9i"
+  "posty_media_id": "med0mxw1x3smlfi38sf9i",
+  "controle_21_12": "delivered : Instagram https://www.instagram.com/reel/DhLjCSuvpcY/, TikTok ok, YouTube https://www.youtube.com/watch?v=S1c9e7ga2iE (public)"
+ },
+ {
+  "date": "2026-12-21T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "recit",
+  "format": "Info école",
+  "niveau": "3e / lycée",
+  "sujet": "Maîtrise de la langue notée dans toutes les épreuves du brevet et du bac 2027 (note de service MENE2623195N du 11/09/2026, BO spécial n° 4 du 17/09/2026 : 2 points minimum par épreuve, 4 critères orthographe/syntaxe/lexique/organisation, grille à 4 niveaux, copie défaillante = pas la moyenne dans les épreuves rédactionnelles) : combien = 2 points minimum",
+  "hook": "Brevet et bac 2027 :\nton français compte\ndans chaque épreuve",
+  "teaser": "Le n°6 peut coûter cher",
+  "stamp": "OFFICIEL",
+  "source": "service-public.gouv.fr • BO spécial n° 4 (17/09/2026)",
+  "sources": [
+   "https://www.service-public.gouv.fr/particuliers/actualites/A19068 (service-public, 24/09/2026, relu le 21/12/2026 : 2 points minimum dans chaque épreuve du DNB, du bac et des diplômes pro ; 4 critères ; échelle Très insuffisant → Très satisfaisant ; poids supérieur possible selon les enseignements ; copie défaillante ne peut pas recevoir la moyenne dans les épreuves à forte dimension rédactionnelle ; aménagements pris en compte)",
+   "https://sites.ac-nancy-metz.fr/mathematiques/exigences-en-matiere-de-maitrise-de-la-langue-a-tous-les-examens-a-compter-de-la-session-2027/ (académie Nancy-Metz, 30/09/2026, relu le 21/12/2026 : mêmes règles, NOR MENE2623195N du 11/09/2026)",
+   "https://www.education.gouv.fr/bo/2026/Special4/MENE2623195N (texte du BO, inaccessible en lecture directe le 21/12 : HTTP 403 ; référence confirmée par les 2 pages ci-dessus)",
+   "https://www.vousnousils.fr/2026/09/17/bac-et-brevet-2027-un-nouveau-bareme-pour-evaluer-la-maitrise-de-la-langue-704695 (presse, repérage)"
+  ],
+  "fichier": "reels/2026-12-21-actu.mp4",
+  "couverture": "reels/2026-12-21-actu-cover.jpg",
+  "cover_text": "Brevet et bac 2027 :\nle français compte partout",
+  "images": "banque : quill-ink, classroom, dictionary, pencil-writing, exam-hall, stopwatch ; couverture : notebook (illustrations d'objets)",
+  "duree_s": 63.5,
+  "voix_off": true,
+  "heure_publication": "11",
+  "publie_a": "2026-12-21T11:32:00+01:00",
+  "statut": "a_programmer"
+ },
+ {
+  "date": "2026-12-21T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "recit",
+  "format": "Info école",
+  "niveau": "3e / lycée",
+  "sujet": "Maîtrise de la langue notée dans toutes les épreuves du brevet et du bac 2027 (note de service MENE2623195N du 11/09/2026, BO spécial n° 4 du 17/09/2026 : 2 points minimum par épreuve, 4 critères orthographe/syntaxe/lexique/organisation, grille à 4 niveaux, copie défaillante = pas la moyenne dans les épreuves rédactionnelles) : où = Toutes les épreuves",
+  "hook": "Brevet et bac 2027 :\nton français compte\ndans chaque épreuve",
+  "teaser": "Le n°6 peut coûter cher",
+  "stamp": "OFFICIEL",
+  "source": "service-public.gouv.fr • BO spécial n° 4 (17/09/2026)",
+  "sources": [
+   "https://www.service-public.gouv.fr/particuliers/actualites/A19068 (service-public, 24/09/2026, relu le 21/12/2026 : 2 points minimum dans chaque épreuve du DNB, du bac et des diplômes pro ; 4 critères ; échelle Très insuffisant → Très satisfaisant ; poids supérieur possible selon les enseignements ; copie défaillante ne peut pas recevoir la moyenne dans les épreuves à forte dimension rédactionnelle ; aménagements pris en compte)",
+   "https://sites.ac-nancy-metz.fr/mathematiques/exigences-en-matiere-de-maitrise-de-la-langue-a-tous-les-examens-a-compter-de-la-session-2027/ (académie Nancy-Metz, 30/09/2026, relu le 21/12/2026 : mêmes règles, NOR MENE2623195N du 11/09/2026)",
+   "https://www.education.gouv.fr/bo/2026/Special4/MENE2623195N (texte du BO, inaccessible en lecture directe le 21/12 : HTTP 403 ; référence confirmée par les 2 pages ci-dessus)",
+   "https://www.vousnousils.fr/2026/09/17/bac-et-brevet-2027-un-nouveau-bareme-pour-evaluer-la-maitrise-de-la-langue-704695 (presse, repérage)"
+  ],
+  "fichier": "reels/2026-12-21-actu.mp4",
+  "couverture": "reels/2026-12-21-actu-cover.jpg",
+  "cover_text": "Brevet et bac 2027 :\nle français compte partout",
+  "images": "banque : quill-ink, classroom, dictionary, pencil-writing, exam-hall, stopwatch ; couverture : notebook (illustrations d'objets)",
+  "duree_s": 63.5,
+  "voix_off": true,
+  "heure_publication": "11",
+  "publie_a": "2026-12-21T11:32:00+01:00",
+  "statut": "a_programmer"
+ },
+ {
+  "date": "2026-12-21T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "recit",
+  "format": "Info école",
+  "niveau": "3e / lycée",
+  "sujet": "Maîtrise de la langue notée dans toutes les épreuves du brevet et du bac 2027 (note de service MENE2623195N du 11/09/2026, BO spécial n° 4 du 17/09/2026 : 2 points minimum par épreuve, 4 critères orthographe/syntaxe/lexique/organisation, grille à 4 niveaux, copie défaillante = pas la moyenne dans les épreuves rédactionnelles) : critères 1-2 = Orthographe, syntaxe",
+  "hook": "Brevet et bac 2027 :\nton français compte\ndans chaque épreuve",
+  "teaser": "Le n°6 peut coûter cher",
+  "stamp": "OFFICIEL",
+  "source": "service-public.gouv.fr • BO spécial n° 4 (17/09/2026)",
+  "sources": [
+   "https://www.service-public.gouv.fr/particuliers/actualites/A19068 (service-public, 24/09/2026, relu le 21/12/2026 : 2 points minimum dans chaque épreuve du DNB, du bac et des diplômes pro ; 4 critères ; échelle Très insuffisant → Très satisfaisant ; poids supérieur possible selon les enseignements ; copie défaillante ne peut pas recevoir la moyenne dans les épreuves à forte dimension rédactionnelle ; aménagements pris en compte)",
+   "https://sites.ac-nancy-metz.fr/mathematiques/exigences-en-matiere-de-maitrise-de-la-langue-a-tous-les-examens-a-compter-de-la-session-2027/ (académie Nancy-Metz, 30/09/2026, relu le 21/12/2026 : mêmes règles, NOR MENE2623195N du 11/09/2026)",
+   "https://www.education.gouv.fr/bo/2026/Special4/MENE2623195N (texte du BO, inaccessible en lecture directe le 21/12 : HTTP 403 ; référence confirmée par les 2 pages ci-dessus)",
+   "https://www.vousnousils.fr/2026/09/17/bac-et-brevet-2027-un-nouveau-bareme-pour-evaluer-la-maitrise-de-la-langue-704695 (presse, repérage)"
+  ],
+  "fichier": "reels/2026-12-21-actu.mp4",
+  "couverture": "reels/2026-12-21-actu-cover.jpg",
+  "cover_text": "Brevet et bac 2027 :\nle français compte partout",
+  "images": "banque : quill-ink, classroom, dictionary, pencil-writing, exam-hall, stopwatch ; couverture : notebook (illustrations d'objets)",
+  "duree_s": 63.5,
+  "voix_off": true,
+  "heure_publication": "11",
+  "publie_a": "2026-12-21T11:32:00+01:00",
+  "statut": "a_programmer"
+ },
+ {
+  "date": "2026-12-21T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "recit",
+  "format": "Info école",
+  "niveau": "3e / lycée",
+  "sujet": "Maîtrise de la langue notée dans toutes les épreuves du brevet et du bac 2027 (note de service MENE2623195N du 11/09/2026, BO spécial n° 4 du 17/09/2026 : 2 points minimum par épreuve, 4 critères orthographe/syntaxe/lexique/organisation, grille à 4 niveaux, copie défaillante = pas la moyenne dans les épreuves rédactionnelles) : critères 3-4 = Mots + organisation",
+  "hook": "Brevet et bac 2027 :\nton français compte\ndans chaque épreuve",
+  "teaser": "Le n°6 peut coûter cher",
+  "stamp": "OFFICIEL",
+  "source": "service-public.gouv.fr • BO spécial n° 4 (17/09/2026)",
+  "sources": [
+   "https://www.service-public.gouv.fr/particuliers/actualites/A19068 (service-public, 24/09/2026, relu le 21/12/2026 : 2 points minimum dans chaque épreuve du DNB, du bac et des diplômes pro ; 4 critères ; échelle Très insuffisant → Très satisfaisant ; poids supérieur possible selon les enseignements ; copie défaillante ne peut pas recevoir la moyenne dans les épreuves à forte dimension rédactionnelle ; aménagements pris en compte)",
+   "https://sites.ac-nancy-metz.fr/mathematiques/exigences-en-matiere-de-maitrise-de-la-langue-a-tous-les-examens-a-compter-de-la-session-2027/ (académie Nancy-Metz, 30/09/2026, relu le 21/12/2026 : mêmes règles, NOR MENE2623195N du 11/09/2026)",
+   "https://www.education.gouv.fr/bo/2026/Special4/MENE2623195N (texte du BO, inaccessible en lecture directe le 21/12 : HTTP 403 ; référence confirmée par les 2 pages ci-dessus)",
+   "https://www.vousnousils.fr/2026/09/17/bac-et-brevet-2027-un-nouveau-bareme-pour-evaluer-la-maitrise-de-la-langue-704695 (presse, repérage)"
+  ],
+  "fichier": "reels/2026-12-21-actu.mp4",
+  "couverture": "reels/2026-12-21-actu-cover.jpg",
+  "cover_text": "Brevet et bac 2027 :\nle français compte partout",
+  "images": "banque : quill-ink, classroom, dictionary, pencil-writing, exam-hall, stopwatch ; couverture : notebook (illustrations d'objets)",
+  "duree_s": 63.5,
+  "voix_off": true,
+  "heure_publication": "11",
+  "publie_a": "2026-12-21T11:32:00+01:00",
+  "statut": "a_programmer"
+ },
+ {
+  "date": "2026-12-21T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "recit",
+  "format": "Info école",
+  "niveau": "3e / lycée",
+  "sujet": "Maîtrise de la langue notée dans toutes les épreuves du brevet et du bac 2027 (note de service MENE2623195N du 11/09/2026, BO spécial n° 4 du 17/09/2026 : 2 points minimum par épreuve, 4 critères orthographe/syntaxe/lexique/organisation, grille à 4 niveaux, copie défaillante = pas la moyenne dans les épreuves rédactionnelles) : la grille = 4 niveaux",
+  "hook": "Brevet et bac 2027 :\nton français compte\ndans chaque épreuve",
+  "teaser": "Le n°6 peut coûter cher",
+  "stamp": "OFFICIEL",
+  "source": "service-public.gouv.fr • BO spécial n° 4 (17/09/2026)",
+  "sources": [
+   "https://www.service-public.gouv.fr/particuliers/actualites/A19068 (service-public, 24/09/2026, relu le 21/12/2026 : 2 points minimum dans chaque épreuve du DNB, du bac et des diplômes pro ; 4 critères ; échelle Très insuffisant → Très satisfaisant ; poids supérieur possible selon les enseignements ; copie défaillante ne peut pas recevoir la moyenne dans les épreuves à forte dimension rédactionnelle ; aménagements pris en compte)",
+   "https://sites.ac-nancy-metz.fr/mathematiques/exigences-en-matiere-de-maitrise-de-la-langue-a-tous-les-examens-a-compter-de-la-session-2027/ (académie Nancy-Metz, 30/09/2026, relu le 21/12/2026 : mêmes règles, NOR MENE2623195N du 11/09/2026)",
+   "https://www.education.gouv.fr/bo/2026/Special4/MENE2623195N (texte du BO, inaccessible en lecture directe le 21/12 : HTTP 403 ; référence confirmée par les 2 pages ci-dessus)",
+   "https://www.vousnousils.fr/2026/09/17/bac-et-brevet-2027-un-nouveau-bareme-pour-evaluer-la-maitrise-de-la-langue-704695 (presse, repérage)"
+  ],
+  "fichier": "reels/2026-12-21-actu.mp4",
+  "couverture": "reels/2026-12-21-actu-cover.jpg",
+  "cover_text": "Brevet et bac 2027 :\nle français compte partout",
+  "images": "banque : quill-ink, classroom, dictionary, pencil-writing, exam-hall, stopwatch ; couverture : notebook (illustrations d'objets)",
+  "duree_s": 63.5,
+  "voix_off": true,
+  "heure_publication": "11",
+  "publie_a": "2026-12-21T11:32:00+01:00",
+  "statut": "a_programmer"
+ },
+ {
+  "date": "2026-12-21T09:15+01:00",
+  "creneau": "10h-13h59",
+  "type": "recit",
+  "format": "Info école",
+  "niveau": "3e / lycée",
+  "sujet": "Maîtrise de la langue notée dans toutes les épreuves du brevet et du bac 2027 (note de service MENE2623195N du 11/09/2026, BO spécial n° 4 du 17/09/2026 : 2 points minimum par épreuve, 4 critères orthographe/syntaxe/lexique/organisation, grille à 4 niveaux, copie défaillante = pas la moyenne dans les épreuves rédactionnelles) : le piège = Pas la moyenne",
+  "hook": "Brevet et bac 2027 :\nton français compte\ndans chaque épreuve",
+  "teaser": "Le n°6 peut coûter cher",
+  "stamp": "OFFICIEL",
+  "source": "service-public.gouv.fr • BO spécial n° 4 (17/09/2026)",
+  "sources": [
+   "https://www.service-public.gouv.fr/particuliers/actualites/A19068 (service-public, 24/09/2026, relu le 21/12/2026 : 2 points minimum dans chaque épreuve du DNB, du bac et des diplômes pro ; 4 critères ; échelle Très insuffisant → Très satisfaisant ; poids supérieur possible selon les enseignements ; copie défaillante ne peut pas recevoir la moyenne dans les épreuves à forte dimension rédactionnelle ; aménagements pris en compte)",
+   "https://sites.ac-nancy-metz.fr/mathematiques/exigences-en-matiere-de-maitrise-de-la-langue-a-tous-les-examens-a-compter-de-la-session-2027/ (académie Nancy-Metz, 30/09/2026, relu le 21/12/2026 : mêmes règles, NOR MENE2623195N du 11/09/2026)",
+   "https://www.education.gouv.fr/bo/2026/Special4/MENE2623195N (texte du BO, inaccessible en lecture directe le 21/12 : HTTP 403 ; référence confirmée par les 2 pages ci-dessus)",
+   "https://www.vousnousils.fr/2026/09/17/bac-et-brevet-2027-un-nouveau-bareme-pour-evaluer-la-maitrise-de-la-langue-704695 (presse, repérage)"
+  ],
+  "fichier": "reels/2026-12-21-actu.mp4",
+  "couverture": "reels/2026-12-21-actu-cover.jpg",
+  "cover_text": "Brevet et bac 2027 :\nle français compte partout",
+  "images": "banque : quill-ink, classroom, dictionary, pencil-writing, exam-hall, stopwatch ; couverture : notebook (illustrations d'objets)",
+  "duree_s": 63.5,
+  "voix_off": true,
+  "heure_publication": "11",
+  "publie_a": "2026-12-21T11:32:00+01:00",
+  "statut": "a_programmer"
  }
 ]
