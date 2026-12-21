@@ -32186,9 +32186,14 @@
   "voix_off": true,
   "heure_publication": "14",
   "publie_a": "2026-12-21T14:51:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0mxx8v3075mwlnvv7i",
-  "posty_media_id": "med0mxx8uipj0t3v51z3y"
+  "posty_media_id": "med0mxx8uipj0t3v51z3y",
+  "statut_reseaux": {
+   "instagram": "delivered https://www.instagram.com/reel/DhNm_ArSFrg/",
+   "tiktok": "delivered",
+   "youtube": "delivered public https://www.youtube.com/shorts/hZIVwPDof38"
+  }
  },
  {
   "date": "2026-12-21T13:15+01:00",
@@ -32214,9 +32219,14 @@
   "voix_off": true,
   "heure_publication": "14",
   "publie_a": "2026-12-21T14:51:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0mxx8v3075mwlnvv7i",
-  "posty_media_id": "med0mxx8uipj0t3v51z3y"
+  "posty_media_id": "med0mxx8uipj0t3v51z3y",
+  "statut_reseaux": {
+   "instagram": "delivered https://www.instagram.com/reel/DhNm_ArSFrg/",
+   "tiktok": "delivered",
+   "youtube": "delivered public https://www.youtube.com/shorts/hZIVwPDof38"
+  }
  },
  {
   "date": "2026-12-21T13:15+01:00",
@@ -32242,9 +32252,14 @@
   "voix_off": true,
   "heure_publication": "14",
   "publie_a": "2026-12-21T14:51:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0mxx8v3075mwlnvv7i",
-  "posty_media_id": "med0mxx8uipj0t3v51z3y"
+  "posty_media_id": "med0mxx8uipj0t3v51z3y",
+  "statut_reseaux": {
+   "instagram": "delivered https://www.instagram.com/reel/DhNm_ArSFrg/",
+   "tiktok": "delivered",
+   "youtube": "delivered public https://www.youtube.com/shorts/hZIVwPDof38"
+  }
  },
  {
   "date": "2026-12-21T13:15+01:00",
@@ -32270,9 +32285,14 @@
   "voix_off": true,
   "heure_publication": "14",
   "publie_a": "2026-12-21T14:51:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0mxx8v3075mwlnvv7i",
-  "posty_media_id": "med0mxx8uipj0t3v51z3y"
+  "posty_media_id": "med0mxx8uipj0t3v51z3y",
+  "statut_reseaux": {
+   "instagram": "delivered https://www.instagram.com/reel/DhNm_ArSFrg/",
+   "tiktok": "delivered",
+   "youtube": "delivered public https://www.youtube.com/shorts/hZIVwPDof38"
+  }
  },
  {
   "date": "2026-12-21T13:15+01:00",
@@ -32298,9 +32318,14 @@
   "voix_off": true,
   "heure_publication": "14",
   "publie_a": "2026-12-21T14:51:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0mxx8v3075mwlnvv7i",
-  "posty_media_id": "med0mxx8uipj0t3v51z3y"
+  "posty_media_id": "med0mxx8uipj0t3v51z3y",
+  "statut_reseaux": {
+   "instagram": "delivered https://www.instagram.com/reel/DhNm_ArSFrg/",
+   "tiktok": "delivered",
+   "youtube": "delivered public https://www.youtube.com/shorts/hZIVwPDof38"
+  }
  },
  {
   "date": "2026-12-21T13:15+01:00",
@@ -32326,8 +32351,217 @@
   "voix_off": true,
   "heure_publication": "14",
   "publie_a": "2026-12-21T14:51:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0mxx8v3075mwlnvv7i",
-  "posty_media_id": "med0mxx8uipj0t3v51z3y"
+  "posty_media_id": "med0mxx8uipj0t3v51z3y",
+  "statut_reseaux": {
+   "instagram": "delivered https://www.instagram.com/reel/DhNm_ArSFrg/",
+   "tiktok": "delivered",
+   "youtube": "delivered public https://www.youtube.com/shorts/hZIVwPDof38"
+  }
+ },
+ {
+  "date": "2026-12-21T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "recit",
+  "format": "Actu monde",
+  "niveau": "collège / lycée",
+  "hook": "États-Unis :\nun mammifère inconnu\nde 1 à 3 grammes",
+  "teaser": "Le n°6 est historique",
+  "stamp": "SCIENCE",
+  "badge": "ACTU MONDE",
+  "pays": "États-Unis",
+  "date_fait": "2026-12-14/15",
+  "peu_repris_france": true,
+  "source": "Université du Colorado • AFP",
+  "sources": [
+   "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades (Université du Colorado Boulder, 15/12/2026, source primaire : Sorex miipuvuchi, Journal of Mammalogy 14/12/2026, San Juan Mountains 7 600-8 500 ft, 9 individus, µCT + génome, 1re depuis Perognathus collis au Texas en 1938, menaces chaleur/pâturage/incendies)",
+   "https://www.parismatch.be/actualites/environnement/2026/12/18/une-premiere-depuis-plus-de-80-ans-une-nouvelle-espece-de-mammifere-decouverte-aux-etats-unis-QC2ZXP5H5ZE27M7DD2X33PTA54/ (dépêche AFP/Belga, 18/12/2026 : 1 à 3 g, 7 à 9 cm, 2 300-2 600 m, 7 individus en 2012 + 2 en 2024)",
+   "https://www.ctvnews.ca/sci-tech/article/scientists-discover-the-first-new-land-mammal-in-the-us-in-more-than-80-years/ (CNN, 17/12/2026)",
+   "https://weather.com/2026/12/16/science/nature/wild-animals/new-colorado-shrew-species-land-mammal-discovery (16/12/2026)",
+   "Peu repris en France : recherche FR le 21/12/2026, seule reprise francophone trouvée = Paris Match Belgique ; rien sur franceinfo, Le Monde, 20 Minutes, Sciences et Avenir",
+   "Photos domaine public : https://www.usgs.gov/media/images/short-tailed-shrew-face-front-md-upper-marlboro (USGS BIML, Blarina brevicauda, espèce voisine) ; https://www.usgs.gov/media/images/ndtc-san-juan-mountains-southwestern-colorado ; https://www.usgs.gov/media/images/san-juan-mountains ; banque : coins, dna, usa-flag"
+  ],
+  "fichier": "reels/2026-12-21-monde.mp4",
+  "couverture": "reels/2026-12-21-monde-cover.jpg",
+  "cover_text": "Un mammifère inconnu\ndécouvert aux États-Unis",
+  "partage": "Envoie-la à ton pote fan d'animaux",
+  "question": "Tu pensais ça encore possible ?",
+  "duree_s": 63.1,
+  "voix_off": true,
+  "heure_publication": "22",
+  "publie_a": "2026-12-21T22:53:00+01:00",
+  "statut": "a_programmer",
+  "sujet": "Actu monde : nouvelle espèce de musaraigne Sorex miipuvuchi (Colorado, San Juan Mountains), 1er nouveau mammifère terrestre des USA depuis 1938 : où = Colorado"
+ },
+ {
+  "date": "2026-12-21T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "recit",
+  "format": "Actu monde",
+  "niveau": "collège / lycée",
+  "hook": "États-Unis :\nun mammifère inconnu\nde 1 à 3 grammes",
+  "teaser": "Le n°6 est historique",
+  "stamp": "SCIENCE",
+  "badge": "ACTU MONDE",
+  "pays": "États-Unis",
+  "date_fait": "2026-12-14/15",
+  "peu_repris_france": true,
+  "source": "Université du Colorado • AFP",
+  "sources": [
+   "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades (Université du Colorado Boulder, 15/12/2026, source primaire : Sorex miipuvuchi, Journal of Mammalogy 14/12/2026, San Juan Mountains 7 600-8 500 ft, 9 individus, µCT + génome, 1re depuis Perognathus collis au Texas en 1938, menaces chaleur/pâturage/incendies)",
+   "https://www.parismatch.be/actualites/environnement/2026/12/18/une-premiere-depuis-plus-de-80-ans-une-nouvelle-espece-de-mammifere-decouverte-aux-etats-unis-QC2ZXP5H5ZE27M7DD2X33PTA54/ (dépêche AFP/Belga, 18/12/2026 : 1 à 3 g, 7 à 9 cm, 2 300-2 600 m, 7 individus en 2012 + 2 en 2024)",
+   "https://www.ctvnews.ca/sci-tech/article/scientists-discover-the-first-new-land-mammal-in-the-us-in-more-than-80-years/ (CNN, 17/12/2026)",
+   "https://weather.com/2026/12/16/science/nature/wild-animals/new-colorado-shrew-species-land-mammal-discovery (16/12/2026)",
+   "Peu repris en France : recherche FR le 21/12/2026, seule reprise francophone trouvée = Paris Match Belgique ; rien sur franceinfo, Le Monde, 20 Minutes, Sciences et Avenir",
+   "Photos domaine public : https://www.usgs.gov/media/images/short-tailed-shrew-face-front-md-upper-marlboro (USGS BIML, Blarina brevicauda, espèce voisine) ; https://www.usgs.gov/media/images/ndtc-san-juan-mountains-southwestern-colorado ; https://www.usgs.gov/media/images/san-juan-mountains ; banque : coins, dna, usa-flag"
+  ],
+  "fichier": "reels/2026-12-21-monde.mp4",
+  "couverture": "reels/2026-12-21-monde-cover.jpg",
+  "cover_text": "Un mammifère inconnu\ndécouvert aux États-Unis",
+  "partage": "Envoie-la à ton pote fan d'animaux",
+  "question": "Tu pensais ça encore possible ?",
+  "duree_s": 63.1,
+  "voix_off": true,
+  "heure_publication": "22",
+  "publie_a": "2026-12-21T22:53:00+01:00",
+  "statut": "a_programmer",
+  "sujet": "Actu monde : nouvelle espèce de musaraigne Sorex miipuvuchi (Colorado, San Juan Mountains), 1er nouveau mammifère terrestre des USA depuis 1938 : quoi = Une musaraigne"
+ },
+ {
+  "date": "2026-12-21T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "recit",
+  "format": "Actu monde",
+  "niveau": "collège / lycée",
+  "hook": "États-Unis :\nun mammifère inconnu\nde 1 à 3 grammes",
+  "teaser": "Le n°6 est historique",
+  "stamp": "SCIENCE",
+  "badge": "ACTU MONDE",
+  "pays": "États-Unis",
+  "date_fait": "2026-12-14/15",
+  "peu_repris_france": true,
+  "source": "Université du Colorado • AFP",
+  "sources": [
+   "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades (Université du Colorado Boulder, 15/12/2026, source primaire : Sorex miipuvuchi, Journal of Mammalogy 14/12/2026, San Juan Mountains 7 600-8 500 ft, 9 individus, µCT + génome, 1re depuis Perognathus collis au Texas en 1938, menaces chaleur/pâturage/incendies)",
+   "https://www.parismatch.be/actualites/environnement/2026/12/18/une-premiere-depuis-plus-de-80-ans-une-nouvelle-espece-de-mammifere-decouverte-aux-etats-unis-QC2ZXP5H5ZE27M7DD2X33PTA54/ (dépêche AFP/Belga, 18/12/2026 : 1 à 3 g, 7 à 9 cm, 2 300-2 600 m, 7 individus en 2012 + 2 en 2024)",
+   "https://www.ctvnews.ca/sci-tech/article/scientists-discover-the-first-new-land-mammal-in-the-us-in-more-than-80-years/ (CNN, 17/12/2026)",
+   "https://weather.com/2026/12/16/science/nature/wild-animals/new-colorado-shrew-species-land-mammal-discovery (16/12/2026)",
+   "Peu repris en France : recherche FR le 21/12/2026, seule reprise francophone trouvée = Paris Match Belgique ; rien sur franceinfo, Le Monde, 20 Minutes, Sciences et Avenir",
+   "Photos domaine public : https://www.usgs.gov/media/images/short-tailed-shrew-face-front-md-upper-marlboro (USGS BIML, Blarina brevicauda, espèce voisine) ; https://www.usgs.gov/media/images/ndtc-san-juan-mountains-southwestern-colorado ; https://www.usgs.gov/media/images/san-juan-mountains ; banque : coins, dna, usa-flag"
+  ],
+  "fichier": "reels/2026-12-21-monde.mp4",
+  "couverture": "reels/2026-12-21-monde-cover.jpg",
+  "cover_text": "Un mammifère inconnu\ndécouvert aux États-Unis",
+  "partage": "Envoie-la à ton pote fan d'animaux",
+  "question": "Tu pensais ça encore possible ?",
+  "duree_s": 63.1,
+  "voix_off": true,
+  "heure_publication": "22",
+  "publie_a": "2026-12-21T22:53:00+01:00",
+  "statut": "a_programmer",
+  "sujet": "Actu monde : nouvelle espèce de musaraigne Sorex miipuvuchi (Colorado, San Juan Mountains), 1er nouveau mammifère terrestre des USA depuis 1938 : sa taille = 1 à 3 grammes"
+ },
+ {
+  "date": "2026-12-21T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "recit",
+  "format": "Actu monde",
+  "niveau": "collège / lycée",
+  "hook": "États-Unis :\nun mammifère inconnu\nde 1 à 3 grammes",
+  "teaser": "Le n°6 est historique",
+  "stamp": "SCIENCE",
+  "badge": "ACTU MONDE",
+  "pays": "États-Unis",
+  "date_fait": "2026-12-14/15",
+  "peu_repris_france": true,
+  "source": "Université du Colorado • AFP",
+  "sources": [
+   "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades (Université du Colorado Boulder, 15/12/2026, source primaire : Sorex miipuvuchi, Journal of Mammalogy 14/12/2026, San Juan Mountains 7 600-8 500 ft, 9 individus, µCT + génome, 1re depuis Perognathus collis au Texas en 1938, menaces chaleur/pâturage/incendies)",
+   "https://www.parismatch.be/actualites/environnement/2026/12/18/une-premiere-depuis-plus-de-80-ans-une-nouvelle-espece-de-mammifere-decouverte-aux-etats-unis-QC2ZXP5H5ZE27M7DD2X33PTA54/ (dépêche AFP/Belga, 18/12/2026 : 1 à 3 g, 7 à 9 cm, 2 300-2 600 m, 7 individus en 2012 + 2 en 2024)",
+   "https://www.ctvnews.ca/sci-tech/article/scientists-discover-the-first-new-land-mammal-in-the-us-in-more-than-80-years/ (CNN, 17/12/2026)",
+   "https://weather.com/2026/12/16/science/nature/wild-animals/new-colorado-shrew-species-land-mammal-discovery (16/12/2026)",
+   "Peu repris en France : recherche FR le 21/12/2026, seule reprise francophone trouvée = Paris Match Belgique ; rien sur franceinfo, Le Monde, 20 Minutes, Sciences et Avenir",
+   "Photos domaine public : https://www.usgs.gov/media/images/short-tailed-shrew-face-front-md-upper-marlboro (USGS BIML, Blarina brevicauda, espèce voisine) ; https://www.usgs.gov/media/images/ndtc-san-juan-mountains-southwestern-colorado ; https://www.usgs.gov/media/images/san-juan-mountains ; banque : coins, dna, usa-flag"
+  ],
+  "fichier": "reels/2026-12-21-monde.mp4",
+  "couverture": "reels/2026-12-21-monde-cover.jpg",
+  "cover_text": "Un mammifère inconnu\ndécouvert aux États-Unis",
+  "partage": "Envoie-la à ton pote fan d'animaux",
+  "question": "Tu pensais ça encore possible ?",
+  "duree_s": 63.1,
+  "voix_off": true,
+  "heure_publication": "22",
+  "publie_a": "2026-12-21T22:53:00+01:00",
+  "statut": "a_programmer",
+  "sujet": "Actu monde : nouvelle espèce de musaraigne Sorex miipuvuchi (Colorado, San Juan Mountains), 1er nouveau mammifère terrestre des USA depuis 1938 : l'indice = Son crâne"
+ },
+ {
+  "date": "2026-12-21T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "recit",
+  "format": "Actu monde",
+  "niveau": "collège / lycée",
+  "hook": "États-Unis :\nun mammifère inconnu\nde 1 à 3 grammes",
+  "teaser": "Le n°6 est historique",
+  "stamp": "SCIENCE",
+  "badge": "ACTU MONDE",
+  "pays": "États-Unis",
+  "date_fait": "2026-12-14/15",
+  "peu_repris_france": true,
+  "source": "Université du Colorado • AFP",
+  "sources": [
+   "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades (Université du Colorado Boulder, 15/12/2026, source primaire : Sorex miipuvuchi, Journal of Mammalogy 14/12/2026, San Juan Mountains 7 600-8 500 ft, 9 individus, µCT + génome, 1re depuis Perognathus collis au Texas en 1938, menaces chaleur/pâturage/incendies)",
+   "https://www.parismatch.be/actualites/environnement/2026/12/18/une-premiere-depuis-plus-de-80-ans-une-nouvelle-espece-de-mammifere-decouverte-aux-etats-unis-QC2ZXP5H5ZE27M7DD2X33PTA54/ (dépêche AFP/Belga, 18/12/2026 : 1 à 3 g, 7 à 9 cm, 2 300-2 600 m, 7 individus en 2012 + 2 en 2024)",
+   "https://www.ctvnews.ca/sci-tech/article/scientists-discover-the-first-new-land-mammal-in-the-us-in-more-than-80-years/ (CNN, 17/12/2026)",
+   "https://weather.com/2026/12/16/science/nature/wild-animals/new-colorado-shrew-species-land-mammal-discovery (16/12/2026)",
+   "Peu repris en France : recherche FR le 21/12/2026, seule reprise francophone trouvée = Paris Match Belgique ; rien sur franceinfo, Le Monde, 20 Minutes, Sciences et Avenir",
+   "Photos domaine public : https://www.usgs.gov/media/images/short-tailed-shrew-face-front-md-upper-marlboro (USGS BIML, Blarina brevicauda, espèce voisine) ; https://www.usgs.gov/media/images/ndtc-san-juan-mountains-southwestern-colorado ; https://www.usgs.gov/media/images/san-juan-mountains ; banque : coins, dna, usa-flag"
+  ],
+  "fichier": "reels/2026-12-21-monde.mp4",
+  "couverture": "reels/2026-12-21-monde-cover.jpg",
+  "cover_text": "Un mammifère inconnu\ndécouvert aux États-Unis",
+  "partage": "Envoie-la à ton pote fan d'animaux",
+  "question": "Tu pensais ça encore possible ?",
+  "duree_s": 63.1,
+  "voix_off": true,
+  "heure_publication": "22",
+  "publie_a": "2026-12-21T22:53:00+01:00",
+  "statut": "a_programmer",
+  "sujet": "Actu monde : nouvelle espèce de musaraigne Sorex miipuvuchi (Colorado, San Juan Mountains), 1er nouveau mammifère terrestre des USA depuis 1938 : son nom = Minuscule"
+ },
+ {
+  "date": "2026-12-21T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "recit",
+  "format": "Actu monde",
+  "niveau": "collège / lycée",
+  "hook": "États-Unis :\nun mammifère inconnu\nde 1 à 3 grammes",
+  "teaser": "Le n°6 est historique",
+  "stamp": "SCIENCE",
+  "badge": "ACTU MONDE",
+  "pays": "États-Unis",
+  "date_fait": "2026-12-14/15",
+  "peu_repris_france": true,
+  "source": "Université du Colorado • AFP",
+  "sources": [
+   "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades (Université du Colorado Boulder, 15/12/2026, source primaire : Sorex miipuvuchi, Journal of Mammalogy 14/12/2026, San Juan Mountains 7 600-8 500 ft, 9 individus, µCT + génome, 1re depuis Perognathus collis au Texas en 1938, menaces chaleur/pâturage/incendies)",
+   "https://www.parismatch.be/actualites/environnement/2026/12/18/une-premiere-depuis-plus-de-80-ans-une-nouvelle-espece-de-mammifere-decouverte-aux-etats-unis-QC2ZXP5H5ZE27M7DD2X33PTA54/ (dépêche AFP/Belga, 18/12/2026 : 1 à 3 g, 7 à 9 cm, 2 300-2 600 m, 7 individus en 2012 + 2 en 2024)",
+   "https://www.ctvnews.ca/sci-tech/article/scientists-discover-the-first-new-land-mammal-in-the-us-in-more-than-80-years/ (CNN, 17/12/2026)",
+   "https://weather.com/2026/12/16/science/nature/wild-animals/new-colorado-shrew-species-land-mammal-discovery (16/12/2026)",
+   "Peu repris en France : recherche FR le 21/12/2026, seule reprise francophone trouvée = Paris Match Belgique ; rien sur franceinfo, Le Monde, 20 Minutes, Sciences et Avenir",
+   "Photos domaine public : https://www.usgs.gov/media/images/short-tailed-shrew-face-front-md-upper-marlboro (USGS BIML, Blarina brevicauda, espèce voisine) ; https://www.usgs.gov/media/images/ndtc-san-juan-mountains-southwestern-colorado ; https://www.usgs.gov/media/images/san-juan-mountains ; banque : coins, dna, usa-flag"
+  ],
+  "fichier": "reels/2026-12-21-monde.mp4",
+  "couverture": "reels/2026-12-21-monde-cover.jpg",
+  "cover_text": "Un mammifère inconnu\ndécouvert aux États-Unis",
+  "partage": "Envoie-la à ton pote fan d'animaux",
+  "question": "Tu pensais ça encore possible ?",
+  "duree_s": 63.1,
+  "voix_off": true,
+  "heure_publication": "22",
+  "publie_a": "2026-12-21T22:53:00+01:00",
+  "statut": "a_programmer",
+  "sujet": "Actu monde : nouvelle espèce de musaraigne Sorex miipuvuchi (Colorado, San Juan Mountains), 1er nouveau mammifère terrestre des USA depuis 1938 : le détail fou = Une 1re depuis 1938"
  }
 ]
