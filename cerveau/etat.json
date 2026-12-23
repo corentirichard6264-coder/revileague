@@ -12,16 +12,16 @@
     "17981348424161693"
   ],
   "story_en_attente": {
-    "date": "2026-12-22",
-    "badge": "5e • Géographie",
-    "question": "Quel est le plus long\nfleuve de France ?",
+    "date": "2026-12-23",
+    "badge": "6e • Maths",
+    "question": "Combien font\n15 x 4 ?",
     "options": [
-      "La Seine",
-      "La Loire",
-      "Le Rhône"
+      "54",
+      "60",
+      "64"
     ],
-    "reponse": "La Loire",
-    "explication": "La Loire mesure environ 1 000 km,\nc'est le plus long fleuve de France.\nLa Seine en fait environ 780."
+    "reponse": "60",
+    "explication": "15 x 4 = 60\n(10 x 4 = 40, 5 x 4 = 20,\n40 + 20 = 60)"
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -54,6 +54,7 @@
     "capitale du Portugal (Lisbonne)",
     "7 x 8 (56)",
     "symbole chimique de l'or (Au)",
-    "plus long fleuve de France (Loire)"
+    "plus long fleuve de France (Loire)",
+    "15 x 4 (60)"
   ]
 }
