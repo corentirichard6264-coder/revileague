@@ -236,3 +236,10 @@ _(propositions de Léo : nouvelles entrées de FAQ, sujets demandés, changement
 - Top : « J-176 spécialités Maths-PC-SVT » 1 359 impressions ; « Grand oral coef 8 » 1 297 impressions, 23 partages, 19 enregistrements (meilleur engagement, 6,1 %) ; défi n°4 du 18/12 : 1 199 impressions, 32 likes, 10 enregistrements.
 - Commentaires : 0 nouveau aujourd'hui (12 fils de reels relus). Même les CTA « écris tes 3 initiales » / « oui ou non » ne déclenchent rien.
 - Constat : les infos officielles ciblant une classe restent n°1 en partages/enregistrements ; les quiz du soir donnent des likes ; la portée retombe après le week-end (mardi : 317 à 20h).
+
+## Analyse du 23/12/2026 à 20h (7 derniers jours, Instagram)
+- Compte : 51 abonnés (+14 en une semaine, 37 la semaine d'avant), 7 887 impressions (6 598), 6 958 comptes touchés, 199 engagements, 43 enregistrements, 0 clic, 43 posts (stories comprises).
+- Impressions par jour : 1 225, 657, 874, 1 748, 1 979 (19-20/12), puis 602, 437 et 365 aujourd'hui (journée en cours) : le pic du week-end retombe.
+- Meilleurs posts : « J-176 spécialités Maths-PC-SVT » 1 363 impressions (15 likes, 0 commentaire malgré « écris tes 3 initiales »), défi 4 niveaux n°4 du 18/12 1 199 (32 likes, 10 enregistrements, le plus engageant), Grand oral coef 8 (15/12) 723 (11 partages, 13 enregistrements), Pix 401.
+- 1 seul commentaire en 7 jours ; 0 nouveau aujourd'hui (14 fils du 19 au 23/12 relus, dont l'orientation 3e et le brevet J-183 : 0 commentaire malgré « Oui ou non ? »).
+- Les posts week-end (spécialités, défis) portent la portée ; les actus officielles « garde-la » gardent le meilleur taux d'enregistrement/partage.
