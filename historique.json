@@ -33359,10 +33359,16 @@
   "voix_off": true,
   "heure_publication": "15",
   "publie_a": "2026-12-23T15:49:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0my03rqfrzqj9b1kqs",
   "posty_media_id": "med0my03r4h31uhvnemyr",
-  "conformite": "OK"
+  "conformite": "OK",
+  "statut_reseaux": {
+   "instagram": "delivered (https://www.instagram.com/reel/DhS3N4YMd6N/)",
+   "tiktok": "delivered (https://www.tiktok.com/@revileague/video/7722511763748474134)",
+   "youtube": "delivered, privacyStatus public (https://www.youtube.com/shorts/KZ7qza-cL0w)",
+   "controle": "2026-12-23T17:20+01:00"
+  }
  },
  {
   "date": "2026-12-23T13:15+01:00",
@@ -33391,10 +33397,16 @@
   "voix_off": true,
   "heure_publication": "15",
   "publie_a": "2026-12-23T15:49:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0my03rqfrzqj9b1kqs",
   "posty_media_id": "med0my03r4h31uhvnemyr",
-  "conformite": "OK"
+  "conformite": "OK",
+  "statut_reseaux": {
+   "instagram": "delivered (https://www.instagram.com/reel/DhS3N4YMd6N/)",
+   "tiktok": "delivered (https://www.tiktok.com/@revileague/video/7722511763748474134)",
+   "youtube": "delivered, privacyStatus public (https://www.youtube.com/shorts/KZ7qza-cL0w)",
+   "controle": "2026-12-23T17:20+01:00"
+  }
  },
  {
   "date": "2026-12-23T13:15+01:00",
@@ -33423,10 +33435,16 @@
   "voix_off": true,
   "heure_publication": "15",
   "publie_a": "2026-12-23T15:49:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0my03rqfrzqj9b1kqs",
   "posty_media_id": "med0my03r4h31uhvnemyr",
-  "conformite": "OK"
+  "conformite": "OK",
+  "statut_reseaux": {
+   "instagram": "delivered (https://www.instagram.com/reel/DhS3N4YMd6N/)",
+   "tiktok": "delivered (https://www.tiktok.com/@revileague/video/7722511763748474134)",
+   "youtube": "delivered, privacyStatus public (https://www.youtube.com/shorts/KZ7qza-cL0w)",
+   "controle": "2026-12-23T17:20+01:00"
+  }
  },
  {
   "date": "2026-12-23T13:15+01:00",
@@ -33455,10 +33473,16 @@
   "voix_off": true,
   "heure_publication": "15",
   "publie_a": "2026-12-23T15:49:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0my03rqfrzqj9b1kqs",
   "posty_media_id": "med0my03r4h31uhvnemyr",
-  "conformite": "OK"
+  "conformite": "OK",
+  "statut_reseaux": {
+   "instagram": "delivered (https://www.instagram.com/reel/DhS3N4YMd6N/)",
+   "tiktok": "delivered (https://www.tiktok.com/@revileague/video/7722511763748474134)",
+   "youtube": "delivered, privacyStatus public (https://www.youtube.com/shorts/KZ7qza-cL0w)",
+   "controle": "2026-12-23T17:20+01:00"
+  }
  },
  {
   "date": "2026-12-23T13:15+01:00",
@@ -33487,10 +33511,16 @@
   "voix_off": true,
   "heure_publication": "15",
   "publie_a": "2026-12-23T15:49:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0my03rqfrzqj9b1kqs",
   "posty_media_id": "med0my03r4h31uhvnemyr",
-  "conformite": "OK"
+  "conformite": "OK",
+  "statut_reseaux": {
+   "instagram": "delivered (https://www.instagram.com/reel/DhS3N4YMd6N/)",
+   "tiktok": "delivered (https://www.tiktok.com/@revileague/video/7722511763748474134)",
+   "youtube": "delivered, privacyStatus public (https://www.youtube.com/shorts/KZ7qza-cL0w)",
+   "controle": "2026-12-23T17:20+01:00"
+  }
  },
  {
   "date": "2026-12-23T13:15+01:00",
@@ -33519,9 +33549,255 @@
   "voix_off": true,
   "heure_publication": "15",
   "publie_a": "2026-12-23T15:49:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0my03rqfrzqj9b1kqs",
   "posty_media_id": "med0my03r4h31uhvnemyr",
-  "conformite": "OK"
+  "conformite": "OK",
+  "statut_reseaux": {
+   "instagram": "delivered (https://www.instagram.com/reel/DhS3N4YMd6N/)",
+   "tiktok": "delivered (https://www.tiktok.com/@revileague/video/7722511763748474134)",
+   "youtube": "delivered, privacyStatus public (https://www.youtube.com/shorts/KZ7qza-cL0w)",
+   "controle": "2026-12-23T17:20+01:00"
+  }
+ },
+ {
+  "date": "2026-12-23T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "recit",
+  "format": "Actu monde",
+  "niveau": "collège / lycée",
+  "hook": "Philippines :\nune pierre tombée\ndu ciel dans un champ",
+  "teaser": "Attends le détail n°6",
+  "stamp": "SCIENCE",
+  "badge": "ACTU MONDE",
+  "pays": "Philippines",
+  "date_fait": "2026-12-22",
+  "peu_repris_france": true,
+  "source": "Inquirer • GMA News • Musée national",
+  "sources": [
+   "https://newsinfo.inquirer.net/2362595/leyte-meteorite-becomes-8th-officially-recognized-in-philippines (Inquirer, Joey A. Gabieta, 23/12/2026 : chute le 11/09/2023 à Barangay Crossing, San Isidro, Leyte ; trouvée le 20/09/2023 dans un champ de maïs ; trou rempli d'eau ; 12,8 kg ; masse principale 12,34 kg acquise par le NMP le 19/01/2026 ; 8e météorite officielle ; la plus lourde connue ; 1re chute filmée par plusieurs vidéos ; 3 explosions ; chondrite bréchique)",
+   "https://www.gmanetwork.com/news/scitech/science/1013460/national-museum-announces-philippines-8th-officially-recognized-meteorite/story/ (GMA News, 23/12/2026 : annonce du Musée national des Philippines le mardi 22/12/2026, Meteoritical Bulletin Database, 12,8 kg, 2e plus grosse récupérée et la plus lourde connue, 7 précédentes : Bondoc, Calivo, Orconuma, Paitan, Pampanga, Pantar, Ponggo, expo prévue en 2027)",
+   "https://manilastandard.net/news/314833669/national-museum-names-8th-official-philippine-meteorite.html (Manila Standard, même annonce)",
+   "https://adarainstitute.com/san-isidro.html (source primaire du co-classificateur ADARA Institute : nom SAN ISIDRO approuvé par la Meteoritical Society le 20/12/2026, chondrite ordinaire LL6 brèche, trou d'environ 1 m, 3 explosions, habitants qui ont cru à un avion)",
+   "Peu repris en France : recherche FR le 23/12/2026 (« météorite Philippines San Isidro Leyte ») : aucun média français trouvé",
+   "Photos (Wikimedia/Openverse en 429) : NASA domaine public 41d-32-0014 (lever de soleil sur la mer des Philippines), NHQ202108100009 et NHQ202108110003 (étoiles filantes, NASA/Bill Ingalls), S85-39565 (météorite ALH84001, recadrée sans étiquette, aussi couverture), PIA22246 (fragment de météorite) ; The Met Open Access CC0 : https://www.metmuseum.org/art/collection/search/271834 (Thomas Eakins, champ de maïs, 1883)"
+  ],
+  "fichier": "reels/2026-12-23-monde.mp4",
+  "couverture": "reels/2026-12-23-monde-cover.jpg",
+  "cover_text": "Philippines : une météorite\ntombée dans un champ",
+  "partage": "Envoie-la à ton pote fan d'espace",
+  "question": "Tu aurais gardé la pierre ?",
+  "duree_s": 61.3,
+  "voix_off": true,
+  "heure_publication": "21",
+  "publie_a": "2026-12-23T21:40:00+01:00",
+  "statut": "scheduled",
+  "conformite": "OK",
+  "sujet": "Actu monde : météorite San Isidro (12,8 kg, tombée le 11/09/2023 dans un champ de maïs à San Isidro, Leyte, Philippines) reconnue 8e météorite officielle du pays, annoncé par le Musée national le 22/12/2026 ; le détail fou = seulement 8 dans tout le pays + 1re chute filmée",
+  "ligne": {
+   "label": "où",
+   "value": "Île de Leyte",
+   "dit": "Ça se passe aux Philippines, un pays fait de milliers d'îles. Sur l'île de Leyte, dans le village de San Isidro."
+  }
+ },
+ {
+  "date": "2026-12-23T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "recit",
+  "format": "Actu monde",
+  "niveau": "collège / lycée",
+  "hook": "Philippines :\nune pierre tombée\ndu ciel dans un champ",
+  "teaser": "Attends le détail n°6",
+  "stamp": "SCIENCE",
+  "badge": "ACTU MONDE",
+  "pays": "Philippines",
+  "date_fait": "2026-12-22",
+  "peu_repris_france": true,
+  "source": "Inquirer • GMA News • Musée national",
+  "sources": [
+   "https://newsinfo.inquirer.net/2362595/leyte-meteorite-becomes-8th-officially-recognized-in-philippines (Inquirer, Joey A. Gabieta, 23/12/2026 : chute le 11/09/2023 à Barangay Crossing, San Isidro, Leyte ; trouvée le 20/09/2023 dans un champ de maïs ; trou rempli d'eau ; 12,8 kg ; masse principale 12,34 kg acquise par le NMP le 19/01/2026 ; 8e météorite officielle ; la plus lourde connue ; 1re chute filmée par plusieurs vidéos ; 3 explosions ; chondrite bréchique)",
+   "https://www.gmanetwork.com/news/scitech/science/1013460/national-museum-announces-philippines-8th-officially-recognized-meteorite/story/ (GMA News, 23/12/2026 : annonce du Musée national des Philippines le mardi 22/12/2026, Meteoritical Bulletin Database, 12,8 kg, 2e plus grosse récupérée et la plus lourde connue, 7 précédentes : Bondoc, Calivo, Orconuma, Paitan, Pampanga, Pantar, Ponggo, expo prévue en 2027)",
+   "https://manilastandard.net/news/314833669/national-museum-names-8th-official-philippine-meteorite.html (Manila Standard, même annonce)",
+   "https://adarainstitute.com/san-isidro.html (source primaire du co-classificateur ADARA Institute : nom SAN ISIDRO approuvé par la Meteoritical Society le 20/12/2026, chondrite ordinaire LL6 brèche, trou d'environ 1 m, 3 explosions, habitants qui ont cru à un avion)",
+   "Peu repris en France : recherche FR le 23/12/2026 (« météorite Philippines San Isidro Leyte ») : aucun média français trouvé",
+   "Photos (Wikimedia/Openverse en 429) : NASA domaine public 41d-32-0014 (lever de soleil sur la mer des Philippines), NHQ202108100009 et NHQ202108110003 (étoiles filantes, NASA/Bill Ingalls), S85-39565 (météorite ALH84001, recadrée sans étiquette, aussi couverture), PIA22246 (fragment de météorite) ; The Met Open Access CC0 : https://www.metmuseum.org/art/collection/search/271834 (Thomas Eakins, champ de maïs, 1883)"
+  ],
+  "fichier": "reels/2026-12-23-monde.mp4",
+  "couverture": "reels/2026-12-23-monde-cover.jpg",
+  "cover_text": "Philippines : une météorite\ntombée dans un champ",
+  "partage": "Envoie-la à ton pote fan d'espace",
+  "question": "Tu aurais gardé la pierre ?",
+  "duree_s": 61.3,
+  "voix_off": true,
+  "heure_publication": "21",
+  "publie_a": "2026-12-23T21:40:00+01:00",
+  "statut": "scheduled",
+  "conformite": "OK",
+  "sujet": "Actu monde : météorite San Isidro (12,8 kg, tombée le 11/09/2023 dans un champ de maïs à San Isidro, Leyte, Philippines) reconnue 8e météorite officielle du pays, annoncé par le Musée national le 22/12/2026 ; le détail fou = seulement 8 dans tout le pays + 1re chute filmée",
+  "ligne": {
+   "label": "quand",
+   "value": "11 sept. 2023",
+   "dit": "Le soir du 11 septembre 2023, les habitants voient une traînée de lumière dans le ciel. Puis trois explosions, coup sur coup. Certains croient même qu'un avion s'est écrasé."
+  }
+ },
+ {
+  "date": "2026-12-23T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "recit",
+  "format": "Actu monde",
+  "niveau": "collège / lycée",
+  "hook": "Philippines :\nune pierre tombée\ndu ciel dans un champ",
+  "teaser": "Attends le détail n°6",
+  "stamp": "SCIENCE",
+  "badge": "ACTU MONDE",
+  "pays": "Philippines",
+  "date_fait": "2026-12-22",
+  "peu_repris_france": true,
+  "source": "Inquirer • GMA News • Musée national",
+  "sources": [
+   "https://newsinfo.inquirer.net/2362595/leyte-meteorite-becomes-8th-officially-recognized-in-philippines (Inquirer, Joey A. Gabieta, 23/12/2026 : chute le 11/09/2023 à Barangay Crossing, San Isidro, Leyte ; trouvée le 20/09/2023 dans un champ de maïs ; trou rempli d'eau ; 12,8 kg ; masse principale 12,34 kg acquise par le NMP le 19/01/2026 ; 8e météorite officielle ; la plus lourde connue ; 1re chute filmée par plusieurs vidéos ; 3 explosions ; chondrite bréchique)",
+   "https://www.gmanetwork.com/news/scitech/science/1013460/national-museum-announces-philippines-8th-officially-recognized-meteorite/story/ (GMA News, 23/12/2026 : annonce du Musée national des Philippines le mardi 22/12/2026, Meteoritical Bulletin Database, 12,8 kg, 2e plus grosse récupérée et la plus lourde connue, 7 précédentes : Bondoc, Calivo, Orconuma, Paitan, Pampanga, Pantar, Ponggo, expo prévue en 2027)",
+   "https://manilastandard.net/news/314833669/national-museum-names-8th-official-philippine-meteorite.html (Manila Standard, même annonce)",
+   "https://adarainstitute.com/san-isidro.html (source primaire du co-classificateur ADARA Institute : nom SAN ISIDRO approuvé par la Meteoritical Society le 20/12/2026, chondrite ordinaire LL6 brèche, trou d'environ 1 m, 3 explosions, habitants qui ont cru à un avion)",
+   "Peu repris en France : recherche FR le 23/12/2026 (« météorite Philippines San Isidro Leyte ») : aucun média français trouvé",
+   "Photos (Wikimedia/Openverse en 429) : NASA domaine public 41d-32-0014 (lever de soleil sur la mer des Philippines), NHQ202108100009 et NHQ202108110003 (étoiles filantes, NASA/Bill Ingalls), S85-39565 (météorite ALH84001, recadrée sans étiquette, aussi couverture), PIA22246 (fragment de météorite) ; The Met Open Access CC0 : https://www.metmuseum.org/art/collection/search/271834 (Thomas Eakins, champ de maïs, 1883)"
+  ],
+  "fichier": "reels/2026-12-23-monde.mp4",
+  "couverture": "reels/2026-12-23-monde-cover.jpg",
+  "cover_text": "Philippines : une météorite\ntombée dans un champ",
+  "partage": "Envoie-la à ton pote fan d'espace",
+  "question": "Tu aurais gardé la pierre ?",
+  "duree_s": 61.3,
+  "voix_off": true,
+  "heure_publication": "21",
+  "publie_a": "2026-12-23T21:40:00+01:00",
+  "statut": "scheduled",
+  "conformite": "OK",
+  "sujet": "Actu monde : météorite San Isidro (12,8 kg, tombée le 11/09/2023 dans un champ de maïs à San Isidro, Leyte, Philippines) reconnue 8e météorite officielle du pays, annoncé par le Musée national le 22/12/2026 ; le détail fou = seulement 8 dans tout le pays + 1re chute filmée",
+  "ligne": {
+   "label": "la trouvaille",
+   "value": "Un trou de 1 m",
+   "dit": "Une semaine plus tard, une famille remarque un trou d'environ un mètre, rempli d'eau, au milieu de son champ de maïs. Le 20 septembre, ils creusent et sortent une pierre couverte de boue."
+  }
+ },
+ {
+  "date": "2026-12-23T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "recit",
+  "format": "Actu monde",
+  "niveau": "collège / lycée",
+  "hook": "Philippines :\nune pierre tombée\ndu ciel dans un champ",
+  "teaser": "Attends le détail n°6",
+  "stamp": "SCIENCE",
+  "badge": "ACTU MONDE",
+  "pays": "Philippines",
+  "date_fait": "2026-12-22",
+  "peu_repris_france": true,
+  "source": "Inquirer • GMA News • Musée national",
+  "sources": [
+   "https://newsinfo.inquirer.net/2362595/leyte-meteorite-becomes-8th-officially-recognized-in-philippines (Inquirer, Joey A. Gabieta, 23/12/2026 : chute le 11/09/2023 à Barangay Crossing, San Isidro, Leyte ; trouvée le 20/09/2023 dans un champ de maïs ; trou rempli d'eau ; 12,8 kg ; masse principale 12,34 kg acquise par le NMP le 19/01/2026 ; 8e météorite officielle ; la plus lourde connue ; 1re chute filmée par plusieurs vidéos ; 3 explosions ; chondrite bréchique)",
+   "https://www.gmanetwork.com/news/scitech/science/1013460/national-museum-announces-philippines-8th-officially-recognized-meteorite/story/ (GMA News, 23/12/2026 : annonce du Musée national des Philippines le mardi 22/12/2026, Meteoritical Bulletin Database, 12,8 kg, 2e plus grosse récupérée et la plus lourde connue, 7 précédentes : Bondoc, Calivo, Orconuma, Paitan, Pampanga, Pantar, Ponggo, expo prévue en 2027)",
+   "https://manilastandard.net/news/314833669/national-museum-names-8th-official-philippine-meteorite.html (Manila Standard, même annonce)",
+   "https://adarainstitute.com/san-isidro.html (source primaire du co-classificateur ADARA Institute : nom SAN ISIDRO approuvé par la Meteoritical Society le 20/12/2026, chondrite ordinaire LL6 brèche, trou d'environ 1 m, 3 explosions, habitants qui ont cru à un avion)",
+   "Peu repris en France : recherche FR le 23/12/2026 (« météorite Philippines San Isidro Leyte ») : aucun média français trouvé",
+   "Photos (Wikimedia/Openverse en 429) : NASA domaine public 41d-32-0014 (lever de soleil sur la mer des Philippines), NHQ202108100009 et NHQ202108110003 (étoiles filantes, NASA/Bill Ingalls), S85-39565 (météorite ALH84001, recadrée sans étiquette, aussi couverture), PIA22246 (fragment de météorite) ; The Met Open Access CC0 : https://www.metmuseum.org/art/collection/search/271834 (Thomas Eakins, champ de maïs, 1883)"
+  ],
+  "fichier": "reels/2026-12-23-monde.mp4",
+  "couverture": "reels/2026-12-23-monde-cover.jpg",
+  "cover_text": "Philippines : une météorite\ntombée dans un champ",
+  "partage": "Envoie-la à ton pote fan d'espace",
+  "question": "Tu aurais gardé la pierre ?",
+  "duree_s": 61.3,
+  "voix_off": true,
+  "heure_publication": "21",
+  "publie_a": "2026-12-23T21:40:00+01:00",
+  "statut": "scheduled",
+  "conformite": "OK",
+  "sujet": "Actu monde : météorite San Isidro (12,8 kg, tombée le 11/09/2023 dans un champ de maïs à San Isidro, Leyte, Philippines) reconnue 8e météorite officielle du pays, annoncé par le Musée national le 22/12/2026 ; le détail fou = seulement 8 dans tout le pays + 1re chute filmée",
+  "ligne": {
+   "label": "le poids",
+   "value": "12,8 kg",
+   "dit": "La pierre pèse 12,8 kilos, presque comme un pack de huit bouteilles d'eau. Croûte noire dehors, gris cendre dedans, avec des petits grains de métal. C'est la météorite la plus lourde connue du pays."
+  }
+ },
+ {
+  "date": "2026-12-23T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "recit",
+  "format": "Actu monde",
+  "niveau": "collège / lycée",
+  "hook": "Philippines :\nune pierre tombée\ndu ciel dans un champ",
+  "teaser": "Attends le détail n°6",
+  "stamp": "SCIENCE",
+  "badge": "ACTU MONDE",
+  "pays": "Philippines",
+  "date_fait": "2026-12-22",
+  "peu_repris_france": true,
+  "source": "Inquirer • GMA News • Musée national",
+  "sources": [
+   "https://newsinfo.inquirer.net/2362595/leyte-meteorite-becomes-8th-officially-recognized-in-philippines (Inquirer, Joey A. Gabieta, 23/12/2026 : chute le 11/09/2023 à Barangay Crossing, San Isidro, Leyte ; trouvée le 20/09/2023 dans un champ de maïs ; trou rempli d'eau ; 12,8 kg ; masse principale 12,34 kg acquise par le NMP le 19/01/2026 ; 8e météorite officielle ; la plus lourde connue ; 1re chute filmée par plusieurs vidéos ; 3 explosions ; chondrite bréchique)",
+   "https://www.gmanetwork.com/news/scitech/science/1013460/national-museum-announces-philippines-8th-officially-recognized-meteorite/story/ (GMA News, 23/12/2026 : annonce du Musée national des Philippines le mardi 22/12/2026, Meteoritical Bulletin Database, 12,8 kg, 2e plus grosse récupérée et la plus lourde connue, 7 précédentes : Bondoc, Calivo, Orconuma, Paitan, Pampanga, Pantar, Ponggo, expo prévue en 2027)",
+   "https://manilastandard.net/news/314833669/national-museum-names-8th-official-philippine-meteorite.html (Manila Standard, même annonce)",
+   "https://adarainstitute.com/san-isidro.html (source primaire du co-classificateur ADARA Institute : nom SAN ISIDRO approuvé par la Meteoritical Society le 20/12/2026, chondrite ordinaire LL6 brèche, trou d'environ 1 m, 3 explosions, habitants qui ont cru à un avion)",
+   "Peu repris en France : recherche FR le 23/12/2026 (« météorite Philippines San Isidro Leyte ») : aucun média français trouvé",
+   "Photos (Wikimedia/Openverse en 429) : NASA domaine public 41d-32-0014 (lever de soleil sur la mer des Philippines), NHQ202108100009 et NHQ202108110003 (étoiles filantes, NASA/Bill Ingalls), S85-39565 (météorite ALH84001, recadrée sans étiquette, aussi couverture), PIA22246 (fragment de météorite) ; The Met Open Access CC0 : https://www.metmuseum.org/art/collection/search/271834 (Thomas Eakins, champ de maïs, 1883)"
+  ],
+  "fichier": "reels/2026-12-23-monde.mp4",
+  "couverture": "reels/2026-12-23-monde-cover.jpg",
+  "cover_text": "Philippines : une météorite\ntombée dans un champ",
+  "partage": "Envoie-la à ton pote fan d'espace",
+  "question": "Tu aurais gardé la pierre ?",
+  "duree_s": 61.3,
+  "voix_off": true,
+  "heure_publication": "21",
+  "publie_a": "2026-12-23T21:40:00+01:00",
+  "statut": "scheduled",
+  "conformite": "OK",
+  "sujet": "Actu monde : météorite San Isidro (12,8 kg, tombée le 11/09/2023 dans un champ de maïs à San Isidro, Leyte, Philippines) reconnue 8e météorite officielle du pays, annoncé par le Musée national le 22/12/2026 ; le détail fou = seulement 8 dans tout le pays + 1re chute filmée",
+  "ligne": {
+   "label": "officiel",
+   "value": "22 déc. 2026",
+   "dit": "Il a fallu plus de trois ans pour la vérifier. Le 22 décembre 2026, le Musée national des Philippines annonce qu'elle est enfin reconnue officiellement, sous le nom de San Isidro."
+  }
+ },
+ {
+  "date": "2026-12-23T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "recit",
+  "format": "Actu monde",
+  "niveau": "collège / lycée",
+  "hook": "Philippines :\nune pierre tombée\ndu ciel dans un champ",
+  "teaser": "Attends le détail n°6",
+  "stamp": "SCIENCE",
+  "badge": "ACTU MONDE",
+  "pays": "Philippines",
+  "date_fait": "2026-12-22",
+  "peu_repris_france": true,
+  "source": "Inquirer • GMA News • Musée national",
+  "sources": [
+   "https://newsinfo.inquirer.net/2362595/leyte-meteorite-becomes-8th-officially-recognized-in-philippines (Inquirer, Joey A. Gabieta, 23/12/2026 : chute le 11/09/2023 à Barangay Crossing, San Isidro, Leyte ; trouvée le 20/09/2023 dans un champ de maïs ; trou rempli d'eau ; 12,8 kg ; masse principale 12,34 kg acquise par le NMP le 19/01/2026 ; 8e météorite officielle ; la plus lourde connue ; 1re chute filmée par plusieurs vidéos ; 3 explosions ; chondrite bréchique)",
+   "https://www.gmanetwork.com/news/scitech/science/1013460/national-museum-announces-philippines-8th-officially-recognized-meteorite/story/ (GMA News, 23/12/2026 : annonce du Musée national des Philippines le mardi 22/12/2026, Meteoritical Bulletin Database, 12,8 kg, 2e plus grosse récupérée et la plus lourde connue, 7 précédentes : Bondoc, Calivo, Orconuma, Paitan, Pampanga, Pantar, Ponggo, expo prévue en 2027)",
+   "https://manilastandard.net/news/314833669/national-museum-names-8th-official-philippine-meteorite.html (Manila Standard, même annonce)",
+   "https://adarainstitute.com/san-isidro.html (source primaire du co-classificateur ADARA Institute : nom SAN ISIDRO approuvé par la Meteoritical Society le 20/12/2026, chondrite ordinaire LL6 brèche, trou d'environ 1 m, 3 explosions, habitants qui ont cru à un avion)",
+   "Peu repris en France : recherche FR le 23/12/2026 (« météorite Philippines San Isidro Leyte ») : aucun média français trouvé",
+   "Photos (Wikimedia/Openverse en 429) : NASA domaine public 41d-32-0014 (lever de soleil sur la mer des Philippines), NHQ202108100009 et NHQ202108110003 (étoiles filantes, NASA/Bill Ingalls), S85-39565 (météorite ALH84001, recadrée sans étiquette, aussi couverture), PIA22246 (fragment de météorite) ; The Met Open Access CC0 : https://www.metmuseum.org/art/collection/search/271834 (Thomas Eakins, champ de maïs, 1883)"
+  ],
+  "fichier": "reels/2026-12-23-monde.mp4",
+  "couverture": "reels/2026-12-23-monde-cover.jpg",
+  "cover_text": "Philippines : une météorite\ntombée dans un champ",
+  "partage": "Envoie-la à ton pote fan d'espace",
+  "question": "Tu aurais gardé la pierre ?",
+  "duree_s": 61.3,
+  "voix_off": true,
+  "heure_publication": "21",
+  "publie_a": "2026-12-23T21:40:00+01:00",
+  "statut": "scheduled",
+  "conformite": "OK",
+  "sujet": "Actu monde : météorite San Isidro (12,8 kg, tombée le 11/09/2023 dans un champ de maïs à San Isidro, Leyte, Philippines) reconnue 8e météorite officielle du pays, annoncé par le Musée national le 22/12/2026 ; le détail fou = seulement 8 dans tout le pays + 1re chute filmée",
+  "ligne": {
+   "label": "le détail fou",
+   "value": "8 en tout !",
+   "dit": "Le détail fou : c'est seulement la huitième météorite officielle de toute l'histoire des Philippines. Et c'est la première chute du pays filmée par plusieurs vidéos."
+  }
  }
 ]
