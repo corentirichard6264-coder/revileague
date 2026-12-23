@@ -33132,10 +33132,15 @@
   "voix_off": true,
   "heure_publication": "10",
   "publie_a": "2026-12-23T10:05:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0mxzv6p3dk70z2xrp2",
   "posty_media_id": "med0mxzv681laemumhuum",
-  "conformite": "OK"
+  "conformite": "OK",
+  "statut_reseaux": {
+   "instagram": "delivered https://www.instagram.com/reel/DhSP8AIBzPn/",
+   "tiktok": "delivered https://www.tiktok.com/@revileague/video/7722423110208605462",
+   "youtube": "delivered public https://www.youtube.com/shorts/T1Kok0F_j_4"
+  }
  },
  {
   "date": "2026-12-23T09:15+01:00",
@@ -33165,10 +33170,15 @@
   "voix_off": true,
   "heure_publication": "10",
   "publie_a": "2026-12-23T10:05:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0mxzv6p3dk70z2xrp2",
   "posty_media_id": "med0mxzv681laemumhuum",
-  "conformite": "OK"
+  "conformite": "OK",
+  "statut_reseaux": {
+   "instagram": "delivered https://www.instagram.com/reel/DhSP8AIBzPn/",
+   "tiktok": "delivered https://www.tiktok.com/@revileague/video/7722423110208605462",
+   "youtube": "delivered public https://www.youtube.com/shorts/T1Kok0F_j_4"
+  }
  },
  {
   "date": "2026-12-23T09:15+01:00",
@@ -33198,10 +33208,15 @@
   "voix_off": true,
   "heure_publication": "10",
   "publie_a": "2026-12-23T10:05:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0mxzv6p3dk70z2xrp2",
   "posty_media_id": "med0mxzv681laemumhuum",
-  "conformite": "OK"
+  "conformite": "OK",
+  "statut_reseaux": {
+   "instagram": "delivered https://www.instagram.com/reel/DhSP8AIBzPn/",
+   "tiktok": "delivered https://www.tiktok.com/@revileague/video/7722423110208605462",
+   "youtube": "delivered public https://www.youtube.com/shorts/T1Kok0F_j_4"
+  }
  },
  {
   "date": "2026-12-23T09:15+01:00",
@@ -33231,10 +33246,15 @@
   "voix_off": true,
   "heure_publication": "10",
   "publie_a": "2026-12-23T10:05:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0mxzv6p3dk70z2xrp2",
   "posty_media_id": "med0mxzv681laemumhuum",
-  "conformite": "OK"
+  "conformite": "OK",
+  "statut_reseaux": {
+   "instagram": "delivered https://www.instagram.com/reel/DhSP8AIBzPn/",
+   "tiktok": "delivered https://www.tiktok.com/@revileague/video/7722423110208605462",
+   "youtube": "delivered public https://www.youtube.com/shorts/T1Kok0F_j_4"
+  }
  },
  {
   "date": "2026-12-23T09:15+01:00",
@@ -33264,10 +33284,15 @@
   "voix_off": true,
   "heure_publication": "10",
   "publie_a": "2026-12-23T10:05:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0mxzv6p3dk70z2xrp2",
   "posty_media_id": "med0mxzv681laemumhuum",
-  "conformite": "OK"
+  "conformite": "OK",
+  "statut_reseaux": {
+   "instagram": "delivered https://www.instagram.com/reel/DhSP8AIBzPn/",
+   "tiktok": "delivered https://www.tiktok.com/@revileague/video/7722423110208605462",
+   "youtube": "delivered public https://www.youtube.com/shorts/T1Kok0F_j_4"
+  }
  },
  {
   "date": "2026-12-23T09:15+01:00",
@@ -33297,9 +33322,206 @@
   "voix_off": true,
   "heure_publication": "10",
   "publie_a": "2026-12-23T10:05:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0mxzv6p3dk70z2xrp2",
   "posty_media_id": "med0mxzv681laemumhuum",
+  "conformite": "OK",
+  "statut_reseaux": {
+   "instagram": "delivered https://www.instagram.com/reel/DhSP8AIBzPn/",
+   "tiktok": "delivered https://www.tiktok.com/@revileague/video/7722423110208605462",
+   "youtube": "delivered public https://www.youtube.com/shorts/T1Kok0F_j_4"
+  }
+ },
+ {
+  "date": "2026-12-23T13:15+01:00",
+  "creneau": "14h-17h59",
+  "type": "recit",
+  "format": "Conseil école",
+  "niveau": "3e",
+  "sujet": "Conseil école : orientation après la 3e, phase provisoire (intentions provisoires en janvier-février via le service en ligne Orientation 3e avant le conseil de classe du 2e trimestre ; 2de GT, 2de STHR, 2de pro, 1re année de CAP ; avis provisoire en mars = base de dialogue avec professeur principal et psy-EN ; choix définitifs au 3e trimestre ; orientation ≠ affectation, place non garantie ; JPO de janvier à mars) : quand = Janvier - février",
+  "hook": "Si t'es en 3e :\ntes 1ers choix\nc'est en janvier",
+  "teaser": "Le n°6 piège beaucoup d'élèves",
+  "stamp": "ORIENTATION",
+  "badge": "3e • ORIENTATION",
+  "source": "onisep.fr",
+  "sources": [
+   "https://www.onisep.fr/orientation/le-college/calendrier-de-l-orientation-apres-la-3 (Onisep, « Calendrier de l'orientation après la classe de 3e », publié le 22/10/2025, lu le 23/12/2026 via curl (403 à WebFetch) : 2e trimestre, janvier-février souhaits provisoires via le service en ligne Orientation 3e, 4 voies 2de GT / 2de STHR / 2de pro / 1re année de CAP ; mars proposition provisoire du conseil de classe = base de dialogue avec professeur principal et psy-EN ; JPO janvier-février puis mars ; 3e trimestre choix définitifs, avril-mai demandes d'affectation)",
+   "https://www.onisep.fr/orientation/le-college/que-faire-apres-la-3/preparer-son-orientation-apres-la-3 (Onisep, « Préparer son orientation après la 3e », lu le 23/12/2026 via curl : service en ligne Orientation accessible aux parents via ÉduConnect, un ou plusieurs choix de voie avant le conseil de classe du 2e trimestre, avis provisoire, psy-EN au collège ou au CIO, une décision d'orientation ne garantit pas toujours une place / affectation)"
+  ],
+  "fichier": "reels/2026-12-23-conseil.mp4",
+  "couverture": "reels/2026-12-23-conseil-cover.jpg",
+  "cover_text": "3e : tes vœux\nd'orientation",
+  "partage": "Envoie-la à ton pote de 3e",
+  "question": "Tu vises quelle voie ?",
+  "conseil": "Ce soir : écris 2 voies\nqui te tentent, et pourquoi",
+  "images": "banque : alarm-clock, stairs, pencil-writing, classroom, lightbulb, puzzle ; couverture : lockers (illustrations d'objets, aucune personne ni marque)",
+  "duree_s": 65.8,
+  "voix_off": true,
+  "heure_publication": "15",
+  "publie_a": "2026-12-23T15:49:00+01:00",
+  "statut": "scheduled",
+  "posty_post_id": "p0my03rqfrzqj9b1kqs",
+  "posty_media_id": "med0my03r4h31uhvnemyr",
+  "conformite": "OK"
+ },
+ {
+  "date": "2026-12-23T13:15+01:00",
+  "creneau": "14h-17h59",
+  "type": "recit",
+  "format": "Conseil école",
+  "niveau": "3e",
+  "sujet": "Conseil école : orientation après la 3e, phase provisoire (intentions provisoires en janvier-février via le service en ligne Orientation 3e avant le conseil de classe du 2e trimestre ; 2de GT, 2de STHR, 2de pro, 1re année de CAP ; avis provisoire en mars = base de dialogue avec professeur principal et psy-EN ; choix définitifs au 3e trimestre ; orientation ≠ affectation, place non garantie ; JPO de janvier à mars) : les choix = GT, STHR, pro, CAP",
+  "hook": "Si t'es en 3e :\ntes 1ers choix\nc'est en janvier",
+  "teaser": "Le n°6 piège beaucoup d'élèves",
+  "stamp": "ORIENTATION",
+  "badge": "3e • ORIENTATION",
+  "source": "onisep.fr",
+  "sources": [
+   "https://www.onisep.fr/orientation/le-college/calendrier-de-l-orientation-apres-la-3 (Onisep, « Calendrier de l'orientation après la classe de 3e », publié le 22/10/2025, lu le 23/12/2026 via curl (403 à WebFetch) : 2e trimestre, janvier-février souhaits provisoires via le service en ligne Orientation 3e, 4 voies 2de GT / 2de STHR / 2de pro / 1re année de CAP ; mars proposition provisoire du conseil de classe = base de dialogue avec professeur principal et psy-EN ; JPO janvier-février puis mars ; 3e trimestre choix définitifs, avril-mai demandes d'affectation)",
+   "https://www.onisep.fr/orientation/le-college/que-faire-apres-la-3/preparer-son-orientation-apres-la-3 (Onisep, « Préparer son orientation après la 3e », lu le 23/12/2026 via curl : service en ligne Orientation accessible aux parents via ÉduConnect, un ou plusieurs choix de voie avant le conseil de classe du 2e trimestre, avis provisoire, psy-EN au collège ou au CIO, une décision d'orientation ne garantit pas toujours une place / affectation)"
+  ],
+  "fichier": "reels/2026-12-23-conseil.mp4",
+  "couverture": "reels/2026-12-23-conseil-cover.jpg",
+  "cover_text": "3e : tes vœux\nd'orientation",
+  "partage": "Envoie-la à ton pote de 3e",
+  "question": "Tu vises quelle voie ?",
+  "conseil": "Ce soir : écris 2 voies\nqui te tentent, et pourquoi",
+  "images": "banque : alarm-clock, stairs, pencil-writing, classroom, lightbulb, puzzle ; couverture : lockers (illustrations d'objets, aucune personne ni marque)",
+  "duree_s": 65.8,
+  "voix_off": true,
+  "heure_publication": "15",
+  "publie_a": "2026-12-23T15:49:00+01:00",
+  "statut": "scheduled",
+  "posty_post_id": "p0my03rqfrzqj9b1kqs",
+  "posty_media_id": "med0my03r4h31uhvnemyr",
+  "conformite": "OK"
+ },
+ {
+  "date": "2026-12-23T13:15+01:00",
+  "creneau": "14h-17h59",
+  "type": "recit",
+  "format": "Conseil école",
+  "niveau": "3e",
+  "sujet": "Conseil école : orientation après la 3e, phase provisoire (intentions provisoires en janvier-février via le service en ligne Orientation 3e avant le conseil de classe du 2e trimestre ; 2de GT, 2de STHR, 2de pro, 1re année de CAP ; avis provisoire en mars = base de dialogue avec professeur principal et psy-EN ; choix définitifs au 3e trimestre ; orientation ≠ affectation, place non garantie ; JPO de janvier à mars) : comment = Service en ligne",
+  "hook": "Si t'es en 3e :\ntes 1ers choix\nc'est en janvier",
+  "teaser": "Le n°6 piège beaucoup d'élèves",
+  "stamp": "ORIENTATION",
+  "badge": "3e • ORIENTATION",
+  "source": "onisep.fr",
+  "sources": [
+   "https://www.onisep.fr/orientation/le-college/calendrier-de-l-orientation-apres-la-3 (Onisep, « Calendrier de l'orientation après la classe de 3e », publié le 22/10/2025, lu le 23/12/2026 via curl (403 à WebFetch) : 2e trimestre, janvier-février souhaits provisoires via le service en ligne Orientation 3e, 4 voies 2de GT / 2de STHR / 2de pro / 1re année de CAP ; mars proposition provisoire du conseil de classe = base de dialogue avec professeur principal et psy-EN ; JPO janvier-février puis mars ; 3e trimestre choix définitifs, avril-mai demandes d'affectation)",
+   "https://www.onisep.fr/orientation/le-college/que-faire-apres-la-3/preparer-son-orientation-apres-la-3 (Onisep, « Préparer son orientation après la 3e », lu le 23/12/2026 via curl : service en ligne Orientation accessible aux parents via ÉduConnect, un ou plusieurs choix de voie avant le conseil de classe du 2e trimestre, avis provisoire, psy-EN au collège ou au CIO, une décision d'orientation ne garantit pas toujours une place / affectation)"
+  ],
+  "fichier": "reels/2026-12-23-conseil.mp4",
+  "couverture": "reels/2026-12-23-conseil-cover.jpg",
+  "cover_text": "3e : tes vœux\nd'orientation",
+  "partage": "Envoie-la à ton pote de 3e",
+  "question": "Tu vises quelle voie ?",
+  "conseil": "Ce soir : écris 2 voies\nqui te tentent, et pourquoi",
+  "images": "banque : alarm-clock, stairs, pencil-writing, classroom, lightbulb, puzzle ; couverture : lockers (illustrations d'objets, aucune personne ni marque)",
+  "duree_s": 65.8,
+  "voix_off": true,
+  "heure_publication": "15",
+  "publie_a": "2026-12-23T15:49:00+01:00",
+  "statut": "scheduled",
+  "posty_post_id": "p0my03rqfrzqj9b1kqs",
+  "posty_media_id": "med0my03r4h31uhvnemyr",
+  "conformite": "OK"
+ },
+ {
+  "date": "2026-12-23T13:15+01:00",
+  "creneau": "14h-17h59",
+  "type": "recit",
+  "format": "Conseil école",
+  "niveau": "3e",
+  "sujet": "Conseil école : orientation après la 3e, phase provisoire (intentions provisoires en janvier-février via le service en ligne Orientation 3e avant le conseil de classe du 2e trimestre ; 2de GT, 2de STHR, 2de pro, 1re année de CAP ; avis provisoire en mars = base de dialogue avec professeur principal et psy-EN ; choix définitifs au 3e trimestre ; orientation ≠ affectation, place non garantie ; JPO de janvier à mars) : en mars = Un avis provisoire",
+  "hook": "Si t'es en 3e :\ntes 1ers choix\nc'est en janvier",
+  "teaser": "Le n°6 piège beaucoup d'élèves",
+  "stamp": "ORIENTATION",
+  "badge": "3e • ORIENTATION",
+  "source": "onisep.fr",
+  "sources": [
+   "https://www.onisep.fr/orientation/le-college/calendrier-de-l-orientation-apres-la-3 (Onisep, « Calendrier de l'orientation après la classe de 3e », publié le 22/10/2025, lu le 23/12/2026 via curl (403 à WebFetch) : 2e trimestre, janvier-février souhaits provisoires via le service en ligne Orientation 3e, 4 voies 2de GT / 2de STHR / 2de pro / 1re année de CAP ; mars proposition provisoire du conseil de classe = base de dialogue avec professeur principal et psy-EN ; JPO janvier-février puis mars ; 3e trimestre choix définitifs, avril-mai demandes d'affectation)",
+   "https://www.onisep.fr/orientation/le-college/que-faire-apres-la-3/preparer-son-orientation-apres-la-3 (Onisep, « Préparer son orientation après la 3e », lu le 23/12/2026 via curl : service en ligne Orientation accessible aux parents via ÉduConnect, un ou plusieurs choix de voie avant le conseil de classe du 2e trimestre, avis provisoire, psy-EN au collège ou au CIO, une décision d'orientation ne garantit pas toujours une place / affectation)"
+  ],
+  "fichier": "reels/2026-12-23-conseil.mp4",
+  "couverture": "reels/2026-12-23-conseil-cover.jpg",
+  "cover_text": "3e : tes vœux\nd'orientation",
+  "partage": "Envoie-la à ton pote de 3e",
+  "question": "Tu vises quelle voie ?",
+  "conseil": "Ce soir : écris 2 voies\nqui te tentent, et pourquoi",
+  "images": "banque : alarm-clock, stairs, pencil-writing, classroom, lightbulb, puzzle ; couverture : lockers (illustrations d'objets, aucune personne ni marque)",
+  "duree_s": 65.8,
+  "voix_off": true,
+  "heure_publication": "15",
+  "publie_a": "2026-12-23T15:49:00+01:00",
+  "statut": "scheduled",
+  "posty_post_id": "p0my03rqfrzqj9b1kqs",
+  "posty_media_id": "med0my03r4h31uhvnemyr",
+  "conformite": "OK"
+ },
+ {
+  "date": "2026-12-23T13:15+01:00",
+  "creneau": "14h-17h59",
+  "type": "recit",
+  "format": "Conseil école",
+  "niveau": "3e",
+  "sujet": "Conseil école : orientation après la 3e, phase provisoire (intentions provisoires en janvier-février via le service en ligne Orientation 3e avant le conseil de classe du 2e trimestre ; 2de GT, 2de STHR, 2de pro, 1re année de CAP ; avis provisoire en mars = base de dialogue avec professeur principal et psy-EN ; choix définitifs au 3e trimestre ; orientation ≠ affectation, place non garantie ; JPO de janvier à mars) : qui t'aide = Le psy-EN",
+  "hook": "Si t'es en 3e :\ntes 1ers choix\nc'est en janvier",
+  "teaser": "Le n°6 piège beaucoup d'élèves",
+  "stamp": "ORIENTATION",
+  "badge": "3e • ORIENTATION",
+  "source": "onisep.fr",
+  "sources": [
+   "https://www.onisep.fr/orientation/le-college/calendrier-de-l-orientation-apres-la-3 (Onisep, « Calendrier de l'orientation après la classe de 3e », publié le 22/10/2025, lu le 23/12/2026 via curl (403 à WebFetch) : 2e trimestre, janvier-février souhaits provisoires via le service en ligne Orientation 3e, 4 voies 2de GT / 2de STHR / 2de pro / 1re année de CAP ; mars proposition provisoire du conseil de classe = base de dialogue avec professeur principal et psy-EN ; JPO janvier-février puis mars ; 3e trimestre choix définitifs, avril-mai demandes d'affectation)",
+   "https://www.onisep.fr/orientation/le-college/que-faire-apres-la-3/preparer-son-orientation-apres-la-3 (Onisep, « Préparer son orientation après la 3e », lu le 23/12/2026 via curl : service en ligne Orientation accessible aux parents via ÉduConnect, un ou plusieurs choix de voie avant le conseil de classe du 2e trimestre, avis provisoire, psy-EN au collège ou au CIO, une décision d'orientation ne garantit pas toujours une place / affectation)"
+  ],
+  "fichier": "reels/2026-12-23-conseil.mp4",
+  "couverture": "reels/2026-12-23-conseil-cover.jpg",
+  "cover_text": "3e : tes vœux\nd'orientation",
+  "partage": "Envoie-la à ton pote de 3e",
+  "question": "Tu vises quelle voie ?",
+  "conseil": "Ce soir : écris 2 voies\nqui te tentent, et pourquoi",
+  "images": "banque : alarm-clock, stairs, pencil-writing, classroom, lightbulb, puzzle ; couverture : lockers (illustrations d'objets, aucune personne ni marque)",
+  "duree_s": 65.8,
+  "voix_off": true,
+  "heure_publication": "15",
+  "publie_a": "2026-12-23T15:49:00+01:00",
+  "statut": "scheduled",
+  "posty_post_id": "p0my03rqfrzqj9b1kqs",
+  "posty_media_id": "med0my03r4h31uhvnemyr",
+  "conformite": "OK"
+ },
+ {
+  "date": "2026-12-23T13:15+01:00",
+  "creneau": "14h-17h59",
+  "type": "recit",
+  "format": "Conseil école",
+  "niveau": "3e",
+  "sujet": "Conseil école : orientation après la 3e, phase provisoire (intentions provisoires en janvier-février via le service en ligne Orientation 3e avant le conseil de classe du 2e trimestre ; 2de GT, 2de STHR, 2de pro, 1re année de CAP ; avis provisoire en mars = base de dialogue avec professeur principal et psy-EN ; choix définitifs au 3e trimestre ; orientation ≠ affectation, place non garantie ; JPO de janvier à mars) : le piège = Place pas garantie",
+  "hook": "Si t'es en 3e :\ntes 1ers choix\nc'est en janvier",
+  "teaser": "Le n°6 piège beaucoup d'élèves",
+  "stamp": "ORIENTATION",
+  "badge": "3e • ORIENTATION",
+  "source": "onisep.fr",
+  "sources": [
+   "https://www.onisep.fr/orientation/le-college/calendrier-de-l-orientation-apres-la-3 (Onisep, « Calendrier de l'orientation après la classe de 3e », publié le 22/10/2025, lu le 23/12/2026 via curl (403 à WebFetch) : 2e trimestre, janvier-février souhaits provisoires via le service en ligne Orientation 3e, 4 voies 2de GT / 2de STHR / 2de pro / 1re année de CAP ; mars proposition provisoire du conseil de classe = base de dialogue avec professeur principal et psy-EN ; JPO janvier-février puis mars ; 3e trimestre choix définitifs, avril-mai demandes d'affectation)",
+   "https://www.onisep.fr/orientation/le-college/que-faire-apres-la-3/preparer-son-orientation-apres-la-3 (Onisep, « Préparer son orientation après la 3e », lu le 23/12/2026 via curl : service en ligne Orientation accessible aux parents via ÉduConnect, un ou plusieurs choix de voie avant le conseil de classe du 2e trimestre, avis provisoire, psy-EN au collège ou au CIO, une décision d'orientation ne garantit pas toujours une place / affectation)"
+  ],
+  "fichier": "reels/2026-12-23-conseil.mp4",
+  "couverture": "reels/2026-12-23-conseil-cover.jpg",
+  "cover_text": "3e : tes vœux\nd'orientation",
+  "partage": "Envoie-la à ton pote de 3e",
+  "question": "Tu vises quelle voie ?",
+  "conseil": "Ce soir : écris 2 voies\nqui te tentent, et pourquoi",
+  "images": "banque : alarm-clock, stairs, pencil-writing, classroom, lightbulb, puzzle ; couverture : lockers (illustrations d'objets, aucune personne ni marque)",
+  "duree_s": 65.8,
+  "voix_off": true,
+  "heure_publication": "15",
+  "publie_a": "2026-12-23T15:49:00+01:00",
+  "statut": "scheduled",
+  "posty_post_id": "p0my03rqfrzqj9b1kqs",
+  "posty_media_id": "med0my03r4h31uhvnemyr",
   "conformite": "OK"
  }
 ]
