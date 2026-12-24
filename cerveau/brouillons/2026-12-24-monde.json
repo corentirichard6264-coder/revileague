@@ -1,0 +1,63 @@
+{
+ "type": "recit",
+ "badge": "ACTU MONDE",
+ "stamp": "MONDE",
+ "hook": "Grèce :\nune mosaïque géante\ndans l'école d'Aristote",
+ "teaser": "Le n°6 va te surprendre",
+ "table_title": "l'histoire",
+ "rows": [
+  {
+   "label": "où",
+   "value": "Nord de la Grèce",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Greece.svg/1280px-Flag_of_Greece.svg.png",
+   "image_query": "greece flag",
+   "dit": "Ça se passe à Miéza, près de la ville de Naoussa, en Macédoine, dans le nord de la Grèce. Le ministère grec de la Culture l'a annoncé ce lundi 21 décembre."
+  },
+  {
+   "label": "quoi",
+   "value": "150 m²",
+   "image": "https://openaccess-cdn.clevelandart.org/1918.403/1918.403_print.jpg",
+   "image_query": "ancient mosaic floor",
+   "dit": "Des archéologues ont découvert une mosaïque de 150 mètres carrés, faite de milliers de petits galets de rivière. C'est à peu près la surface de trois salles de classe !"
+  },
+  {
+   "label": "le décor",
+   "value": "Un jardin",
+   "image": "https://openaccess-cdn.clevelandart.org/1954.603/1954.603_print.jpg",
+   "image_query": "iris flowers",
+   "dit": "Au centre, une immense fleur blanche, entourée de lys, de roses, d'iris et de narcisses. Dans les coins, quatre nymphes ornées d'or."
+  },
+  {
+   "label": "le prof",
+   "value": "Aristote",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Aristotle_Altemps_Inv8575.jpg/1280px-Aristotle_Altemps_Inv8575.jpg",
+   "image_query": "aristotle bust",
+   "dit": "Selon la tradition, c'est dans cette école que le philosophe Aristote donnait des cours, vers 343 avant Jésus-Christ. Il y a environ 2 400 ans."
+  },
+  {
+   "label": "l'élève",
+   "value": "Alexandre",
+   "image": "https://openaccess-cdn.clevelandart.org/1927.209/1927.209_print.jpg",
+   "image_query": "alexander the great head",
+   "dit": "Et son élève, c'était le futur Alexandre le Grand, fils du roi Philippe deux de Macédoine. La mosaïque décorait une grande salle de banquet."
+  },
+  {
+   "label": "le détail fou",
+   "value": "1re université ?",
+   "image": "https://openaccess-cdn.clevelandart.org/2021.56/2021.56_print.jpg",
+   "image_query": "greek temple ruins",
+   "dit": "Le détail fou : la ministre parle de la première université du monde. Et si la mosaïque est intacte, c'est grâce aux Romains : ils ont détruit l'école en 148 avant Jésus-Christ, et les gravats l'ont protégée pendant plus de 2 000 ans."
+  }
+ ],
+ "partage": "Envoie-la à ton pote fan d'histoire",
+ "conseil": "Une mosaïque de 2 400 ans\nretrouvée là où Aristote\nenseignait à Alexandre",
+ "conseil_titre": "À RETENIR",
+ "dit_conseil": "À retenir : une mosaïque de 2 400 ans a été retrouvée là où Aristote enseignait au jeune Alexandre. Pour l'instant, seule la moitié est dégagée. La suite des fouilles est prévue en 2027.",
+ "question": "Tu aurais aimé avoir Aristote comme prof ?",
+ "source": "BBC • franceinfo (AFP) • Smithsonian",
+ "cover_text": "Grèce : une mosaïque géante\ndans l'école d'Aristote",
+ "cover_image": "https://openaccess-cdn.clevelandart.org/1918.403/1918.403_print.jpg",
+ "cover_image_query": "ancient mosaic floor",
+ "xp": 0,
+ "_note": "Brouillon Actu monde du 24/12/2026 NON publié : Fish Audio a refusé la voix off (HTTP 402, crédit API insuffisant pour le modèle s1). Sources : https://www.bbc.com/news (BBC, 21/12/2026, repris https://www.yahoo.com/news/world/articles/large-mosaic-unearthed-school-where-175931790.html) ; https://www.franceinfo.fr/culture/patrimoine/archeologie/une-mosaique-magistrale-du-temps-d-alexandre-le-grand-decouverte-en-grece_8339855.html (franceinfo/AFP, 22/12/2026) ; https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/ (23/12/2026) ; https://archaeology.org/news/2026/12/22/pebble-mosaic-floor-unearthed-in-northern-greece/. Photos : musée de Cleveland CC0, Wikimedia domaine public (drapeau, buste d'Aristote Altemps, Jastrow)."
+}

@@ -33870,7 +33870,7 @@
   "voix_off": true,
   "heure_publication": "12",
   "publie_a": "2026-12-24T12:35:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0my1anfj9x15r1qb6a",
   "posty_media_id": "med0my1amvz5jh1c7zz5x",
   "conformite": "OK",
@@ -33879,6 +33879,12 @@
   "ligne": {
    "label": "la rentrée",
    "value": "Jeudi 2 sept. 2027"
+  },
+  "statut_reseaux": {
+   "instagram": "delivered https://www.instagram.com/reel/DhVFzxdNmF9/",
+   "tiktok": "delivered https://www.tiktok.com/@revileague/video/7722832841205239062",
+   "youtube": "delivered, privacyStatus public https://www.youtube.com/shorts/D2PfV-N7SU4",
+   "controle": "2026-12-24T17:31+01:00"
   }
  },
  {
@@ -33909,7 +33915,7 @@
   "voix_off": true,
   "heure_publication": "12",
   "publie_a": "2026-12-24T12:35:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0my1anfj9x15r1qb6a",
   "posty_media_id": "med0my1amvz5jh1c7zz5x",
   "conformite": "OK",
@@ -33918,6 +33924,12 @@
   "ligne": {
    "label": "Toussaint",
    "value": "23 oct. au 8 nov."
+  },
+  "statut_reseaux": {
+   "instagram": "delivered https://www.instagram.com/reel/DhVFzxdNmF9/",
+   "tiktok": "delivered https://www.tiktok.com/@revileague/video/7722832841205239062",
+   "youtube": "delivered, privacyStatus public https://www.youtube.com/shorts/D2PfV-N7SU4",
+   "controle": "2026-12-24T17:31+01:00"
   }
  },
  {
@@ -33948,7 +33960,7 @@
   "voix_off": true,
   "heure_publication": "12",
   "publie_a": "2026-12-24T12:35:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0my1anfj9x15r1qb6a",
   "posty_media_id": "med0my1amvz5jh1c7zz5x",
   "conformite": "OK",
@@ -33957,6 +33969,12 @@
   "ligne": {
    "label": "Noël",
    "value": "18 déc. au 3 janv."
+  },
+  "statut_reseaux": {
+   "instagram": "delivered https://www.instagram.com/reel/DhVFzxdNmF9/",
+   "tiktok": "delivered https://www.tiktok.com/@revileague/video/7722832841205239062",
+   "youtube": "delivered, privacyStatus public https://www.youtube.com/shorts/D2PfV-N7SU4",
+   "controle": "2026-12-24T17:31+01:00"
   }
  },
  {
@@ -33987,7 +34005,7 @@
   "voix_off": true,
   "heure_publication": "12",
   "publie_a": "2026-12-24T12:35:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0my1anfj9x15r1qb6a",
   "posty_media_id": "med0my1amvz5jh1c7zz5x",
   "conformite": "OK",
@@ -33996,6 +34014,12 @@
   "ligne": {
    "label": "hiver",
    "value": "Zone B : 5 févr."
+  },
+  "statut_reseaux": {
+   "instagram": "delivered https://www.instagram.com/reel/DhVFzxdNmF9/",
+   "tiktok": "delivered https://www.tiktok.com/@revileague/video/7722832841205239062",
+   "youtube": "delivered, privacyStatus public https://www.youtube.com/shorts/D2PfV-N7SU4",
+   "controle": "2026-12-24T17:31+01:00"
   }
  },
  {
@@ -34026,7 +34050,7 @@
   "voix_off": true,
   "heure_publication": "12",
   "publie_a": "2026-12-24T12:35:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0my1anfj9x15r1qb6a",
   "posty_media_id": "med0my1amvz5jh1c7zz5x",
   "conformite": "OK",
@@ -34035,6 +34059,12 @@
   "ligne": {
    "label": "printemps",
    "value": "Zone A : 22 avril"
+  },
+  "statut_reseaux": {
+   "instagram": "delivered https://www.instagram.com/reel/DhVFzxdNmF9/",
+   "tiktok": "delivered https://www.tiktok.com/@revileague/video/7722832841205239062",
+   "youtube": "delivered, privacyStatus public https://www.youtube.com/shorts/D2PfV-N7SU4",
+   "controle": "2026-12-24T17:31+01:00"
   }
  },
  {
@@ -34065,7 +34095,7 @@
   "voix_off": true,
   "heure_publication": "12",
   "publie_a": "2026-12-24T12:35:00+01:00",
-  "statut": "scheduled",
+  "statut": "delivered",
   "posty_post_id": "p0my1anfj9x15r1qb6a",
   "posty_media_id": "med0my1amvz5jh1c7zz5x",
   "conformite": "OK",
@@ -34074,6 +34104,12 @@
   "ligne": {
    "label": "le détail fou",
    "value": "Fin un mardi 4 juil."
+  },
+  "statut_reseaux": {
+   "instagram": "delivered https://www.instagram.com/reel/DhVFzxdNmF9/",
+   "tiktok": "delivered https://www.tiktok.com/@revileague/video/7722832841205239062",
+   "youtube": "delivered, privacyStatus public https://www.youtube.com/shorts/D2PfV-N7SU4",
+   "controle": "2026-12-24T17:31+01:00"
   }
  }
 ]
