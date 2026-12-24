@@ -243,3 +243,10 @@ _(propositions de Léo : nouvelles entrées de FAQ, sujets demandés, changement
 - Meilleurs posts : « J-176 spécialités Maths-PC-SVT » 1 363 impressions (15 likes, 0 commentaire malgré « écris tes 3 initiales »), défi 4 niveaux n°4 du 18/12 1 199 (32 likes, 10 enregistrements, le plus engageant), Grand oral coef 8 (15/12) 723 (11 partages, 13 enregistrements), Pix 401.
 - 1 seul commentaire en 7 jours ; 0 nouveau aujourd'hui (14 fils du 19 au 23/12 relus, dont l'orientation 3e et le brevet J-183 : 0 commentaire malgré « Oui ou non ? »).
 - Les posts week-end (spécialités, défis) portent la portée ; les actus officielles « garde-la » gardent le meilleur taux d'enregistrement/partage.
+
+## Analyse du 24/12/2026 à 20h (7 derniers jours, Instagram)
+- Compte : 51 abonnés (stable depuis le 22/12, 40 la semaine d'avant), 0 clic. Sur 17-24/12 : 6 971 impressions (6 919), 6 122 comptes touchés, 160 engagements (204), 33 enregistrements (50), 41 posts (stories comprises).
+- Impressions par jour : 657, 874, 1 748, 1 979 (19-20/12), 602, 437, 466 puis 208 aujourd'hui (journée en cours, veille de Noël) : retour au plateau 400-600 après le pic du week-end.
+- Top : « J-176 spécialités Maths-PC-SVT » 1 367 impressions (15 likes) ; défi 4 niveaux n°4 du 18/12 1 199 (32 likes, 10 enregistrements, le plus engageant) ; Pix 403 ; quiz 8 questions du 19/12 361 (6 partages).
+- Commentaires : 0 nouveau aujourd'hui (12 fils relus : J-172 vacances 2027-2028, orientation 3e, météorite Philippines, brevet J-183, stories). Même « zone A, B ou C ? » et « Oui ou non ? » ne déclenchent rien.
+- Constat : les quiz du soir et les dates officielles ciblant une classe restent les formats qui performent ; les questions de CTA n'engagent toujours pas.
