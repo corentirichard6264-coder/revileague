@@ -12,16 +12,16 @@
     "17981348424161693"
   ],
   "story_en_attente": {
-    "date": "2026-12-23",
-    "badge": "6e • Maths",
-    "question": "Combien font\n15 x 4 ?",
+    "date": "2026-12-24",
+    "badge": "6e • Géographie",
+    "question": "Quelle est la capitale\ndu Royaume-Uni ?",
     "options": [
-      "54",
-      "60",
-      "64"
+      "Manchester",
+      "Londres",
+      "Dublin"
     ],
-    "reponse": "60",
-    "explication": "15 x 4 = 60\n(10 x 4 = 40, 5 x 4 = 20,\n40 + 20 = 60)"
+    "reponse": "Londres",
+    "explication": "Londres est la capitale\ndu Royaume-Uni\n(elle est sur la Tamise)"
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -55,6 +55,7 @@
     "7 x 8 (56)",
     "symbole chimique de l'or (Au)",
     "plus long fleuve de France (Loire)",
-    "15 x 4 (60)"
+    "15 x 4 (60)",
+    "capitale du Royaume-Uni (Londres)"
   ]
 }
