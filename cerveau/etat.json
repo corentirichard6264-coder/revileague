@@ -12,16 +12,16 @@
     "17981348424161693"
   ],
   "story_en_attente": {
-    "date": "2026-12-24",
-    "badge": "6e • Géographie",
-    "question": "Quelle est la capitale\ndu Royaume-Uni ?",
+    "date": "2026-12-25",
+    "badge": "6e • Maths",
+    "question": "Combien font\n6 x 7 ?",
     "options": [
-      "Manchester",
-      "Londres",
-      "Dublin"
+      "36",
+      "42",
+      "48"
     ],
-    "reponse": "Londres",
-    "explication": "Londres est la capitale\ndu Royaume-Uni\n(elle est sur la Tamise)"
+    "reponse": "42",
+    "explication": "6 x 7 = 42\n(7 x 6 aussi : l'ordre\nne change rien)"
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -56,6 +56,7 @@
     "symbole chimique de l'or (Au)",
     "plus long fleuve de France (Loire)",
     "15 x 4 (60)",
-    "capitale du Royaume-Uni (Londres)"
+    "capitale du Royaume-Uni (Londres)",
+    "6 x 7 (42)"
   ]
 }
