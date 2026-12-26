@@ -257,3 +257,10 @@ _(propositions de Léo : nouvelles entrées de FAQ, sujets demandés, changement
 - Top : « J-176 spécialités » 1 367 impressions (15 likes), défi 4 niveaux du 18/12 1 199 (32 likes, 10 enregistrements, taux d'engagement 4,7 %), Pix 403, quiz 8 questions 361 (6 partages).
 - Commentaires : 0 nouveau aujourd'hui (17 fils relus, dont J-172 vacances 2027-2028 et météorite). Aucun commentaire sur les 14 posts des 7 derniers jours malgré les CTA « Oui ou non ? ».
 - Constat : les défis quiz du week-end et les infos officielles à enregistrer restent les meilleurs formats ; les jours de fête, la portée tombe sous 300 impressions/jour.
+
+## Analyse du 26/12/2026 à 20h (7 derniers jours, Instagram)
+- Meilleur post de la semaine : quiz « 4 défis, le n°4 vient de Terminale » (18/12, 19h50) : 1 199 impressions, 32 likes, 7 partages, 10 enregistrements ; et « Maths-PC-SVT » spécialités (20/12) : 1 367 impressions, 15 likes, 3 enregistrements. Les actus « garde-la » classe-ciblées (brevet 40 %, Pix, Parcoursup) font 150 à 400.
+- Les reels « monde » (météorite, musaraigne, Égypte) et « ce jour-là » font 100 à 180 impressions, 0 à 4 likes : faible portée.
+- Stories : 14 à 20 impressions chacune, 0 réponse ; le rendez-vous quotidien n'a pas encore d'effet mesurable.
+- 0 commentaire sur tous les reels des 7 derniers jours (13 fils relus). Aucun commentaire à traiter.
+- Les CTA oui/non ou mot-clé n'engagent toujours pas ; le contenu spécialités/quiz Terminale reste le plus porteur.
