@@ -264,3 +264,10 @@ _(propositions de Léo : nouvelles entrées de FAQ, sujets demandés, changement
 - Stories : 14 à 20 impressions chacune, 0 réponse ; le rendez-vous quotidien n'a pas encore d'effet mesurable.
 - 0 commentaire sur tous les reels des 7 derniers jours (13 fils relus). Aucun commentaire à traiter.
 - Les CTA oui/non ou mot-clé n'engagent toujours pas ; le contenu spécialités/quiz Terminale reste le plus porteur.
+
+## Analyse du 27/12/2026 à 20h (7 derniers jours, Instagram)
+- Compte : 52 abonnés (48 la semaine d'avant), 0 clic. Sur 20-27/12 : 3 962 impressions (7 624 la semaine d'avant, -48 %), 3 477 comptes touchés, 71 engagements (210), 17 enregistrements (37), 29 posts stories comprises (42).
+- Impressions par jour : 1 979 (20/12), 602, 437, 466, 282, 133 (25/12), 34, 29 aujourd'hui (journée en cours) : la portée s'effondre depuis Noël.
+- Top : « J-176 spécialités Maths-PC-SVT » 1 367 impressions (15 likes) ; « J-185 français noté 2 pts » 300 impressions, taux d'engagement 4,7 %, 4 enregistrements ; vacances 2027-2028 305 ; Parcoursup 181.
+- Commentaires : 0 nouveau (14 reels et la story du jour relus), 0 commentaire sur 7 jours malgré les CTA.
+- Constat : baisse nette de portée en fin de semaine (vacances de Noël, moins de reels publiés, 0 post le 26-27 hors stories) ; les infos « garde-la » classe-ciblées gardent le meilleur taux d'enregistrement.
