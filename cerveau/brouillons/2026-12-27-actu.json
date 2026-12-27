@@ -1,0 +1,26 @@
+{
+ "type": "recit",
+ "badge": "TERMINALE • SANTÉ",
+ "stamp": "OFFICIEL",
+ "hook": "Médecine 2027 :\nle PASS et la L.AS,\nc'est fini",
+ "teaser": "Le n°6 va te surprendre",
+ "compte_a_rebours": {"examen": "bac", "date": "2027-06-14"},
+ "rows": [
+  {"label": "quand", "value": "Rentrée 2027", "image_query": "university lecture hall", "dit": "À la rentrée 2027, le PASS et la L.AS disparaissent. À la place, une seule licence : la licence portail santé."},
+  {"label": "pour qui", "value": "4 filières santé", "image_query": "stethoscope", "dit": "Elle mène à médecine, pharmacie, dentaire et sage-femme. Tous les candidats passeront par cette première année."},
+  {"label": "1re année", "value": "60 crédits", "image_query": "anatomy textbook", "dit": "La première année vaut 60 crédits, en trois blocs : un bloc santé, un bloc d'une autre discipline que tu choisis, et un bloc transversal."},
+  {"label": "le piège", "value": "Pas de rattrapage", "image_query": "exam paper", "dit": "Pour être classé en santé, tu dois valider le bloc santé et le bloc disciplinaire. Une bonne note dans l'un ne compense pas l'autre."},
+  {"label": "tes chances", "value": "2 candidatures", "image_query": "university library", "dit": "Tu as deux candidatures en tout. Pas pris après la première année ? Tu passes en deuxième année sans perdre tes crédits, et tu retentes à la fin."},
+  {"label": "le détail fou", "value": "Redoublement piégé", "image_query": "empty classroom", "dit": "Le détail fou : si tu redoubles ta première année, tu ne peux pas candidater à la fin de cette année-là, sauf circonstances exceptionnelles."}
+ ],
+ "partage": "Envoie-la à ton pote qui veut faire médecine",
+ "conseil": "Choisis ton bloc disciplinaire\ndans une matière que tu aimes :\nc'est aussi ton plan B",
+ "conseil_titre": "À RETENIR",
+ "dit_conseil": "Si tu vises la santé, choisis une discipline qui te plaît vraiment pour ton bloc disciplinaire : si tu n'es pas pris, c'est elle que tu continues en deuxième année. Les vœux Parcoursup ouvrent le 18 janvier.",
+ "question": "Tu vises la santé ? Oui ou non ?",
+ "source": "service-public.gouv.fr (décret du 23/10/2026)",
+ "cover_text": "Médecine 2027 :\nla fin du PASS et de la L.AS",
+ "cover_image_query": "stethoscope",
+ "xp": 0,
+ "_note": "Brouillon Info école du 27/12/2026 NON publié : Fish Audio refuse la voix off (HTTP 402, crédit API épuisé pour le modèle s1). Source officielle relue le 27/12 : https://www.service-public.gouv.fr/particuliers/actualites/A18890 (publiée le 03/11/2026, décret n° 2026-988 du 23/10/2026 https://www.legifrance.gouv.fr/eli/decret/2026/10/23/ESRS2618669D/jo/texte ; page du ministère https://www.enseignementsup-recherche.gouv.fr/fr/acces-aux-etudes-de-sante-la-licence-portail-sante-remplacera-le-passlas-des-la-rentree-2027-104436, 403 en accès automatique). Kiné hors décret (arrêté à venir). Vœux Parcoursup le 18/01 : A17923, à relire avant publication. Images non vérifiées (pas de rendu)."
+}
