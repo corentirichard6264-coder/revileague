@@ -12,16 +12,16 @@
     "17981348424161693"
   ],
   "story_en_attente": {
-    "date": "2026-12-26",
-    "badge": "4e • Physique-chimie",
-    "question": "Quel est le symbole\nchimique du fer ?",
+    "date": "2026-12-27",
+    "badge": "6e • Géographie",
+    "question": "Quelle est la capitale\nde la Belgique ?",
     "options": [
-      "Fe",
-      "Fr",
-      "Fi"
+      "Bruxelles",
+      "Amsterdam",
+      "Berne"
     ],
-    "reponse": "Fe",
-    "explication": "Fe vient du latin ferrum\n(fer). Fr = francium,\nun autre élément"
+    "reponse": "Bruxelles",
+    "explication": "Bruxelles est la capitale\nde la Belgique. Amsterdam =\nPays-Bas, Berne = Suisse"
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -58,6 +58,7 @@
     "15 x 4 (60)",
     "capitale du Royaume-Uni (Londres)",
     "6 x 7 (42)",
-    "symbole chimique du fer (Fe)"
+    "symbole chimique du fer (Fe)",
+    "capitale de la Belgique (Bruxelles)"
   ]
 }
