@@ -12,16 +12,16 @@
     "17981348424161693"
   ],
   "story_en_attente": {
-    "date": "2026-12-27",
-    "badge": "6e • Géographie",
-    "question": "Quelle est la capitale\nde la Belgique ?",
+    "date": "2026-12-28",
+    "badge": "6e • Maths",
+    "question": "Combien font\n9 x 6 ?",
     "options": [
-      "Bruxelles",
-      "Amsterdam",
-      "Berne"
+      "54",
+      "56",
+      "52"
     ],
-    "reponse": "Bruxelles",
-    "explication": "Bruxelles est la capitale\nde la Belgique. Amsterdam =\nPays-Bas, Berne = Suisse"
+    "reponse": "54",
+    "explication": "9 x 6 = 54\n(6 x 9 aussi !)"
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -59,6 +59,7 @@
     "capitale du Royaume-Uni (Londres)",
     "6 x 7 (42)",
     "symbole chimique du fer (Fe)",
-    "capitale de la Belgique (Bruxelles)"
+    "capitale de la Belgique (Bruxelles)",
+    "9 x 6 (54)"
   ]
 }
