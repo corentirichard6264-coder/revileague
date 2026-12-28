@@ -271,3 +271,10 @@ _(propositions de Léo : nouvelles entrées de FAQ, sujets demandés, changement
 - Top : « J-176 spécialités Maths-PC-SVT » 1 367 impressions (15 likes) ; « J-185 français noté 2 pts » 300 impressions, taux d'engagement 4,7 %, 4 enregistrements ; vacances 2027-2028 305 ; Parcoursup 181.
 - Commentaires : 0 nouveau (14 reels et la story du jour relus), 0 commentaire sur 7 jours malgré les CTA.
 - Constat : baisse nette de portée en fin de semaine (vacances de Noël, moins de reels publiés, 0 post le 26-27 hors stories) ; les infos « garde-la » classe-ciblées gardent le meilleur taux d'enregistrement.
+
+## Analyse du 28/12/2026 à 20h (7 derniers jours, Instagram)
+- Compte : 52 abonnés (50 la semaine d'avant), 0 clic. Sur 21-28/12 : 2 056 impressions (8 729 la semaine d'avant, -76 %), 1 797 comptes touchés, 44 engagements (217), 13 enregistrements (41), 25 posts stories comprises (42).
+- Impressions par jour : 602 (21/12), 437, 466, 282, 133, 34, 55, 47 (28/12) : la portée reste à plat depuis Noël (peu de reels, stories à 15-20 vues).
+- Top : « J-185 français noté 2 pts » 300 impressions (taux d'engagement 4,7 %), vacances 2027-2028 305, Parcoursup 181, Égypte 184, « tests vs relire » 163 (taux 5 %).
+- Commentaires : 0 nouveau (6 reels du 22-24/12 relus), 0 commentaire sur 7 jours malgré les CTA oui/non et zone A/B/C.
+- Constat : les infos « garde-la » classées par niveau restent les plus enregistrées ; la baisse vient surtout du volume publié.
