@@ -278,3 +278,10 @@ _(propositions de Léo : nouvelles entrées de FAQ, sujets demandés, changement
 - Top : « J-185 français noté 2 pts » 300 impressions (taux d'engagement 4,7 %), vacances 2027-2028 305, Parcoursup 181, Égypte 184, « tests vs relire » 163 (taux 5 %).
 - Commentaires : 0 nouveau (6 reels du 22-24/12 relus), 0 commentaire sur 7 jours malgré les CTA oui/non et zone A/B/C.
 - Constat : les infos « garde-la » classées par niveau restent les plus enregistrées ; la baisse vient surtout du volume publié.
+
+## Analyse du 29/12/2026 à 20h (7 derniers jours, Instagram)
+- Compte : 52 abonnés (50 la semaine d'avant), 0 clic. Sur 21-29/12 : 2 094 impressions (9 603 la période d'avant, -78 %), 1 828 comptes touchés, 44 engagements (237), 13 enregistrements (41), 27 posts stories comprises (48).
+- Impressions par jour : 602 (21/12), 437, 466, 282, 133, 34, 55, 52, 33 (29/12, journée en cours) : plateau bas depuis Noël, aucun reel publié depuis le 24/12 (seulement 2 stories par jour à ~15-20 vues).
+- Top : « J-185 français noté 2 pts » 300 impressions (taux 4,7 %), vacances 2027-2028 305, Parcoursup 181, Égypte 184, « tests vs relire » 163 (taux 5 %).
+- Commentaires : 0 nouveau (8 reels relus), 0 commentaire sur 7 jours malgré les CTA.
+- Constat : la chute vient du volume publié (plus de reels depuis le 24/12) ; reprendre un reel par jour « garde-la » classe-ciblé devrait relancer la portée.
