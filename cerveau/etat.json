@@ -12,16 +12,16 @@
     "17981348424161693"
   ],
   "story_en_attente": {
-    "date": "2026-12-28",
-    "badge": "6e • Maths",
-    "question": "Combien font\n9 x 6 ?",
+    "date": "2026-12-29",
+    "badge": "6e • SVT",
+    "question": "Quelle partie de la\nplante absorbe l'eau\ndans le sol ?",
     "options": [
-      "54",
-      "56",
-      "52"
+      "Feuilles",
+      "Racines",
+      "Fleurs"
     ],
-    "reponse": "54",
-    "explication": "9 x 6 = 54\n(6 x 9 aussi !)"
+    "reponse": "Racines",
+    "explication": "Les racines puisent l'eau\net les sels minéraux\ndans le sol"
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -60,6 +60,7 @@
     "6 x 7 (42)",
     "symbole chimique du fer (Fe)",
     "capitale de la Belgique (Bruxelles)",
-    "9 x 6 (54)"
+    "9 x 6 (54)",
+    "partie de la plante qui absorbe l'eau (racines)"
   ]
 }
