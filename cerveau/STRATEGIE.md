@@ -285,3 +285,10 @@ _(propositions de Léo : nouvelles entrées de FAQ, sujets demandés, changement
 - Top : « J-185 français noté 2 pts » 300 impressions (taux 4,7 %), vacances 2027-2028 305, Parcoursup 181, Égypte 184, « tests vs relire » 163 (taux 5 %).
 - Commentaires : 0 nouveau (8 reels relus), 0 commentaire sur 7 jours malgré les CTA.
 - Constat : la chute vient du volume publié (plus de reels depuis le 24/12) ; reprendre un reel par jour « garde-la » classe-ciblé devrait relancer la portée.
+
+## Analyse du 30/12/2026 à 20h (8 derniers jours, Instagram)
+- Compte : 52 abonnés (50 avant), 0 clic. Sur 22-30/12 : 1 532 impressions (9 331 la période d'avant, -84 %), 1 340 comptes touchés, 25 engagements (236), 9 enregistrements (45), 25 posts stories comprises (47).
+- Impressions par jour : 437 (22/12), 466, 282, 133, 34, 55, 52, 36, 37 (30/12, journée en cours) : plateau très bas depuis Noël.
+- Top : vacances 2027-2028 305 impressions, Égypte 184, Parcoursup 182 (taux 3,6 %, 3 enregistrements), brevet 40 % 154, météorite 112. Le reel fourmis zombies publié à 18h45 n'a pas encore de statistiques.
+- Commentaires : 0 nouveau (5 reels relus dont le dernier), 0 commentaire sur 8 jours malgré les CTA oui/non.
+- Constat : reprise des reels le 30/12 après 6 jours sans publication ; les stories seules (~15-20 vues) ne suffisent pas à maintenir la portée.
