@@ -309,10 +309,14 @@ def _fish(text, key, model):
     body = {"text": text, "format": "mp3", "mp3_bitrate": 128, "language": "fr", "prosody": {"speed": 1.15},
             "temperature": 0.5, "top_p": 0.7, "normalize": True,
             "reference_id": os.environ.get("REVI_VOICE_ID") or FISH_VOICE_DEFAULT}
+    # Modèle gratuit (secours quand le crédit s1 est épuisé, 30/12/2026) : pas de prosody.speed accepté (HTTP 400),
+    # on garde la même voix de référence et on accélère à 1,15 avec ffmpeg pour garder le même rythme.
+    free = "free" in model
+    if free: body.pop("prosody")
     req = urllib.request.Request("https://api.fish.audio/v1/tts", data=json.dumps(body).encode(), method="POST",
                                  headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json", "model": model})
     mp3 = urllib.request.urlopen(req, timeout=90).read()
-    pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", "pipe:0", "-f", "s16le", "-ac", "1", "-ar", str(SR), "pipe:1"],
+    pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", "pipe:0"] + (["-af", "atempo=1.15"] if free else []) + ["-f", "s16le", "-ac", "1", "-ar", str(SR), "pipe:1"],
                          input=mp3, capture_output=True, check=True).stdout
     import array
     return array.array("h", pcm[: len(pcm) // 2 * 2])

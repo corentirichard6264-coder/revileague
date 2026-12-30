@@ -1,0 +1,62 @@
+{
+ "type": "recit",
+ "badge": "ACTU MONDE",
+ "stamp": "SCIENCE",
+ "hook": "Bornéo :\ndes fourmis zombies\nrestent accrochées 10 mois",
+ "teaser": "Le dernier détail est fou",
+ "table_title": "l'histoire",
+ "rows": [
+  {
+   "label": "où",
+   "value": "Bornéo",
+   "image_query": "malaysia flag",
+   "dit": "Ça se passe dans la forêt tropicale de Bornéo, une grande île d'Asie du Sud-Est, côté Malaisie. L'étude a été publiée ce lundi 28 décembre, dans la revue scientifique PeerJ.",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Flag_of_Malaysia.svg/1280px-Flag_of_Malaysia.svg.png"
+  },
+  {
+   "label": "le coupable",
+   "value": "Un champignon",
+   "image_query": "ophiocordyceps ant",
+   "dit": "Le coupable, c'est un champignon, surnommé le champignon des fourmis zombies. Ses spores entrent dans le corps d'une fourmi et prennent le contrôle de son comportement.",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/462487131/original.jpg"
+  },
+  {
+   "label": "le piège",
+   "value": "La morsure",
+   "image_query": "ant on leaf",
+   "dit": "Le champignon pousse la fourmi à grimper sur une plante et à mordre une feuille. Elle reste bloquée là. Ensuite, le champignon sort de son corps pour lâcher ses spores.",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/462487781/original.jpg"
+  },
+  {
+   "label": "l'enquête",
+   "value": "7 relevés",
+   "image_query": "borneo rainforest",
+   "dit": "Des chercheurs de l'université Queen Mary de Londres ont fouillé trois zones de forêt de 25 mètres carrés chacune. Ils y sont retournés sept fois en dix mois, en regardant les plantes jusqu'à 2 mètres 20 de haut.",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/459210292/original.jpg"
+  },
+  {
+   "label": "le résultat",
+   "value": "+ de 60 % fourmis",
+   "image_query": "ants macro",
+   "dit": "Parmi les petites bêtes tuées par ces champignons, plus de 60 % étaient des fourmis. Le reste : des coléoptères, des mouches, des punaises et des araignées.",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/462487890/original.jpg"
+  },
+  {
+   "label": "le détail fou",
+   "value": "10 mois",
+   "image_query": "ophiocordyceps ant",
+   "dit": "Le détail fou : les fourmis restent accrochées aux feuilles au moins dix mois. Dans une forêt chaude et humide, où tout se décompose vite ! Et plus elles sont haut, plus elles tiennent longtemps.",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/460393176/original.jpg"
+  }
+ ],
+ "partage": "Envoie-la à ton pote fan de SVT",
+ "conseil": "Un champignon de Bornéo\ngarde ses fourmis accrochées\nau moins 10 mois",
+ "conseil_titre": "À RETENIR",
+ "dit_conseil": "À retenir : à Bornéo, les fourmis piégées par ce champignon restent accrochées aux feuilles au moins dix mois. Les chercheurs ne savent pas encore si le champignon continue de lâcher des spores pendant tout ce temps.",
+ "question": "Tu savais que ça existait ?",
+ "source": "PeerJ • The Independent • Popular Science",
+ "cover_text": "Bornéo : les fourmis\nzombies du champignon",
+ "cover_image_query": "ophiocordyceps ant",
+ "xp": 0,
+ "cover_image": "https://inaturalist-open-data.s3.amazonaws.com/photos/459249945/original.jpg"
+}

@@ -33885,7 +33885,8 @@
    "tiktok": "delivered https://www.tiktok.com/@revileague/video/7722832841205239062",
    "youtube": "delivered, privacyStatus public https://www.youtube.com/shorts/D2PfV-N7SU4",
    "controle": "2026-12-30T13:25+01:00"
-  }
+  },
+  "controle_30_12_monde": "get_post 30/12 17h55 : delivered sur Instagram, TikTok, YouTube"
  },
  {
   "date": "2026-12-24T09:15+01:00",
@@ -33930,7 +33931,8 @@
    "tiktok": "delivered https://www.tiktok.com/@revileague/video/7722832841205239062",
    "youtube": "delivered, privacyStatus public https://www.youtube.com/shorts/D2PfV-N7SU4",
    "controle": "2026-12-30T13:25+01:00"
-  }
+  },
+  "controle_30_12_monde": "get_post 30/12 17h55 : delivered sur Instagram, TikTok, YouTube"
  },
  {
   "date": "2026-12-24T09:15+01:00",
@@ -33975,7 +33977,8 @@
    "tiktok": "delivered https://www.tiktok.com/@revileague/video/7722832841205239062",
    "youtube": "delivered, privacyStatus public https://www.youtube.com/shorts/D2PfV-N7SU4",
    "controle": "2026-12-30T13:25+01:00"
-  }
+  },
+  "controle_30_12_monde": "get_post 30/12 17h55 : delivered sur Instagram, TikTok, YouTube"
  },
  {
   "date": "2026-12-24T09:15+01:00",
@@ -34020,7 +34023,8 @@
    "tiktok": "delivered https://www.tiktok.com/@revileague/video/7722832841205239062",
    "youtube": "delivered, privacyStatus public https://www.youtube.com/shorts/D2PfV-N7SU4",
    "controle": "2026-12-30T13:25+01:00"
-  }
+  },
+  "controle_30_12_monde": "get_post 30/12 17h55 : delivered sur Instagram, TikTok, YouTube"
  },
  {
   "date": "2026-12-24T09:15+01:00",
@@ -34065,7 +34069,8 @@
    "tiktok": "delivered https://www.tiktok.com/@revileague/video/7722832841205239062",
    "youtube": "delivered, privacyStatus public https://www.youtube.com/shorts/D2PfV-N7SU4",
    "controle": "2026-12-30T13:25+01:00"
-  }
+  },
+  "controle_30_12_monde": "get_post 30/12 17h55 : delivered sur Instagram, TikTok, YouTube"
  },
  {
   "date": "2026-12-24T09:15+01:00",
@@ -34110,6 +34115,259 @@
    "tiktok": "delivered https://www.tiktok.com/@revileague/video/7722832841205239062",
    "youtube": "delivered, privacyStatus public https://www.youtube.com/shorts/D2PfV-N7SU4",
    "controle": "2026-12-30T13:25+01:00"
+  },
+  "controle_30_12_monde": "get_post 30/12 17h55 : delivered sur Instagram, TikTok, YouTube"
+ },
+ {
+  "date": "2026-12-30T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "recit",
+  "format": "Actu monde",
+  "niveau": "collège / lycée",
+  "hook": "Bornéo :\ndes fourmis zombies\nrestent accrochées 10 mois",
+  "teaser": "Le dernier détail est fou",
+  "stamp": "SCIENCE",
+  "badge": "ACTU MONDE",
+  "pays": "Malaisie (Bornéo)",
+  "date_fait": "2026-12-28",
+  "peu_repris_france": true,
+  "source": "PeerJ • The Independent • Popular Science",
+  "sources": [
+   "https://www.eurekalert.org/news-releases/1157176 (Queen Mary University of London, communiqué du 28/12/2026 : étude PeerJ 2026, vol. 14, e22065, DOI 10.7717/peerj.22065 ; forêts tropicales de Bornéo malaisien ; 7 relevés en 10 mois ; 3 zones de 25 m² ; jusqu'à 2,2 m ; plus de 60 % de fourmis ; au moins 10 mois)",
+   "https://www.yahoo.com/news/science/articles/ants-infected-last-us-zombie-123408659.html (The Independent, Vishwam Sankaran, 29/12/2026 : mêmes chiffres)",
+   "https://www.popsci.com/environment/how-long-zombie-ant-fungus-cordyceps-lives (Popular Science, Sarah Durn, 29/12/2026, lu via kiosknews.app/article/aae5bc9cca9d6466 : 60 % fourmis, 7 relevés, 10 mois)",
+   "https://www.sciencedaily.com/releases/2026/12/261229020627.htm (ScienceDaily, 29/12/2026 : coléoptères, mouches, punaises, araignées ; plus haut = reste plus longtemps ; spores : inconnu)",
+   "Vérif. France (30/12/2026) : recherche « fourmis zombies champignon Bornéo 10 mois » : aucun grand média français",
+   "Photos : iNaturalist CC0 (obs. 256179843, 257783454, 257783459, 256158100, 257784288, 256741398, Lahad Datu, Sabah) ; drapeau de la Malaisie, Wikimedia Commons, domaine public"
+  ],
+  "fichier": "reels/2026-12-30-monde.mp4",
+  "couverture": "reels/2026-12-30-monde-cover.jpg",
+  "cover_text": "Bornéo : les fourmis\nzombies du champignon",
+  "partage": "Envoie-la à ton pote fan de SVT",
+  "question": "Tu savais que ça existait ?",
+  "images": "iNaturalist CC0 (fourmis infectées par Ophiocordyceps, fourmis vivantes, forêt de Lahad Datu) + drapeau Malaisie (domaine public) ; aucune personne, marque ni image IA",
+  "duree_s": 63.8,
+  "voix_off": true,
+  "voix_modele": "s2.1-pro-free (secours, s1 sans crédit 402) + voix de référence Projet, atempo 1,15",
+  "heure_publication": "18",
+  "publie_a": "2026-12-30T18:45:00+01:00",
+  "statut": "programmé",
+  "conformite": "OK (à signaler : voix via modèle gratuit s2.1-pro-free)",
+  "legende_debut": "À Bornéo, un champignon transforme des fourmis en « zombies »",
+  "sujet": "Actu monde : fourmis zombies de Bornéo (champignon Ophiocordyceps, corps accrochés aux feuilles au moins 10 mois, étude PeerJ du 28/12/2026, Queen Mary University of London) : où = Bornéo",
+  "ligne": {
+   "label": "où",
+   "value": "Bornéo"
+  }
+ },
+ {
+  "date": "2026-12-30T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "recit",
+  "format": "Actu monde",
+  "niveau": "collège / lycée",
+  "hook": "Bornéo :\ndes fourmis zombies\nrestent accrochées 10 mois",
+  "teaser": "Le dernier détail est fou",
+  "stamp": "SCIENCE",
+  "badge": "ACTU MONDE",
+  "pays": "Malaisie (Bornéo)",
+  "date_fait": "2026-12-28",
+  "peu_repris_france": true,
+  "source": "PeerJ • The Independent • Popular Science",
+  "sources": [
+   "https://www.eurekalert.org/news-releases/1157176 (Queen Mary University of London, communiqué du 28/12/2026 : étude PeerJ 2026, vol. 14, e22065, DOI 10.7717/peerj.22065 ; forêts tropicales de Bornéo malaisien ; 7 relevés en 10 mois ; 3 zones de 25 m² ; jusqu'à 2,2 m ; plus de 60 % de fourmis ; au moins 10 mois)",
+   "https://www.yahoo.com/news/science/articles/ants-infected-last-us-zombie-123408659.html (The Independent, Vishwam Sankaran, 29/12/2026 : mêmes chiffres)",
+   "https://www.popsci.com/environment/how-long-zombie-ant-fungus-cordyceps-lives (Popular Science, Sarah Durn, 29/12/2026, lu via kiosknews.app/article/aae5bc9cca9d6466 : 60 % fourmis, 7 relevés, 10 mois)",
+   "https://www.sciencedaily.com/releases/2026/12/261229020627.htm (ScienceDaily, 29/12/2026 : coléoptères, mouches, punaises, araignées ; plus haut = reste plus longtemps ; spores : inconnu)",
+   "Vérif. France (30/12/2026) : recherche « fourmis zombies champignon Bornéo 10 mois » : aucun grand média français",
+   "Photos : iNaturalist CC0 (obs. 256179843, 257783454, 257783459, 256158100, 257784288, 256741398, Lahad Datu, Sabah) ; drapeau de la Malaisie, Wikimedia Commons, domaine public"
+  ],
+  "fichier": "reels/2026-12-30-monde.mp4",
+  "couverture": "reels/2026-12-30-monde-cover.jpg",
+  "cover_text": "Bornéo : les fourmis\nzombies du champignon",
+  "partage": "Envoie-la à ton pote fan de SVT",
+  "question": "Tu savais que ça existait ?",
+  "images": "iNaturalist CC0 (fourmis infectées par Ophiocordyceps, fourmis vivantes, forêt de Lahad Datu) + drapeau Malaisie (domaine public) ; aucune personne, marque ni image IA",
+  "duree_s": 63.8,
+  "voix_off": true,
+  "voix_modele": "s2.1-pro-free (secours, s1 sans crédit 402) + voix de référence Projet, atempo 1,15",
+  "heure_publication": "18",
+  "publie_a": "2026-12-30T18:45:00+01:00",
+  "statut": "programmé",
+  "conformite": "OK (à signaler : voix via modèle gratuit s2.1-pro-free)",
+  "legende_debut": "À Bornéo, un champignon transforme des fourmis en « zombies »",
+  "sujet": "Actu monde : fourmis zombies de Bornéo (champignon Ophiocordyceps, corps accrochés aux feuilles au moins 10 mois, étude PeerJ du 28/12/2026, Queen Mary University of London) : le coupable = Un champignon",
+  "ligne": {
+   "label": "le coupable",
+   "value": "Un champignon"
+  }
+ },
+ {
+  "date": "2026-12-30T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "recit",
+  "format": "Actu monde",
+  "niveau": "collège / lycée",
+  "hook": "Bornéo :\ndes fourmis zombies\nrestent accrochées 10 mois",
+  "teaser": "Le dernier détail est fou",
+  "stamp": "SCIENCE",
+  "badge": "ACTU MONDE",
+  "pays": "Malaisie (Bornéo)",
+  "date_fait": "2026-12-28",
+  "peu_repris_france": true,
+  "source": "PeerJ • The Independent • Popular Science",
+  "sources": [
+   "https://www.eurekalert.org/news-releases/1157176 (Queen Mary University of London, communiqué du 28/12/2026 : étude PeerJ 2026, vol. 14, e22065, DOI 10.7717/peerj.22065 ; forêts tropicales de Bornéo malaisien ; 7 relevés en 10 mois ; 3 zones de 25 m² ; jusqu'à 2,2 m ; plus de 60 % de fourmis ; au moins 10 mois)",
+   "https://www.yahoo.com/news/science/articles/ants-infected-last-us-zombie-123408659.html (The Independent, Vishwam Sankaran, 29/12/2026 : mêmes chiffres)",
+   "https://www.popsci.com/environment/how-long-zombie-ant-fungus-cordyceps-lives (Popular Science, Sarah Durn, 29/12/2026, lu via kiosknews.app/article/aae5bc9cca9d6466 : 60 % fourmis, 7 relevés, 10 mois)",
+   "https://www.sciencedaily.com/releases/2026/12/261229020627.htm (ScienceDaily, 29/12/2026 : coléoptères, mouches, punaises, araignées ; plus haut = reste plus longtemps ; spores : inconnu)",
+   "Vérif. France (30/12/2026) : recherche « fourmis zombies champignon Bornéo 10 mois » : aucun grand média français",
+   "Photos : iNaturalist CC0 (obs. 256179843, 257783454, 257783459, 256158100, 257784288, 256741398, Lahad Datu, Sabah) ; drapeau de la Malaisie, Wikimedia Commons, domaine public"
+  ],
+  "fichier": "reels/2026-12-30-monde.mp4",
+  "couverture": "reels/2026-12-30-monde-cover.jpg",
+  "cover_text": "Bornéo : les fourmis\nzombies du champignon",
+  "partage": "Envoie-la à ton pote fan de SVT",
+  "question": "Tu savais que ça existait ?",
+  "images": "iNaturalist CC0 (fourmis infectées par Ophiocordyceps, fourmis vivantes, forêt de Lahad Datu) + drapeau Malaisie (domaine public) ; aucune personne, marque ni image IA",
+  "duree_s": 63.8,
+  "voix_off": true,
+  "voix_modele": "s2.1-pro-free (secours, s1 sans crédit 402) + voix de référence Projet, atempo 1,15",
+  "heure_publication": "18",
+  "publie_a": "2026-12-30T18:45:00+01:00",
+  "statut": "programmé",
+  "conformite": "OK (à signaler : voix via modèle gratuit s2.1-pro-free)",
+  "legende_debut": "À Bornéo, un champignon transforme des fourmis en « zombies »",
+  "sujet": "Actu monde : fourmis zombies de Bornéo (champignon Ophiocordyceps, corps accrochés aux feuilles au moins 10 mois, étude PeerJ du 28/12/2026, Queen Mary University of London) : le piège = La morsure",
+  "ligne": {
+   "label": "le piège",
+   "value": "La morsure"
+  }
+ },
+ {
+  "date": "2026-12-30T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "recit",
+  "format": "Actu monde",
+  "niveau": "collège / lycée",
+  "hook": "Bornéo :\ndes fourmis zombies\nrestent accrochées 10 mois",
+  "teaser": "Le dernier détail est fou",
+  "stamp": "SCIENCE",
+  "badge": "ACTU MONDE",
+  "pays": "Malaisie (Bornéo)",
+  "date_fait": "2026-12-28",
+  "peu_repris_france": true,
+  "source": "PeerJ • The Independent • Popular Science",
+  "sources": [
+   "https://www.eurekalert.org/news-releases/1157176 (Queen Mary University of London, communiqué du 28/12/2026 : étude PeerJ 2026, vol. 14, e22065, DOI 10.7717/peerj.22065 ; forêts tropicales de Bornéo malaisien ; 7 relevés en 10 mois ; 3 zones de 25 m² ; jusqu'à 2,2 m ; plus de 60 % de fourmis ; au moins 10 mois)",
+   "https://www.yahoo.com/news/science/articles/ants-infected-last-us-zombie-123408659.html (The Independent, Vishwam Sankaran, 29/12/2026 : mêmes chiffres)",
+   "https://www.popsci.com/environment/how-long-zombie-ant-fungus-cordyceps-lives (Popular Science, Sarah Durn, 29/12/2026, lu via kiosknews.app/article/aae5bc9cca9d6466 : 60 % fourmis, 7 relevés, 10 mois)",
+   "https://www.sciencedaily.com/releases/2026/12/261229020627.htm (ScienceDaily, 29/12/2026 : coléoptères, mouches, punaises, araignées ; plus haut = reste plus longtemps ; spores : inconnu)",
+   "Vérif. France (30/12/2026) : recherche « fourmis zombies champignon Bornéo 10 mois » : aucun grand média français",
+   "Photos : iNaturalist CC0 (obs. 256179843, 257783454, 257783459, 256158100, 257784288, 256741398, Lahad Datu, Sabah) ; drapeau de la Malaisie, Wikimedia Commons, domaine public"
+  ],
+  "fichier": "reels/2026-12-30-monde.mp4",
+  "couverture": "reels/2026-12-30-monde-cover.jpg",
+  "cover_text": "Bornéo : les fourmis\nzombies du champignon",
+  "partage": "Envoie-la à ton pote fan de SVT",
+  "question": "Tu savais que ça existait ?",
+  "images": "iNaturalist CC0 (fourmis infectées par Ophiocordyceps, fourmis vivantes, forêt de Lahad Datu) + drapeau Malaisie (domaine public) ; aucune personne, marque ni image IA",
+  "duree_s": 63.8,
+  "voix_off": true,
+  "voix_modele": "s2.1-pro-free (secours, s1 sans crédit 402) + voix de référence Projet, atempo 1,15",
+  "heure_publication": "18",
+  "publie_a": "2026-12-30T18:45:00+01:00",
+  "statut": "programmé",
+  "conformite": "OK (à signaler : voix via modèle gratuit s2.1-pro-free)",
+  "legende_debut": "À Bornéo, un champignon transforme des fourmis en « zombies »",
+  "sujet": "Actu monde : fourmis zombies de Bornéo (champignon Ophiocordyceps, corps accrochés aux feuilles au moins 10 mois, étude PeerJ du 28/12/2026, Queen Mary University of London) : l'enquête = 7 relevés",
+  "ligne": {
+   "label": "l'enquête",
+   "value": "7 relevés"
+  }
+ },
+ {
+  "date": "2026-12-30T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "recit",
+  "format": "Actu monde",
+  "niveau": "collège / lycée",
+  "hook": "Bornéo :\ndes fourmis zombies\nrestent accrochées 10 mois",
+  "teaser": "Le dernier détail est fou",
+  "stamp": "SCIENCE",
+  "badge": "ACTU MONDE",
+  "pays": "Malaisie (Bornéo)",
+  "date_fait": "2026-12-28",
+  "peu_repris_france": true,
+  "source": "PeerJ • The Independent • Popular Science",
+  "sources": [
+   "https://www.eurekalert.org/news-releases/1157176 (Queen Mary University of London, communiqué du 28/12/2026 : étude PeerJ 2026, vol. 14, e22065, DOI 10.7717/peerj.22065 ; forêts tropicales de Bornéo malaisien ; 7 relevés en 10 mois ; 3 zones de 25 m² ; jusqu'à 2,2 m ; plus de 60 % de fourmis ; au moins 10 mois)",
+   "https://www.yahoo.com/news/science/articles/ants-infected-last-us-zombie-123408659.html (The Independent, Vishwam Sankaran, 29/12/2026 : mêmes chiffres)",
+   "https://www.popsci.com/environment/how-long-zombie-ant-fungus-cordyceps-lives (Popular Science, Sarah Durn, 29/12/2026, lu via kiosknews.app/article/aae5bc9cca9d6466 : 60 % fourmis, 7 relevés, 10 mois)",
+   "https://www.sciencedaily.com/releases/2026/12/261229020627.htm (ScienceDaily, 29/12/2026 : coléoptères, mouches, punaises, araignées ; plus haut = reste plus longtemps ; spores : inconnu)",
+   "Vérif. France (30/12/2026) : recherche « fourmis zombies champignon Bornéo 10 mois » : aucun grand média français",
+   "Photos : iNaturalist CC0 (obs. 256179843, 257783454, 257783459, 256158100, 257784288, 256741398, Lahad Datu, Sabah) ; drapeau de la Malaisie, Wikimedia Commons, domaine public"
+  ],
+  "fichier": "reels/2026-12-30-monde.mp4",
+  "couverture": "reels/2026-12-30-monde-cover.jpg",
+  "cover_text": "Bornéo : les fourmis\nzombies du champignon",
+  "partage": "Envoie-la à ton pote fan de SVT",
+  "question": "Tu savais que ça existait ?",
+  "images": "iNaturalist CC0 (fourmis infectées par Ophiocordyceps, fourmis vivantes, forêt de Lahad Datu) + drapeau Malaisie (domaine public) ; aucune personne, marque ni image IA",
+  "duree_s": 63.8,
+  "voix_off": true,
+  "voix_modele": "s2.1-pro-free (secours, s1 sans crédit 402) + voix de référence Projet, atempo 1,15",
+  "heure_publication": "18",
+  "publie_a": "2026-12-30T18:45:00+01:00",
+  "statut": "programmé",
+  "conformite": "OK (à signaler : voix via modèle gratuit s2.1-pro-free)",
+  "legende_debut": "À Bornéo, un champignon transforme des fourmis en « zombies »",
+  "sujet": "Actu monde : fourmis zombies de Bornéo (champignon Ophiocordyceps, corps accrochés aux feuilles au moins 10 mois, étude PeerJ du 28/12/2026, Queen Mary University of London) : le résultat = + de 60 % fourmis",
+  "ligne": {
+   "label": "le résultat",
+   "value": "+ de 60 % fourmis"
+  }
+ },
+ {
+  "date": "2026-12-30T17:15+01:00",
+  "creneau": "18h-22h59",
+  "type": "recit",
+  "format": "Actu monde",
+  "niveau": "collège / lycée",
+  "hook": "Bornéo :\ndes fourmis zombies\nrestent accrochées 10 mois",
+  "teaser": "Le dernier détail est fou",
+  "stamp": "SCIENCE",
+  "badge": "ACTU MONDE",
+  "pays": "Malaisie (Bornéo)",
+  "date_fait": "2026-12-28",
+  "peu_repris_france": true,
+  "source": "PeerJ • The Independent • Popular Science",
+  "sources": [
+   "https://www.eurekalert.org/news-releases/1157176 (Queen Mary University of London, communiqué du 28/12/2026 : étude PeerJ 2026, vol. 14, e22065, DOI 10.7717/peerj.22065 ; forêts tropicales de Bornéo malaisien ; 7 relevés en 10 mois ; 3 zones de 25 m² ; jusqu'à 2,2 m ; plus de 60 % de fourmis ; au moins 10 mois)",
+   "https://www.yahoo.com/news/science/articles/ants-infected-last-us-zombie-123408659.html (The Independent, Vishwam Sankaran, 29/12/2026 : mêmes chiffres)",
+   "https://www.popsci.com/environment/how-long-zombie-ant-fungus-cordyceps-lives (Popular Science, Sarah Durn, 29/12/2026, lu via kiosknews.app/article/aae5bc9cca9d6466 : 60 % fourmis, 7 relevés, 10 mois)",
+   "https://www.sciencedaily.com/releases/2026/12/261229020627.htm (ScienceDaily, 29/12/2026 : coléoptères, mouches, punaises, araignées ; plus haut = reste plus longtemps ; spores : inconnu)",
+   "Vérif. France (30/12/2026) : recherche « fourmis zombies champignon Bornéo 10 mois » : aucun grand média français",
+   "Photos : iNaturalist CC0 (obs. 256179843, 257783454, 257783459, 256158100, 257784288, 256741398, Lahad Datu, Sabah) ; drapeau de la Malaisie, Wikimedia Commons, domaine public"
+  ],
+  "fichier": "reels/2026-12-30-monde.mp4",
+  "couverture": "reels/2026-12-30-monde-cover.jpg",
+  "cover_text": "Bornéo : les fourmis\nzombies du champignon",
+  "partage": "Envoie-la à ton pote fan de SVT",
+  "question": "Tu savais que ça existait ?",
+  "images": "iNaturalist CC0 (fourmis infectées par Ophiocordyceps, fourmis vivantes, forêt de Lahad Datu) + drapeau Malaisie (domaine public) ; aucune personne, marque ni image IA",
+  "duree_s": 63.8,
+  "voix_off": true,
+  "voix_modele": "s2.1-pro-free (secours, s1 sans crédit 402) + voix de référence Projet, atempo 1,15",
+  "heure_publication": "18",
+  "publie_a": "2026-12-30T18:45:00+01:00",
+  "statut": "programmé",
+  "conformite": "OK (à signaler : voix via modèle gratuit s2.1-pro-free)",
+  "legende_debut": "À Bornéo, un champignon transforme des fourmis en « zombies »",
+  "sujet": "Actu monde : fourmis zombies de Bornéo (champignon Ophiocordyceps, corps accrochés aux feuilles au moins 10 mois, étude PeerJ du 28/12/2026, Queen Mary University of London) : le détail fou = 10 mois",
+  "ligne": {
+   "label": "le détail fou",
+   "value": "10 mois"
   }
  }
 ]
