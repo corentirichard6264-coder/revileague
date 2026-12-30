@@ -12,16 +12,16 @@
     "17981348424161693"
   ],
   "story_en_attente": {
-    "date": "2026-12-29",
-    "badge": "6e • SVT",
-    "question": "Quelle partie de la\nplante absorbe l'eau\ndans le sol ?",
+    "date": "2026-12-30",
+    "badge": "6e • Maths",
+    "question": "Combien de côtés\na un octogone ?",
     "options": [
-      "Feuilles",
-      "Racines",
-      "Fleurs"
+      "6",
+      "8",
+      "10"
     ],
-    "reponse": "Racines",
-    "explication": "Les racines puisent l'eau\net les sels minéraux\ndans le sol"
+    "reponse": "8",
+    "explication": "Octo = huit :\nun octogone a 8 côtés\net 8 sommets"
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -61,6 +61,7 @@
     "symbole chimique du fer (Fe)",
     "capitale de la Belgique (Bruxelles)",
     "9 x 6 (54)",
-    "partie de la plante qui absorbe l'eau (racines)"
+    "partie de la plante qui absorbe l'eau (racines)",
+    "côtés d'un octogone (8)"
   ]
 }
