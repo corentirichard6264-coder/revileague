@@ -1,0 +1,65 @@
+{
+ "type": "recit",
+ "badge": "TERMINALE • SANTÉ",
+ "stamp": "OFFICIEL",
+ "hook": "Médecine 2027 :\nle PASS et la L.AS,\nc'est fini",
+ "teaser": "Le n°6 va te surprendre",
+ "compte_a_rebours": {
+  "examen": "bac",
+  "date": "2027-06-14"
+ },
+ "rows": [
+  {
+   "label": "quand",
+   "value": "Rentrée 2027",
+   "image_query": "university lecture hall",
+   "dit": "À la rentrée 2027, le PASS et la L.AS disparaissent. À la place, une seule formation : la licence portail santé. C'est écrit dans un décret du 23 octobre 2026. Ça concerne donc les élèves qui sont en terminale cette année.",
+   "banque": "university"
+  },
+  {
+   "label": "pour qui",
+   "value": "4 filières santé",
+   "image_query": "stethoscope",
+   "dit": "Elle mène à médecine, pharmacie, dentaire et sage-femme, selon ton classement et les places disponibles. Si tu es en terminale et que tu vises la santé, c'est pour toi.",
+   "banque": "heart"
+  },
+  {
+   "label": "1re année",
+   "value": "60 crédits",
+   "image_query": "anatomy textbook",
+   "dit": "La première année vaut 60 crédits, en trois blocs : un bloc santé, un bloc dans une autre discipline que tu choisis, et un petit bloc de méthode. Chaque université fixe le poids exact de chaque bloc.",
+   "banque": "books-stack"
+  },
+  {
+   "label": "le piège",
+   "value": "Zéro compensation",
+   "image_query": "exam paper",
+   "dit": "Pour être classé, tu dois valider le bloc santé et le bloc disciplinaire. Une très bonne note dans l'un ne rattrape pas une mauvaise note dans l'autre.",
+   "banque": "exam-hall"
+  },
+  {
+   "label": "tes chances",
+   "value": "2 candidatures",
+   "image_query": "university library",
+   "dit": "Tu as deux candidatures en tout pour les études de santé. Ta première année compte déjà comme la première. Pas pris ? Tu peux continuer en deuxième année de ta discipline.",
+   "banque": "library"
+  },
+  {
+   "label": "le détail fou",
+   "value": "Redoubler bloque",
+   "image_query": "empty classroom",
+   "dit": "Le détail fou : si tu redoubles ta première année, tu ne peux pas candidater à la fin de cette année-là, sauf circonstances exceptionnelles. Et les redoublants sont classés après les autres.",
+   "banque": "classroom"
+  }
+ ],
+ "partage": "Envoie-la à ton pote qui veut faire médecine",
+ "conseil": "Choisis ton bloc disciplinaire\ndans une matière que tu aimes :\nc'est aussi ton plan B",
+ "conseil_titre": "À RETENIR",
+ "dit_conseil": "Si tu vises la santé, choisis une discipline qui te plaît vraiment pour ton bloc disciplinaire : si tu n'es pas pris, c'est elle que tu peux continuer. Et note bien : les inscriptions sur Parcoursup ouvrent le lundi 18 janvier.",
+ "question": "Tu vises la santé ? Oui ou non ?",
+ "source": "service-public.gouv.fr (décret du 23/10/2026)",
+ "cover_text": "Médecine 2027 :\nla fin du PASS et de la L.AS",
+ "cover_image_query": "stethoscope",
+ "xp": 0,
+ "cover_banque": "university"
+}
