@@ -12,16 +12,16 @@
     "17981348424161693"
   ],
   "story_en_attente": {
-    "date": "2026-12-30",
-    "badge": "6e • Maths",
-    "question": "Combien de côtés\na un octogone ?",
+    "date": "2026-12-31",
+    "badge": "6e • SVT",
+    "question": "Lequel de ces animaux\nest un mammifère ?",
     "options": [
-      "6",
-      "8",
-      "10"
+      "Le requin",
+      "Le dauphin",
+      "Le thon"
     ],
-    "reponse": "8",
-    "explication": "Octo = huit :\nun octogone a 8 côtés\net 8 sommets"
+    "reponse": "Le dauphin",
+    "explication": "Le dauphin respire de l'air\net allaite ses petits :\nc'est un mammifère marin"
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -62,6 +62,7 @@
     "capitale de la Belgique (Bruxelles)",
     "9 x 6 (54)",
     "partie de la plante qui absorbe l'eau (racines)",
-    "côtés d'un octogone (8)"
+    "côtés d'un octogone (8)",
+    "animal mammifère (dauphin)"
   ]
 }
