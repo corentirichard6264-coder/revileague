@@ -292,3 +292,10 @@ _(propositions de Léo : nouvelles entrées de FAQ, sujets demandés, changement
 - Top : vacances 2027-2028 305 impressions, Égypte 184, Parcoursup 182 (taux 3,6 %, 3 enregistrements), brevet 40 % 154, météorite 112. Le reel fourmis zombies publié à 18h45 n'a pas encore de statistiques.
 - Commentaires : 0 nouveau (5 reels relus dont le dernier), 0 commentaire sur 8 jours malgré les CTA oui/non.
 - Constat : reprise des reels le 30/12 après 6 jours sans publication ; les stories seules (~15-20 vues) ne suffisent pas à maintenir la portée.
+
+## Analyse du 31/12/2026 à 20h (7 derniers jours, Instagram)
+- Compte : 52 abonnés (51 il y a une semaine), 802 impressions (6 763 la semaine précédente), 706 comptes touchés, 9 interactions, 2 enregistrements, 0 clic, 19 posts (stories comprises).
+- Chute de portée très nette après Noël : 34 à 55 impressions/jour du 26 au 30/12 (vs 280 le 24/12). Remontée le 31/12 (159 impressions, 3 posts).
+- Meilleur post de la semaine : « Vacances 2027-2028 » (24/12) : 305 impressions, 4 likes, 2 enregistrements. Les reels « actu monde » (Bornéo, météorite) font 25 à 30 impressions : à peine diffusés.
+- 0 commentaire sur toute la semaine, y compris sur les posts avec question « zone A, B ou C » ou « Oui ou non ». Aucun fil à traiter (6 reels récents relus).
+- Hypothèse : les infos officielles qui touchent une classe (dates, brevet, bac) restent le seul format qui est enregistré ; les « actus monde » ne portent pas.
