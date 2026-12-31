@@ -34453,7 +34453,9 @@
   "ligne": {
    "label": "quand",
    "value": "Rentrée 2027"
-  }
+  },
+  "posty_post_id": "p0mybb9un9uhzhkm2td",
+  "posty_media_id": "med0mybb8wg7q1vksyz83"
  },
  {
   "date": "2026-12-31T09:15+01:00",
@@ -34490,7 +34492,9 @@
   "ligne": {
    "label": "pour qui",
    "value": "4 filières santé"
-  }
+  },
+  "posty_post_id": "p0mybb9un9uhzhkm2td",
+  "posty_media_id": "med0mybb8wg7q1vksyz83"
  },
  {
   "date": "2026-12-31T09:15+01:00",
@@ -34527,7 +34531,9 @@
   "ligne": {
    "label": "1re année",
    "value": "60 crédits"
-  }
+  },
+  "posty_post_id": "p0mybb9un9uhzhkm2td",
+  "posty_media_id": "med0mybb8wg7q1vksyz83"
  },
  {
   "date": "2026-12-31T09:15+01:00",
@@ -34564,7 +34570,9 @@
   "ligne": {
    "label": "le piège",
    "value": "Zéro compensation"
-  }
+  },
+  "posty_post_id": "p0mybb9un9uhzhkm2td",
+  "posty_media_id": "med0mybb8wg7q1vksyz83"
  },
  {
   "date": "2026-12-31T09:15+01:00",
@@ -34601,7 +34609,9 @@
   "ligne": {
    "label": "tes chances",
    "value": "2 candidatures"
-  }
+  },
+  "posty_post_id": "p0mybb9un9uhzhkm2td",
+  "posty_media_id": "med0mybb8wg7q1vksyz83"
  },
  {
   "date": "2026-12-31T09:15+01:00",
@@ -34638,6 +34648,8 @@
   "ligne": {
    "label": "le détail fou",
    "value": "Redoubler bloque"
-  }
+  },
+  "posty_post_id": "p0mybb9un9uhzhkm2td",
+  "posty_media_id": "med0mybb8wg7q1vksyz83"
  }
 ]
