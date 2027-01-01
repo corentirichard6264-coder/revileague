@@ -1,0 +1,65 @@
+{
+ "type": "recit",
+ "badge": "3e • BREVET BLANC",
+ "stamp": "CONSEIL",
+ "hook": "Brevet blanc :\n2 points à sauver\ndans chaque épreuve",
+ "teaser": "Le n°6 peut coûter cher",
+ "compte_a_rebours": {
+  "examen": "brevet",
+  "date": "2027-06-24"
+ },
+ "rows": [
+  {
+   "label": "maths",
+   "value": "Sans calculatrice",
+   "banque": "calculator",
+   "image_query": "calculator",
+   "dit": "En maths, la première partie de l'épreuve se fait sans calculatrice. Ce sont des automatismes : calcul, fractions, pourcentages. Entraîne-toi à les faire de tête, vite et sans erreur."
+  },
+  {
+   "label": "automatismes",
+   "value": "Pas de QCM",
+   "banque": "geometry-tools",
+   "image_query": "geometry tools",
+   "dit": "Attention, ce ne sont pas des QCM : ce sont des questions à réponses courtes, sur tout le programme du collège, de la cinquième à la troisième. Il faut écrire la réponse toi-même."
+  },
+  {
+   "label": "français",
+   "value": "Dictée incluse",
+   "banque": "dictionary",
+   "image_query": "dictionary book",
+   "dit": "En français, la première partie mélange grammaire, compréhension du texte et dictée. Révise les accords et relis chaque mot : la dictée ne pardonne pas l'étourderie."
+  },
+  {
+   "label": "sciences",
+   "value": "2 matières sur 3",
+   "banque": "microscope",
+   "image_query": "microscope",
+   "dit": "En sciences, l'épreuve porte sur deux disciplines parmi trois : physique-chimie, SVT et technologie. Tu ne sais pas à l'avance lesquelles : révise les trois."
+  },
+  {
+   "label": "la langue",
+   "value": "2 points mini",
+   "banque": "open-book",
+   "image_query": "open book",
+   "dit": "Nouveau depuis la session 2027 : dans chaque épreuve, au moins deux points sur vingt notent ta maîtrise de la langue. Orthographe, construction des phrases, vocabulaire et organisation de tes idées."
+  },
+  {
+   "label": "le piège",
+   "value": "Adieu la moyenne",
+   "banque": "notebook",
+   "image_query": "notebook page",
+   "dit": "Et le piège que beaucoup ignorent : dans les épreuves où l'on rédige beaucoup, une copie très faible sur tous les aspects de la langue ne peut pas avoir la moyenne, même si le contenu est bon."
+  }
+ ],
+ "partage": "Envoie-la à ton pote de 3e",
+ "conseil": "Ce soir : 15 min de calcul\nde tête, puis relis\nta dernière copie",
+ "conseil_titre": "À FAIRE CE SOIR",
+ "dit_conseil": "Ton action pour ce soir : quinze minutes de calcul de tête, sans calculatrice. Puis reprends ta dernière copie corrigée et souligne tes fautes d'orthographe. Au brevet blanc, garde toujours cinq minutes pour relire. Sources : service-public et l'académie de Bordeaux.",
+ "question": "Ton brevet blanc, c'est quand ?",
+ "source": "service-public.gouv.fr (BO spécial n° 4 de 2026) • ac-bordeaux.fr",
+ "cover_text": "Brevet blanc :\nles 6 pièges à éviter",
+ "cover_image_query": "exam hall",
+ "cover_banque": "exam-hall",
+ "xp": 0
+}
