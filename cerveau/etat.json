@@ -12,16 +12,16 @@
     "17981348424161693"
   ],
   "story_en_attente": {
-    "date": "2026-12-31",
-    "badge": "6e • SVT",
-    "question": "Lequel de ces animaux\nest un mammifère ?",
+    "date": "2027-01-01",
+    "badge": "6e • Maths",
+    "question": "Combien font\n11 x 11 ?",
     "options": [
-      "Le requin",
-      "Le dauphin",
-      "Le thon"
+      "111",
+      "121",
+      "131"
     ],
-    "reponse": "Le dauphin",
-    "explication": "Le dauphin respire de l'air\net allaite ses petits :\nc'est un mammifère marin"
+    "reponse": "121",
+    "explication": "11 x 11 = 121\n(10 x 11 = 110, plus 11)"
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -63,6 +63,7 @@
     "9 x 6 (54)",
     "partie de la plante qui absorbe l'eau (racines)",
     "côtés d'un octogone (8)",
-    "animal mammifère (dauphin)"
+    "animal mammifère (dauphin)",
+    "11 x 11 (121)"
   ]
 }
