@@ -1,0 +1,65 @@
+{
+ "type": "recit",
+ "badge": "COLLÈGE • LYCÉE",
+ "stamp": "DATES",
+ "hook": "2027 :\nles 6 dates\nà noter ce matin",
+ "teaser": "La dernière fait rêver",
+ "compte_a_rebours": {
+  "examen": "bac",
+  "date": "2027-06-14"
+ },
+ "rows": [
+  {
+   "label": "rentrée",
+   "value": "Lundi 4 janvier",
+   "banque": "alarm-clock",
+   "image_query": "alarm clock",
+   "dit": "Première date : la rentrée. C'est le lundi 4 janvier au matin, pour toutes les zones. Il te reste donc le week-end pour préparer ton sac. Pas de panique, c'est la même date partout en France."
+  },
+  {
+   "label": "Parcoursup",
+   "value": "Dès le 18 janvier",
+   "banque": "study-desk",
+   "image_query": "laptop desk",
+   "dit": "Si tu es en terminale : les inscriptions sur Parcoursup ouvrent le lundi 18 janvier. Tu as jusqu'au jeudi 11 mars pour faire tes vœux, et jusqu'au 1er avril pour les confirmer. Pense à vérifier les attendus de chaque formation avant de choisir."
+  },
+  {
+   "label": "vacances",
+   "value": "Dès le 6 février",
+   "banque": "alps-mountains",
+   "image_query": "snowy mountains",
+   "dit": "Les vacances d'hiver commencent le samedi 6 février pour la zone C, le 13 février pour la zone A et la Corse, et le 20 février pour la zone B. Demande à ton professeur principal si tu ne connais pas ta zone."
+  },
+  {
+   "label": "bac",
+   "value": "14 juin : philo",
+   "banque": "quill-ink",
+   "image_query": "fountain pen paper",
+   "dit": "Le bac commence le lundi 14 juin au matin avec la philosophie. Le bac de français des premières tombe le lendemain, le mardi 15 juin, et les spécialités du 16 au 18 juin. Ce qui laisse environ cinq mois pour réviser."
+  },
+  {
+   "label": "brevet",
+   "value": "24, 25 et 28 juin",
+   "banque": "pencil-writing",
+   "image_query": "pencil notebook",
+   "dit": "Si tu es en troisième, les écrits du brevet ont lieu le jeudi 24, le vendredi 25 et le lundi 28 juin 2027. Tes moyennes de l'année comptent aussi : chaque contrôle est important."
+  },
+  {
+   "label": "le plus beau",
+   "value": "Samedi 3 juillet",
+   "banque": "ocean-waves",
+   "image_query": "beach ocean waves",
+   "dit": "Et la date qui fait rêver : les grandes vacances commencent le samedi 3 juillet 2027, pour tout le monde. Les résultats du bac, eux, tombent à partir du mardi 6 juillet."
+  }
+ ],
+ "partage": "Envoie-la à ton pote qui oublie tout",
+ "conseil": "Note ces 6 dates\ndans ton agenda\naujourd'hui",
+ "conseil_titre": "À RETENIR",
+ "dit_conseil": "Mon conseil pour bien démarrer 2027 : note ces six dates dans ton agenda dès aujourd'hui. Et si tu es en terminale, prépare déjà tes idées de vœux pour le 18 janvier. Toutes ces dates viennent de service-public.",
+ "question": "Tu passes le brevet ou le bac ?",
+ "source": "service-public.gouv.fr (BO spécial n° 2 du 25/08/2026)",
+ "cover_text": "2027 :\nles dates de ton année",
+ "cover_image_query": "calendar desk",
+ "cover_banque": "calendar-desk",
+ "xp": 0
+}
