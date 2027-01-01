@@ -299,3 +299,11 @@ _(propositions de Léo : nouvelles entrées de FAQ, sujets demandés, changement
 - Meilleur post de la semaine : « Vacances 2027-2028 » (24/12) : 305 impressions, 4 likes, 2 enregistrements. Les reels « actu monde » (Bornéo, météorite) font 25 à 30 impressions : à peine diffusés.
 - 0 commentaire sur toute la semaine, y compris sur les posts avec question « zone A, B ou C » ou « Oui ou non ». Aucun fil à traiter (6 reels récents relus).
 - Hypothèse : les infos officielles qui touchent une classe (dates, brevet, bac) restent le seul format qui est enregistré ; les « actus monde » ne portent pas.
+
+## Analyse du 01/01/2027 à 20h (8 derniers jours, Instagram)
+- Compte : 52 abonnés (51 la semaine d'avant), 0 clic. Sur 25/12-01/01 : 1 031 impressions (6 388 la semaine d'avant), 881 comptes touchés, 16 engagements (153), 2 enregistrements (31), 22 posts stories comprises (35).
+- Impressions par jour : 133, 34, 55, 52, 36, 51, 172 (31/12), 498 (01/01, journée en cours) : net rebond avec la reprise des reels (5 posts aujourd'hui).
+- Top : « Bonne année, 6 dates de 2027 » (10h16) = 268 impressions, 8 likes, 1 enregistrement (meilleur départ depuis Noël) ; « Brevet blanc, 2 pts sur 20 de langue » 114 impressions, 2 likes, 1 enregistrement ; « Médecine 2027 (PASS/L.AS) » 117 impressions.
+- Les reels « actu monde » (plante sucrée 76, Bornéo, lion marozi) restent à ~70 impressions et 0 like : ils ne portent pas.
+- Commentaires : 0 nouveau (6 reels des 30/12-01/01 relus), 0 commentaire sur 8 jours malgré les CTA oui/non.
+- Constat : les infos « garde-la » calendrier/classe (dates de l'année, brevet) redonnent de la portée ; continuer 1 à 2 reels par jour de ce format, le matin.
