@@ -1,0 +1,65 @@
+{
+ "type": "recit",
+ "badge": "COLLÈGE • LYCÉE",
+ "stamp": "À VENIR",
+ "hook": "Du 20 au 24 janvier :\nla France lit\nmême la nuit",
+ "teaser": "La dernière est inattendue",
+ "compte_a_rebours": {
+  "examen": "brevet",
+  "date": "2027-06-24"
+ },
+ "rows": [
+  {
+   "label": "quand",
+   "value": "20 au 24 janvier",
+   "banque": "moon",
+   "image_query": "full moon night sky",
+   "dit": "Du mercredi 20 au dimanche 24 janvier 2027, ce sont les Nuits de la lecture. Cinq jours et cinq soirées pour lire, écouter et partager des histoires."
+  },
+  {
+   "label": "le thème",
+   "value": "L'enfance",
+   "banque": "reading-cozy",
+   "image_query": "open book window",
+   "dit": "Le thème de cette année, c'est l'enfance. Une idée reprise d'une phrase d'Antoine de Saint-Exupéry : je suis de mon enfance comme d'un pays. Romans, contes, BD, poésie : tout peut en parler."
+  },
+  {
+   "label": "l'édition",
+   "value": "La 11e",
+   "banque": "books-stack",
+   "image_query": "stack of books",
+   "dit": "C'est la onzième édition. Les Nuits de la lecture ont été créées en 2017 par le ministère de la Culture, et c'est le Centre national du livre qui les organise."
+  },
+  {
+   "label": "en 2026",
+   "value": "8 500 événements",
+   "banque": "library",
+   "image_query": "library bookshelves",
+   "dit": "L'an dernier, il y a eu plus de huit mille cinq cents événements en France et à l'étranger : lectures à voix haute, rencontres avec des auteurs, ateliers d'écriture, spectacles."
+  },
+  {
+   "label": "où ?",
+   "value": "Écoles, librairies",
+   "banque": "open-book",
+   "image_query": "open book table",
+   "dit": "Ça se passe dans les bibliothèques et les médiathèques, les librairies, les musées, les théâtres, et aussi dans des écoles. Chaque lieu invente son propre programme. Et c'est ouvert à tous les âges."
+  },
+  {
+   "label": "le détail fou",
+   "value": "Même dans le train",
+   "image_query": "train railway",
+   "dit": "Le détail fou : en 2026, on a lu des histoires jusque dans les trains et dans le RER C, et même sous la coupole de l'Institut de France.",
+   "banque": "steam-train"
+  }
+ ],
+ "partage": "Envoie-la à ton pote qui dévore les livres",
+ "conseil": "Demande au CDI\nou à ta médiathèque\nleur programme",
+ "conseil_titre": "À RETENIR",
+ "dit_conseil": "Mon conseil : dès la rentrée, demande au CDI de ton établissement ou à la médiathèque de ta ville ce qu'ils organisent pour les Nuits de la lecture. Tu peux venir avec un ami. Le programme complet est publié par le Centre national du livre.",
+ "question": "Tu lis plutôt BD, manga ou roman ?",
+ "source": "Centre national du livre (communiqués du 25/01 et du 19/05/2026)",
+ "cover_text": "Nuits de la lecture :\ndu 20 au 24 janvier",
+ "cover_image_query": "open book night lamp",
+ "cover_banque": "reading-cozy",
+ "xp": 0
+}
