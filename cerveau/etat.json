@@ -12,16 +12,16 @@
     "17981348424161693"
   ],
   "story_en_attente": {
-    "date": "2027-01-01",
-    "badge": "6e • Maths",
-    "question": "Combien font\n11 x 11 ?",
+    "date": "2027-01-02",
+    "badge": "6e • Géographie",
+    "question": "Quel est le plus\ngrand continent\ndu monde ?",
     "options": [
-      "111",
-      "121",
-      "131"
+      "Afrique",
+      "Asie",
+      "Europe"
     ],
-    "reponse": "121",
-    "explication": "11 x 11 = 121\n(10 x 11 = 110, plus 11)"
+    "reponse": "Asie",
+    "explication": "L'Asie couvre environ\n30 % des terres du globe"
   },
   "stories_faites": [
     "planète la plus proche du Soleil (Mercure)",
@@ -64,6 +64,7 @@
     "partie de la plante qui absorbe l'eau (racines)",
     "côtés d'un octogone (8)",
     "animal mammifère (dauphin)",
-    "11 x 11 (121)"
+    "11 x 11 (121)",
+    "plus grand continent (Asie)"
   ]
 }
